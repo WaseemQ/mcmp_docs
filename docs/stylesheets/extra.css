@@ -1,0 +1,59 @@
+/* MultiCloud Console brand on top of Material. */
+:root, [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #2A56E3;
+  --md-primary-fg-color--light: #3D6EFF;
+  --md-primary-fg-color--dark: #1E40B8;
+  --md-accent-fg-color: #3D6EFF;
+  --md-typeset-a-color: #2A56E3;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1E3A9E;
+  --md-accent-fg-color: #6388FF;
+  --md-typeset-a-color: #8AA8FF;
+  --md-default-bg-color: #0B0D12;
+}
+
+.md-header { background: linear-gradient(135deg, #2A56E3, #1E3A9E); }
+.md-typeset h1 { font-weight: 800; letter-spacing: -0.02em; }
+.md-typeset h2 { font-weight: 700; letter-spacing: -0.01em; }
+
+/* Hero on the home page */
+.mc-hero { border-radius: 14px; padding: 2rem 2.2rem; margin: 0 0 1.6rem; color: #fff; overflow: hidden;
+  background: radial-gradient(80% 120% at 100% 0%, #6388FF 0%, transparent 60%), linear-gradient(135deg, #2A56E3, #1E3A9E); }
+.mc-hero h1 { color: #fff; margin: 0 0 .4rem; font-size: 2.3rem; }
+.mc-hero p { color: #E2E8FF; margin: 0; font-size: .95rem; max-width: 40rem; }
+.mc-hero .mc-chips { margin-top: 1rem; display: flex; gap: .4rem; flex-wrap: wrap; }
+.mc-hero .mc-chips span { font-size: .62rem; font-weight: 700; padding: .2rem .55rem; border-radius: 5px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); }
+
+/* Screenshots */
+.md-typeset img.shot, .md-typeset .shot img { border-radius: 10px; border: 1px solid var(--md-default-fg-color--lightest); box-shadow: 0 8px 24px rgba(15, 23, 42, .10); }
+.md-typeset figure { margin: 1.2rem auto; }
+.md-typeset figcaption { font-size: .72rem; color: var(--md-default-fg-color--light); max-width: none; }
+
+/* Numbered legend under a screenshot with callouts */
+.md-typeset ol.legend { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: .4rem 1.4rem; counter-reset: lg; }
+.md-typeset ol.legend > li { counter-increment: lg; position: relative; padding-left: 1.9rem; margin: 0; font-size: .74rem; }
+.md-typeset ol.legend > li::before { content: counter(lg); position: absolute; left: 0; top: .05rem; width: 1.3rem; height: 1.3rem; border-radius: 50%;
+  background: #3D6EFF; color: #fff; font-weight: 700; font-size: .66rem; line-height: 1.3rem; text-align: center; }
+@media (max-width: 700px) { .md-typeset ol.legend { grid-template-columns: 1fr; } }
+
+/* Step lists */
+.md-typeset ol.steps { list-style: none; counter-reset: st; padding-left: 0; margin-left: 0; }
+.md-typeset ol.steps > li { counter-increment: st; position: relative; padding-left: 2.1rem; margin-bottom: .55rem; }
+.md-typeset ol.steps > li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 1.45rem; height: 1.45rem; border-radius: 6px;
+  background: rgba(61,110,255,.10); color: #2A56E3; border: 1px solid rgba(61,110,255,.25); font-weight: 700; font-size: .7rem; line-height: 1.38rem; text-align: center; }
+
+/* Names you click in the UI */
+.md-typeset .ui { font-weight: 600; background: var(--md-code-bg-color); border: 1px solid var(--md-default-fg-color--lightest); border-radius: 5px; padding: 0 .3rem; white-space: nowrap; }
+
+/* Feature cards */
+.md-typeset .grid.cards > ul > li { border-radius: 12px; }
+
+/* Two columns: text beside a screenshot */
+.mc-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: start; }
+@media (max-width: 900px) { .mc-two { grid-template-columns: 1fr; } }
+
+/* Checklist */
+.md-typeset ul.check { list-style: none; padding: 0; margin-left: 0; }
+.md-typeset ul.check > li { position: relative; padding: .55rem .8rem .55rem 2.4rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px; margin-bottom: .5rem; }
+.md-typeset ul.check > li::before { content: ""; position: absolute; left: .85rem; top: .8rem; width: .85rem; height: .85rem; border: 2px solid #3D6EFF; border-radius: 4px; }
