@@ -30,7 +30,6 @@ theme:
     - navigation.expand
     - navigation.top
     - navigation.footer
-    - navigation.instant
     - navigation.tracking
     - toc.follow
     - search.suggest
