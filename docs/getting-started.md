@@ -25,9 +25,6 @@ hide:
 <li>Forgot your password? Click <span class="ui">Forgot?</span> above the password field to get a reset email.</li>
 <li>No account yet? Click <span class="ui">Create an account</span> and use your work email. An administrator then adds you to your organization.</li>
 </ol>
-
-!!! note "Data residency"
-    Your data is stored in the Kingdom of Saudi Arabia.
 </div>
 <figure class="mc-shot" markdown>
 ![The sign-in form](assets/shots/sign-in.png){ width="508" }
