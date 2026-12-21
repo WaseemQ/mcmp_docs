@@ -1,0 +1,56 @@
+---
+title: "Cost overview"
+description: "An estimated monthly cost for your resources, worked out from list prices."
+---
+
+<div class="mc-banner ch-cost" markdown>
+<div class="mc-art" aria-hidden="true"><img class="mc-banner-art no-zoom" src="../../assets/shots/p-cost-overview.png" alt=""></div>
+
+<span class="mc-eyebrow"><span class="mc-ico">:material-currency-usd:</span> Chapter 5 · Cost</span>
+
+# Cost overview
+
+<p class="mc-lead">An estimated monthly cost for your resources, worked out from list prices.</p>
+<span class="mc-path">Menu › Cost › Overview</span>
+</div>
+
+## The page at a glance
+
+<figure class="mc-shot mc-hot">
+<div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cost-overview.png" width="980" alt="The Cost overview page, with numbered hotspots" loading="lazy">
+<button type="button" class="mc-hotdot tip-l" style="left:75.61%;top:11.37%" data-n="1" aria-label="1. Savings"><span>1</span><span class="mc-tip"><b>Savings</b>Estimated monthly savings found. Click to see the recommendations.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:17.20%" data-n="2" aria-label="2. Key figures"><span>2</span><span class="mc-tip"><b>Key figures</b>Estimated monthly spend, how many resources could be priced, potential savings and the average per resource.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:29.12%" data-n="3" aria-label="3. Trend"><span>3</span><span class="mc-tip"><b>Trend</b>Estimated monthly spend, day by day, over the last 30 days.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:56.84%;top:29.12%" data-n="4" aria-label="4. Breakdown"><span>4</span><span class="mc-tip"><b>Breakdown</b>Estimated spend by cloud provider and by type of service.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:58.42%" data-n="5" aria-label="5. Most expensive resources"><span>5</span><span class="mc-tip"><b>Most expensive resources</b>The resources that cost the most, compared with others of their kind.</span></button>
+</div>
+<figcaption>Hover or tap a number to see what it does.</figcaption>
+</figure>
+
+<ol class="legend mc-hotlegend">
+<li data-n="1"><b>Savings.</b> Estimated monthly savings found. Click to see the recommendations.</li>
+<li data-n="2"><b>Key figures.</b> Estimated monthly spend, how many resources could be priced, potential savings and the average per resource.</li>
+<li data-n="3"><b>Trend.</b> Estimated monthly spend, day by day, over the last 30 days.</li>
+<li data-n="4"><b>Breakdown.</b> Estimated spend by cloud provider and by type of service.</li>
+<li data-n="5"><b>Most expensive resources.</b> The resources that cost the most, compared with others of their kind.</li>
+</ol>
+
+
+## Find where the money goes
+
+<ol class="steps">
+<li>Open <b>Cost › Overview</b>.</li>
+<li>Read the key figures: estimated monthly spend, how many resources could be priced, potential savings and the average per resource.</li>
+<li>Use <b>Breakdown</b> to see spend by cloud provider and by type of service, and <b>Trend</b> for the last 30 days.</li>
+<li>In <b>Most expensive resources</b>, click a resource to open its details and cost.</li>
+</ol>
+
+## Go from spend to savings
+
+<ol class="steps">
+<li>Click the <b>Savings</b> banner at the top.</li>
+<li>It opens Cost › Recommendations, with every way to save that was found. See <a href="../recommendations/">Cost recommendations</a>.</li>
+</ol>
+
+!!! note "An estimate, not your bill"
+    Costs are list-price estimates from each resource's size and type. Discounts, commitments, credits, network traffic and other usage-metered charges are not included, so your bill can differ.

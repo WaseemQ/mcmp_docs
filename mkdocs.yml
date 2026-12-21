@@ -26,18 +26,24 @@ theme:
         icon: material/weather-sunny
         name: Switch to light mode
   features:
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.expand
     - navigation.top
     - navigation.footer
     - navigation.tracking
     - toc.follow
+    - toc.integrate
     - search.suggest
     - search.highlight
     - content.tooltips
 
 extra_css:
   - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/guide.js
 
 plugins:
   - search
@@ -60,3 +66,42 @@ markdown_extensions:
 nav:
   - Welcome: index.md
   - Getting started: getting-started.md
+  - Journeys:
+      - Ops engineer: journeys/ops-engineer.md
+      - FinOps analyst: journeys/finops-analyst.md
+      - Auditor: journeys/auditor.md
+  - Overview: overview.md
+  - Inventory: inventory.md
+  - CMDB:
+      - Changes: cmdb/changes.md
+      - Business applications: cmdb/business-applications.md
+      - Network topology: cmdb/network-topology.md
+      - CMDB settings: cmdb/settings.md
+  - Cost:
+      - Cost overview: cost/overview.md
+      - Anomalies: cost/anomalies.md
+      - Recommendations: cost/recommendations.md
+      - Cost settings: cost/settings.md
+  - Operations:
+      - Capacity planning: operations/capacity-planning.md
+      - Metrics: operations/metrics.md
+      - Operations settings: operations/settings.md
+  - Configurations:
+      - Cloud accounts: configurations/cloud-accounts.md
+      - Cloud credentials: configurations/cloud-credentials.md
+      - Discovery: configurations/discovery.md
+      - Users: configurations/users.md
+      - Groups: configurations/groups.md
+      - Organizations: configurations/organizations.md
+      - Blocked assets: configurations/blocked-assets.md
+      - Deleted assets: configurations/deleted-assets.md
+  - Settings:
+      - Notifications: settings/notifications.md
+      - Profile: settings/profile.md
+      - Appearance: settings/appearance.md
+  - AI assistant: ai-assistant.md
+  - Security: security.md
+  - Appendix:
+      - Roles and permissions: appendix/roles.md
+      - Glossary: appendix/glossary.md
+      - Troubleshooting: appendix/troubleshooting.md
