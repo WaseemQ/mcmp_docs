@@ -1,7 +1,7 @@
 site_name: MultiCloud Console User Guide
 site_description: How to use MultiCloud Console, from your first sign-in to everyday work.
 site_url: https://docs.creativecloud.vip/
-copyright: © 2026 MultiCloud · Screenshots show a real organization with names, accounts, people and amounts blurred.
+copyright: © 2026 MultiCloud
 
 theme:
   name: material
@@ -38,6 +38,9 @@ theme:
     - search.suggest
     - search.highlight
     - content.tooltips
+
+extra:
+  generator: false
 
 extra_css:
   - stylesheets/extra.css
