@@ -1,6 +1,6 @@
 ---
 title: "Operations settings"
-description: "When a capacity forecast counts as a risk, for your whole organization."
+description: "When a capacity forecast counts as a risk, what raises an alert, and the SLA targets and rules."
 ---
 
 <div class="mc-banner ch-operations" markdown>
@@ -10,7 +10,7 @@ description: "When a capacity forecast counts as a risk, for your whole organiza
 
 # Operations settings
 
-<p class="mc-lead">When a capacity forecast counts as a risk, for your whole organization.</p>
+<p class="mc-lead">When a capacity forecast counts as a risk, what raises an alert, and the SLA targets and rules.</p>
 <span class="mc-path">Menu › Operations › Settings</span>
 </div>
 
@@ -46,4 +46,44 @@ description: "When a capacity forecast counts as a risk, for your whole organiza
 </ol>
 
 !!! note "Who can change these"
-    Owners and administrators can save these settings. Saving recomputes every forecast in the organization.
+    Owners and administrators can save these settings. Saving the capacity settings recomputes every forecast in the organization.
+
+## Choose what raises an alert
+
+<div class="mc-split" markdown>
+<div markdown>
+<ol class="steps">
+<li>In the <b>Alerts</b> card, switch <b>Risky changes</b> on or off and tick the change levels that raise an alert (Critical and High by default).</li>
+<li>Switch <b>Resources not linked to an application</b> on or off. Set <b>Alert after</b> (days a resource may stay unlinked, 7 by default), the <b>Minimum monthly cost</b> worth an alert, and the <b>Resource kinds</b> that count.</li>
+<li>Click <span class="ui">Save alert settings</span>.</li>
+</ol>
+<p>Alerts already raised stay when a level is removed. The alerts themselves are on the [Alerts](alerts.md) page.</p>
+</div>
+<figure class="mc-shot" markdown>
+![The Alerts card: risky change levels and unlinked resources.](../assets/shots/ops-settings-alerts.png){ width="560" loading="lazy" }
+<figcaption>The Alerts card: risky change levels and unlinked resources.</figcaption>
+</figure>
+</div>
+
+## Set SLA targets and rules
+
+<div class="mc-split" markdown>
+<div markdown>
+<ol class="steps">
+<li>In the <b>SLA</b> card, pick <b>Apply to</b>: the whole organization, or one application environment.</li>
+<li>Under <b>Targets</b>, set the INFRA and APP targets and the share of the error budget that marks an application <b>At risk</b>.</li>
+<li>Under <b>What counts</b>, choose how maintenance and no-data minutes count, and which kinds of resource count in INFRA.</li>
+<li>Under <b>Tiers</b>, choose each tier's rule (every member up, at least N up, or a percentage), and whether a Kubernetes node pool counts each node or as one member.</li>
+<li>Under <b>APP checks</b>, set after how many failed attempts in a row a check counts as down, and whether APP is up while every check passes or while any one does.</li>
+<li>Click <span class="ui">Save SLA settings</span>. The current month is worked out again.</li>
+</ol>
+<p>Each value shows what it inherits and from where. Leave a value empty to inherit it; <span class="ui">Inherit everything</span> removes the application environment's own values. The month's time zone is set for the whole organization only.</p>
+</div>
+<figure class="mc-shot" markdown>
+![The SLA card. Empty values inherit from the organization or the platform default.](../assets/shots/ops-settings-sla.png){ width="560" loading="lazy" }
+<figcaption>The SLA card. Empty values inherit from the organization or the platform default.</figcaption>
+</figure>
+</div>
+
+!!! note "Who can change these"
+    Owners and administrators save the alert and SLA settings; everyone else sees them read-only.

@@ -26,3 +26,12 @@ description: The terms used in MultiCloud Console and this guide.
 | **Hub and spoke** | A network layout where shared hub networks connect to many spoke networks. |
 | **DR** | Disaster recovery: standby resources kept ready to take over. |
 | **Forecast** | A server's expected CPU and memory in the coming days, worked out from its history. |
+| **SLA** | The availability an application must reach in a month, such as 99.9%. |
+| **INFRA** | Availability of the cloud resources under an application, as their providers report it. |
+| **APP** | Availability of an application as the platform's HTTP(S) and TCP checks see it. |
+| **Error budget** | The minutes an application may be down in a month and still meet its target. |
+| **Tier** | A layer of an application for the SLA: entry, application, data or messaging. |
+| **Maintenance window** | A planned period whose down minutes do not count against the SLA. |
+| **Not measured** | A resource or application with no availability signal from its provider, or no APP checks. It is left out, not guessed. |
+| **Alert** | A risky change or a resource left out of every business application, listed under Operations › Alerts. |
+| **Unlinked resource** | A resource in no business application. |
