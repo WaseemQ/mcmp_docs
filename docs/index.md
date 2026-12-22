@@ -32,7 +32,7 @@ hide:
 <a class="mc-card ch-inventory" href="inventory/"><span class="mc-num">3</span><b>Inventory</b><span>Every resource, by type, with its details, cost, changes and connections.</span></a>
 <a class="mc-card ch-cmdb" href="cmdb/changes/"><span class="mc-num">4</span><b>CMDB</b><span>What changed and how risky it was, business applications and the network map.</span></a>
 <a class="mc-card ch-cost" href="cost/overview/"><span class="mc-num">5</span><b>Cost</b><span>Estimated spend, sharp moves and ways to save.</span></a>
-<a class="mc-card ch-operations" href="operations/capacity-planning/"><span class="mc-num">6</span><b>Operations</b><span>Capacity forecasts and CPU, memory, network and disk metrics.</span></a>
+<a class="mc-card ch-operations" href="operations/capacity-planning/"><span class="mc-num">6</span><b>Operations</b><span>Capacity forecasts, metrics, SLA and alerts.</span></a>
 <a class="mc-card ch-configurations" href="configurations/cloud-accounts/"><span class="mc-num">7</span><b>Configurations</b><span>Cloud accounts, discovery, users, groups and organizations.</span></a>
 <a class="mc-card ch-settings" href="settings/notifications/"><span class="mc-num">8</span><b>Settings</b><span>Scheduled change emails, your profile and the theme.</span></a>
 <a class="mc-card ch-ai" href="ai-assistant/"><span class="mc-num">9</span><b>AI assistant</b><span>Ask about your clouds in plain language.</span></a>

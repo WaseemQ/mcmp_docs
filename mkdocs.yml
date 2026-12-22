@@ -88,6 +88,8 @@ nav:
   - Operations:
       - Capacity planning: operations/capacity-planning.md
       - Metrics: operations/metrics.md
+      - SLA: operations/sla.md
+      - Alerts: operations/alerts.md
       - Operations settings: operations/settings.md
   - Configurations:
       - Cloud accounts: configurations/cloud-accounts.md

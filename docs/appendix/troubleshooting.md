@@ -28,3 +28,12 @@ description: Answers to the questions new users ask most.
 
 ??? question "The numbers differ from my cloud bill"
     Costs are list-price estimates. Discounts, commitments, credits and usage-metered charges are not included.
+
+??? question "An application's SLA reads Not measured"
+    INFRA counts only resources whose provider publishes an availability signal, such as servers. If every resource of the application lacks one, for example only load balancers or managed PostgreSQL, INFRA reads Not measured. Add APP checks to measure the application itself.
+
+??? question "A resource shows many no-data minutes on its SLA tab"
+    The provider sent no reading for those minutes. They are left out by default, so they do not lower availability. You can count them as up or down in **Operations › Settings › SLA**.
+
+??? question "An unlinked resource is not alerted yet"
+    It is alerted after the days set in **Operations › Settings › Alerts** (7 by default), and only if it costs at least the minimum set there. The **Unlinked now** tab on the Alerts page lists it already.

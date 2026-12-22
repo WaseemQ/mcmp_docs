@@ -53,7 +53,25 @@ hide:
 <li>Click a key figure tile, for example <span class="ui">Resources</span>, to open the page behind it.</li>
 <li>In <b>Change risk</b>, click a level such as <b>High</b> to open those changes in CMDB › Changes, already filtered.</li>
 <li>In <b>Capacity risk</b>, click a server to open its capacity forecast.</li>
+<li>In <b>SLA this month</b>, click a breached or at-risk application to open its SLA page.</li>
 </ol>
+
+## See which applications missed their SLA
+
+<div class="mc-split" markdown>
+<div markdown>
+<ol class="steps">
+<li>Scroll to <b>SLA this month</b>.</li>
+<li>The bars count application environments that breached their target, are at risk, meet it, or are not measured.</li>
+<li><b>Breached and at risk</b> lists them worst first, with INFRA or APP, the error budget used and the incidents. Click one for its SLA page.</li>
+<li>Pick one business application at the top right to see only its environments, or click <span class="ui">SLA →</span> for the full list.</li>
+</ol>
+</div>
+<figure class="mc-shot" markdown>
+![The SLA this month panel.](assets/shots/overview-sla.png){ width="560" loading="lazy" }
+<figcaption>The SLA this month panel.</figcaption>
+</figure>
+</div>
 
 !!! tip "New organization?"
     The <b>Getting started</b> panel at the bottom shows the setup steps and how far along you are. Start with <span class="ui">Connect account</span>.

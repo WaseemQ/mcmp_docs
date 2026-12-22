@@ -29,16 +29,21 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | | Viewer | Auditor | Operator | Admin | Owner |
 | --- | :-: | :-: | :-: | :-: | :-: |
 | See resources, costs, metrics and the network map | ✓ | ✓ | ✓ | ✓ | ✓ |
+| See the SLA of business applications | ✓ | ✓ | ✓ | ✓ | ✓ |
 | See the change history | | ✓ | ✓ | ✓ | ✓ |
 | See every notification in the organization | | ✓ | | ✓ | ✓ |
+| See alerts | | ✓ | ✓ | ✓ | ✓ |
 | Edit resources, delete them from the inventory | | | ✓ | ✓ | ✓ |
 | Define business applications and their resources | | | ✓ | ✓ | ✓ |
 | Save network map positions, name external peers and network ranges | | | ✓ | ✓ | ✓ |
+| Acknowledge alerts | | | ✓ | ✓ | ✓ |
+| Add and edit SLA maintenance windows | | | ✓ | ✓ | ✓ |
 | Create email notifications for people in the organization | | | ✓ | ✓ | ✓ |
 | Send notifications to outside email addresses | | | | ✓ | ✓ |
 | Edit or delete someone else's notification | | | | ✓ | ✓ |
 | Change CMDB settings: threshold, spot instances, risk scoring | | | | ✓ | ✓ |
-| Change operations settings | | | | ✓ | ✓ |
+| Change operations settings: capacity, alerts and SLA | | | | ✓ | ✓ |
+| Add, edit and pause SLA APP checks | | | | ✓ | ✓ |
 | Invite people, change their groups, disable or remove them | | | | ✓ | ✓ |
 | Create and edit groups | | | | ✓ | ✓ |
 | Delete the whole change history | | | | ✓ | ✓ |
