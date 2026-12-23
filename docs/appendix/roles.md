@@ -29,7 +29,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | | Viewer | Auditor | Operator | Admin | Owner |
 | --- | :-: | :-: | :-: | :-: | :-: |
 | See resources, costs, metrics and the network map | ✓ | ✓ | ✓ | ✓ | ✓ |
-| See the SLA of business applications | ✓ | ✓ | ✓ | ✓ | ✓ |
+| See the SLA of environments and business applications | ✓ | ✓ | ✓ | ✓ | ✓ |
 | See the change history | | ✓ | ✓ | ✓ | ✓ |
 | See every notification in the organization | | ✓ | | ✓ | ✓ |
 | See alerts | | ✓ | ✓ | ✓ | ✓ |
@@ -43,7 +43,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | Edit or delete someone else's notification | | | | ✓ | ✓ |
 | Change CMDB settings: threshold, spot instances, risk scoring | | | | ✓ | ✓ |
 | Change operations settings: capacity, alerts and SLA | | | | ✓ | ✓ |
-| Add, edit and pause SLA APP checks | | | | ✓ | ✓ |
+| Add, edit and pause SLA APP checks, restore dismissed endpoints | | | | ✓ | ✓ |
 | Invite people, change their groups, disable or remove them | | | | ✓ | ✓ |
 | Create and edit groups | | | | ✓ | ✓ |
 | Delete the whole change history | | | | ✓ | ✓ |

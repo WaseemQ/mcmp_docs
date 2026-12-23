@@ -94,7 +94,7 @@ hide:
 <li>Open a server, database or other resource and go to the <span class="ui">SLA</span> tab.</li>
 <li>Read its availability for the month, a strip of its days, and its minutes up, down, in maintenance, stopped and with no data.</li>
 <li>Pick another month at the top right.</li>
-<li><b>Business applications</b> lists the applications and tiers it counts in, with its INFRA outages. Click one for its SLA page.</li>
+<li><b>Organization</b> names the environment whose SLA it counts in, and <b>Business applications</b> the applications and tiers, each with its INFRA outages. Click one for its SLA page.</li>
 </ol>
 <p>A resource whose provider publishes no availability signal reads <b>Not measured</b>. See [SLA](operations/sla.md).</p>
 </div>

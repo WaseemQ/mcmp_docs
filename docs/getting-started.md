@@ -117,6 +117,7 @@ A new organization is empty until it is connected to a cloud. Work through this 
 <li><b>Connect a cloud account</b><br><small>Configurations › Cloud Accounts › <span class="ui">Add cloud account</span>, then follow the wizard. See <a href="../configurations/cloud-accounts/">Cloud accounts</a>.</small></li>
 <li><b>Run discovery</b><br><small>Discovery reads the account and fills the inventory, costs and change history. The first run can take several minutes.</small></li>
 <li><b>Explore the Overview</b><br><small>Key figures, the riskiest recent changes and servers running out of room.</small></li>
+<li><b>See your SLA</b><br><small>Operations › SLA measures every environment once discovery has run, and adds APP checks for your public load balancers by itself. If your firewall only lets known addresses in, allow the platform's address. See <a href="../operations/sla/">SLA</a>.</small></li>
 <li><b>Invite your team</b><br><small>Configurations › Users › <span class="ui">Invite users</span>, and put each person in the group they need.</small></li>
 <li><b>Get a daily email of risky changes</b><br><small>Settings › Notifications › <span class="ui">New email notification</span>, with Minimum risk set to High.</small></li>
 </ul>

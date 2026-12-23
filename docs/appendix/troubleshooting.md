@@ -32,6 +32,15 @@ description: Answers to the questions new users ask most.
 ??? question "An application's SLA reads Not measured"
     INFRA counts only resources whose provider publishes an availability signal, such as servers. If every resource of the application lacks one, for example only load balancers or managed PostgreSQL, INFRA reads Not measured. Add APP checks to measure the application itself.
 
+??? question "An endpoint was not added as an APP check"
+    Open **Operations › SLA › APP checks**, pick its scope and read **Candidates from the CMDB**. *Did not answer*: the platform could not reach it (often a firewall that only lets known addresses in; ask your platform contact for the address checks come from); it is tried again after 24 hours. *Over the limit*: raise **Most per scope** in **Operations › Settings › SLA**. *Dismissed*: someone deleted its check; click **Restore**. Only public addresses of load balancers and DNS names in the CMDB are found.
+
+??? question "An APP check reads paused: source removed"
+    The load balancer listener or DNS name it was made from is no longer in the CMDB. It resumes by itself if it comes back; delete it if it is gone for good.
+
+??? question "A resource is in the wrong environment SLA"
+    Put it in a business application environment, or name its compartment, project or resource group with the environment (for example *prod* or *dr*). See [Which environment a resource is in](../operations/sla.md#which-environment-a-resource-is-in).
+
 ??? question "A resource shows many no-data minutes on its SLA tab"
     The provider sent no reading for those minutes. They are left out by default, so they do not lower availability. You can count them as up or down in **Operations › Settings › SLA**.
 
