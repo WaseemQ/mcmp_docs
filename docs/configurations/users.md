@@ -18,10 +18,10 @@ description: "The people in your organization and their invitations."
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cfg-users.png" width="980" alt="The Users page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-l" style="left:84.08%;top:13.89%" data-n="1" aria-label="1. Invite users"><span>1</span><span class="mc-tip"><b>Invite users</b>Invite people by email and choose their groups; the groups decide what they can do. Invitations last 7 days.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:21.00%" data-n="2" aria-label="2. Status"><span>2</span><span class="mc-tip"><b>Status</b>Members, active, pending invitations and disabled. Click a tile to list them.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:32.67%" data-n="3" aria-label="3. Filters"><span>3</span><span class="mc-tip"><b>Filters</b>Search by name or email, and filter by role, status or group.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:41.67%" data-n="4" aria-label="4. Members"><span>4</span><span class="mc-tip"><b>Members</b>Change a member&#x27;s groups, resend or revoke an invitation, disable or remove someone.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:86.75%;top:11.44%" data-n="1" aria-label="1. Invite users"><span>1</span><span class="mc-tip"><b>Invite users</b>Invite people by email and choose their groups; the groups decide what they can do. Invitations last 7 days.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:17.33%" data-n="2" aria-label="2. Status"><span>2</span><span class="mc-tip"><b>Status</b>Members, active, pending invitations and disabled. Click a tile to list them.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:3.80%;top:28.17%" data-n="3" aria-label="3. Filters"><span>3</span><span class="mc-tip"><b>Filters</b>Search by name or email, and filter by role, status or group.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.78%;top:34.54%" data-n="4" aria-label="4. Members"><span>4</span><span class="mc-tip"><b>Members</b>Change a member&#x27;s groups, resend or revoke an invitation, disable or remove someone.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

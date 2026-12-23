@@ -18,10 +18,10 @@ description: "Tune when a cost change counts as an anomaly, and what the recomme
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cost-settings.png" width="980" alt="The Cost settings page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:14.08%;top:22.02%" data-n="1" aria-label="1. Anomaly thresholds"><span>1</span><span class="mc-tip"><b>Anomaly thresholds</b>How big a change, in percent and dollars, and over how many days, before it shows as an anomaly.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:14.08%;top:72.71%" data-n="2" aria-label="2. Recommendations"><span>2</span><span class="mc-tip"><b>Recommendations</b>Choose whether disaster-recovery resources, which sit idle on purpose, are included in recommendations and savings.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:14.08%;top:92.41%" data-n="3" aria-label="3. Save"><span>3</span><span class="mc-tip"><b>Save</b>Save your changes. Anomalies and savings refresh straight away.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:29.59%;top:92.41%" data-n="4" aria-label="4. Reset"><span>4</span><span class="mc-tip"><b>Reset</b>Put the defaults back in the form. Nothing changes until you save.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:20.07%;top:19.16%" data-n="1" aria-label="1. Anomaly thresholds"><span>1</span><span class="mc-tip"><b>Anomaly thresholds</b>How big a change, in percent and dollars, and over how many days, before it shows as an anomaly.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:20.07%;top:63.40%" data-n="2" aria-label="2. Recommendations"><span>2</span><span class="mc-tip"><b>Recommendations</b>Choose whether disaster-recovery resources, which sit idle on purpose, are included in recommendations and savings.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:20.07%;top:80.62%" data-n="3" aria-label="3. Save"><span>3</span><span class="mc-tip"><b>Save</b>Save your changes. Anomalies and savings refresh straight away.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:32.99%;top:80.62%" data-n="4" aria-label="4. Reset"><span>4</span><span class="mc-tip"><b>Reset</b>Put the defaults back in the form. Nothing changes until you save.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

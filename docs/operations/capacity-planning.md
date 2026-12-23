@@ -18,10 +18,10 @@ description: "A forecast of every server's CPU and memory, worked out from its r
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-ops-capacity.png" width="980" alt="The Capacity planning page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:10.04%" data-n="1" aria-label="1. Status"><span>1</span><span class="mc-tip"><b>Status</b>How many servers will saturate, are over their limit now, are rising or are healthy. Click a tile to list them.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:19.17%" data-n="2" aria-label="2. Filters"><span>2</span><span class="mc-tip"><b>Filters</b>Search by server, account or compartment, and filter by status, what drives the risk, or account. You can share the link of a filtered view.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:22.58%" data-n="3" aria-label="3. Servers"><span>3</span><span class="mc-tip"><b>Servers</b>Each server&#x27;s CPU and memory now and in the coming days, and when it reaches its limit. Click a row for its forecast chart.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:7.38%" data-n="4" aria-label="4. Export"><span>4</span><span class="mc-tip"><b>Export</b>Download the servers shown as PDF or Excel.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:8.31%" data-n="1" aria-label="1. Status"><span>1</span><span class="mc-tip"><b>Status</b>How many servers will saturate, are over their limit now, are rising or are healthy. Click a tile to list them.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:13.23%" data-n="2" aria-label="2. Filters"><span>2</span><span class="mc-tip"><b>Filters</b>Search by server, account or compartment, and filter by status, what drives the risk, or account. You can share the link of a filtered view.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:16.82%" data-n="3" aria-label="3. Servers"><span>3</span><span class="mc-tip"><b>Servers</b>Each server&#x27;s CPU and memory now and in the coming days, and when it reaches its limit. Click a row for its forecast chart.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:87.07%;top:5.49%" data-n="4" aria-label="4. Export"><span>4</span><span class="mc-tip"><b>Export</b>Download the servers shown as PDF or Excel.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

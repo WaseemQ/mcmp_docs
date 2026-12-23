@@ -18,8 +18,8 @@ description: "Your own account settings. They apply to you only, not to the rest
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-settings-profile.png" width="980" alt="The Profile page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:7.55%;top:21.44%" data-n="1" aria-label="1. Profile"><span>1</span><span class="mc-tip"><b>Profile</b>The account you are signed in with.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:28.06%;top:34.00%" data-n="2" aria-label="2. Email and environment"><span>2</span><span class="mc-tip"><b>Email and environment</b>Your sign-in email, and which environment and version of the console you are using. Quote these when you report a problem.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:14.63%;top:17.69%" data-n="1" aria-label="1. Profile"><span>1</span><span class="mc-tip"><b>Profile</b>The account you are signed in with.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:31.69%;top:28.66%" data-n="2" aria-label="2. Email and environment"><span>2</span><span class="mc-tip"><b>Email and environment</b>Your sign-in email, and which environment and version of the console you are using. Quote these when you report a problem.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

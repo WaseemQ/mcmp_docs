@@ -18,11 +18,11 @@ description: "An estimated monthly cost for your resources, worked out from list
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cost-overview.png" width="980" alt="The Cost overview page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-l" style="left:75.61%;top:11.37%" data-n="1" aria-label="1. Savings"><span>1</span><span class="mc-tip"><b>Savings</b>Estimated monthly savings found. Click to see the recommendations.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:17.20%" data-n="2" aria-label="2. Key figures"><span>2</span><span class="mc-tip"><b>Key figures</b>Estimated monthly spend, how many resources could be priced, potential savings and the average per resource.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:29.12%" data-n="3" aria-label="3. Trend"><span>3</span><span class="mc-tip"><b>Trend</b>Estimated monthly spend, day by day, over the last 30 days.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:56.84%;top:29.12%" data-n="4" aria-label="4. Breakdown"><span>4</span><span class="mc-tip"><b>Breakdown</b>Estimated spend by cloud provider and by type of service.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:58.42%" data-n="5" aria-label="5. Most expensive resources"><span>5</span><span class="mc-tip"><b>Most expensive resources</b>The resources that cost the most, compared with others of their kind.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:81.80%;top:11.44%" data-n="1" aria-label="1. Savings"><span>1</span><span class="mc-tip"><b>Savings</b>Estimated monthly savings found. Click to see the recommendations.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:17.33%" data-n="2" aria-label="2. Key figures"><span>2</span><span class="mc-tip"><b>Key figures</b>Estimated monthly spend, how many resources could be priced, potential savings and the average per resource.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:29.40%" data-n="3" aria-label="3. Trend"><span>3</span><span class="mc-tip"><b>Trend</b>Estimated monthly spend, day by day, over the last 30 days.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:56.76%;top:29.40%" data-n="4" aria-label="4. Breakdown"><span>4</span><span class="mc-tip"><b>Breakdown</b>Estimated spend by cloud provider and by type of service.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:56.40%" data-n="5" aria-label="5. Most expensive resources"><span>5</span><span class="mc-tip"><b>Most expensive resources</b>The resources that cost the most, compared with others of their kind.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

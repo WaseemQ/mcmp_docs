@@ -18,10 +18,10 @@ description: "Groups give their members a role in your organization. A user's ac
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cfg-groups.png" width="980" alt="The Groups page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-l" style="left:82.24%;top:13.89%" data-n="1" aria-label="1. Create group"><span>1</span><span class="mc-tip"><b>Create group</b>Make a group with a name, a description and the role its members get.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:21.00%" data-n="2" aria-label="2. A group"><span>2</span><span class="mc-tip"><b>A group</b>Edit the group, or delete it if it is not a built-in one.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:5.41%;top:26.78%" data-n="3" aria-label="3. Role"><span>3</span><span class="mc-tip"><b>Role</b>The role every member of this group gets.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:5.41%;top:37.44%" data-n="4" aria-label="4. Members"><span>4</span><span class="mc-tip"><b>Members</b>Add people to the group or remove them.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:85.23%;top:11.44%" data-n="1" aria-label="1. Create group"><span>1</span><span class="mc-tip"><b>Create group</b>Make a group with a name, a description and the role its members get.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:17.33%" data-n="2" aria-label="2. A group"><span>2</span><span class="mc-tip"><b>A group</b>Edit the group, or delete it if it is not a built-in one.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:4.48%;top:22.17%" data-n="3" aria-label="3. Role"><span>3</span><span class="mc-tip"><b>Role</b>The role every member of this group gets.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:4.48%;top:30.96%" data-n="4" aria-label="4. Members"><span>4</span><span class="mc-tip"><b>Members</b>Add people to the group or remove them.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
