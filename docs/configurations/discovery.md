@@ -18,13 +18,13 @@ description: "Discovery reads your cloud accounts and updates the inventory, cos
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cfg-discovery.png" width="980" alt="The Discovery page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:7.54%" data-n="1" aria-label="1. Schedule"><span>1</span><span class="mc-tip"><b>Schedule</b>How many accounts are scanned automatically and when the last scan ran.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:10.04%" data-n="2" aria-label="2. Run it now"><span>2</span><span class="mc-tip"><b>Run it now</b>Scan one account now with its stored credential, step by step.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.37%;top:14.75%" data-n="3" aria-label="3. Steps"><span>3</span><span class="mc-tip"><b>Steps</b>Go back to any step you have already done.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:32.00%" data-n="4" aria-label="4. Run log"><span>4</span><span class="mc-tip"><b>Run log</b>Every run, manual and scheduled. Expand one to see what it found and changed, or run it again.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.37%;top:37.71%" data-n="5" aria-label="5. Find a run"><span>5</span><span class="mc-tip"><b>Find a run</b>Search by account, run, region or error, and filter by account, provider, status or trigger.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:5.41%;top:35.50%" data-n="6" aria-label="6. Export"><span>6</span><span class="mc-tip"><b>Export</b>Download the runs shown as CSV.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:84.80%;top:5.21%" data-n="7" aria-label="7. Refresh"><span>7</span><span class="mc-tip"><b>Refresh</b>Reload accounts, credentials and runs.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:9.54%" data-n="1" aria-label="1. Schedule"><span>1</span><span class="mc-tip"><b>Schedule</b>How many accounts are scanned automatically and when the last scan ran.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:12.72%" data-n="2" aria-label="2. Run it now"><span>2</span><span class="mc-tip"><b>Run it now</b>Scan one account now with its stored credential, step by step.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.78%;top:17.65%" data-n="3" aria-label="3. Steps"><span>3</span><span class="mc-tip"><b>Steps</b>Go back to any step you have already done.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:39.52%" data-n="4" aria-label="4. Run log"><span>4</span><span class="mc-tip"><b>Run log</b>Every run, manual and scheduled. Expand one to see what it found and changed, or run it again.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.78%;top:44.45%" data-n="5" aria-label="5. Find a run"><span>5</span><span class="mc-tip"><b>Find a run</b>Search by account, run, region or error, and filter by account, provider, status or trigger.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:82.79%;top:40.61%" data-n="6" aria-label="6. Export"><span>6</span><span class="mc-tip"><b>Export</b>Download the runs shown as CSV.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:88.17%;top:6.58%" data-n="7" aria-label="7. Refresh"><span>7</span><span class="mc-tip"><b>Refresh</b>Reload accounts, credentials and runs.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
