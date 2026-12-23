@@ -18,13 +18,13 @@ description: "The cloud accounts MultiCloud Console reads. Each one needs a read
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cfg-cloud-accounts.png" width="980" alt="The Cloud accounts page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-l" style="left:78.37%;top:6.18%" data-n="1" aria-label="1. Add cloud account"><span>1</span><span class="mc-tip"><b>Add cloud account</b>Connect an AWS, Azure, Google Cloud or Oracle account. A guided setup asks for the account, a read-only credential and the regions.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:5.00%;top:15.68%" data-n="2" aria-label="2. Status"><span>2</span><span class="mc-tip"><b>Status</b>How many accounts you have, how many are active and how many need attention.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:5.00%;top:13.50%" data-n="3" aria-label="3. Search"><span>3</span><span class="mc-tip"><b>Search</b>Find an account by name, id or provider.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:9.35%" data-n="4" aria-label="4. Accounts"><span>4</span><span class="mc-tip"><b>Accounts</b>Pick an account to see and change its settings.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:34.29%;top:9.35%" data-n="5" aria-label="5. Account details"><span>5</span><span class="mc-tip"><b>Account details</b>Rename the account and see its provider, id, status and when it was last checked.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:34.29%;top:74.04%" data-n="6" aria-label="6. Credential"><span>6</span><span class="mc-tip"><b>Credential</b>Add, test, rotate or revoke the read-only credential. Without one, discovery cannot scan the account.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:34.29%;top:41.05%" data-n="7" aria-label="7. Regions"><span>7</span><span class="mc-tip"><b>Regions</b>Choose which regions each scan covers, then save.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:80.96%;top:6.41%" data-n="1" aria-label="1. Add cloud account"><span>1</span><span class="mc-tip"><b>Add cloud account</b>Connect an AWS, Azure, Google Cloud or Oracle account. A guided setup asks for the account, a read-only credential and the regions.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:5.90%;top:17.92%" data-n="2" aria-label="2. Status"><span>2</span><span class="mc-tip"><b>Status</b>How many accounts you have, how many are active and how many need attention.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:5.16%;top:14.07%" data-n="3" aria-label="3. Search"><span>3</span><span class="mc-tip"><b>Search</b>Find an account by name, id or provider.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:3.74%;top:9.71%" data-n="4" aria-label="4. Accounts"><span>4</span><span class="mc-tip"><b>Accounts</b>Pick an account to see and change its settings.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:29.59%;top:9.71%" data-n="5" aria-label="5. Account details"><span>5</span><span class="mc-tip"><b>Account details</b>Rename the account and see its provider, id, status and when it was last checked.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:29.59%;top:74.61%" data-n="6" aria-label="6. Credential"><span>6</span><span class="mc-tip"><b>Credential</b>Add, test, rotate or revoke the read-only credential. Without one, discovery cannot scan the account.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:29.59%;top:42.77%" data-n="7" aria-label="7. Regions"><span>7</span><span class="mc-tip"><b>Regions</b>Choose which regions each scan covers, then save.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

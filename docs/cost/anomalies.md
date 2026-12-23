@@ -18,10 +18,10 @@ description: "Resources and total spend whose estimated cost moved sharply. What
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cost-anomalies.png" width="980" alt="The Cost anomalies page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:21.00%" data-n="1" aria-label="1. Total spend"><span>1</span><span class="mc-tip"><b>Total spend</b>How your organization&#x27;s and each account&#x27;s total estimated spend moved.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:39.44%" data-n="2" aria-label="2. Severity"><span>2</span><span class="mc-tip"><b>Severity</b>Show only critical, high, medium or low anomalies. Click again to clear.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:77.96%;top:39.78%" data-n="3" aria-label="3. Price-list changes"><span>3</span><span class="mc-tip"><b>Price-list changes</b>Include changes caused only by a provider changing its prices, not by anything you did.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:43.67%" data-n="4" aria-label="4. Resources"><span>4</span><span class="mc-tip"><b>Resources</b>Resources whose monthly cost moved, biggest change first, with the cause. Click one to open its details.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:17.45%" data-n="1" aria-label="1. Total spend"><span>1</span><span class="mc-tip"><b>Total spend</b>How your organization&#x27;s and each account&#x27;s total estimated spend moved.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:32.89%" data-n="2" aria-label="2. Severity"><span>2</span><span class="mc-tip"><b>Severity</b>Show only critical, high, medium or low anomalies. Click again to clear.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:81.63%;top:33.13%" data-n="3" aria-label="3. Price-list changes"><span>3</span><span class="mc-tip"><b>Price-list changes</b>Include changes caused only by a provider changing its prices, not by anything you did.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:36.34%" data-n="4" aria-label="4. Resources"><span>4</span><span class="mc-tip"><b>Resources</b>Resources whose monthly cost moved, biggest change first, with the cause. Click one to open its details.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

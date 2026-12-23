@@ -18,10 +18,10 @@ description: "The credentials discovery uses to read a cloud account. Secret mat
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cfg-credentials.png" width="980" alt="The Cloud credentials page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:16.09%" data-n="1" aria-label="1. Credentials"><span>1</span><span class="mc-tip"><b>Credentials</b>Every credential of the organization, with its account and status. Search, and select one to see its details.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:81.33%;top:10.64%" data-n="2" aria-label="2. Add a credential"><span>2</span><span class="mc-tip"><b>Add a credential</b>Add another credential to this cloud account.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:34.29%;top:16.09%" data-n="3" aria-label="3. Details"><span>3</span><span class="mc-tip"><b>Details</b>Test the credential against the cloud, make it the account&#x27;s default, or rotate it when the key changes.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:34.29%;top:79.06%" data-n="4" aria-label="4. Revoke"><span>4</span><span class="mc-tip"><b>Revoke</b>Revoking stops discovery for the account until it has a valid credential again. The account and its assets stay.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:3.74%;top:16.43%" data-n="1" aria-label="1. Credentials"><span>1</span><span class="mc-tip"><b>Credentials</b>Every credential of the organization, with its account and status. Search, and select one to see its details.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:83.39%;top:10.85%" data-n="2" aria-label="2. Add a credential"><span>2</span><span class="mc-tip"><b>Add a credential</b>Add another credential to this cloud account.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:29.59%;top:16.43%" data-n="3" aria-label="3. Details"><span>3</span><span class="mc-tip"><b>Details</b>Test the credential against the cloud, make it the account&#x27;s default, or rotate it when the key changes.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:29.59%;top:79.53%" data-n="4" aria-label="4. Revoke"><span>4</span><span class="mc-tip"><b>Revoke</b>Revoking stops discovery for the account until it has a valid credential again. The account and its assets stay.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

@@ -20,13 +20,13 @@ hide:
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../assets/shots/p-inventory.png" width="980" alt="The Inventory page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:1.43%;top:6.22%" data-n="1" aria-label="1. Asset types"><span>1</span><span class="mc-tip"><b>Asset types</b>Pick a type to list it: scopes, servers, volumes, databases, networks, load balancers and more. Networks and Identities have sub-types at the top of the page.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:26.53%;top:20.11%" data-n="2" aria-label="2. Search"><span>2</span><span class="mc-tip"><b>Search</b>Type to filter the resources of the selected type.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:30.20%;top:18.78%" data-n="3" aria-label="3. Filters"><span>3</span><span class="mc-tip"><b>Filters</b>Narrow the list with the filters for this type, such as provider, state or role. The X clears them.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:88.78%;top:12.89%" data-n="4" aria-label="4. Actions"><span>4</span><span class="mc-tip"><b>Actions</b>Refresh the list. When you tick rows, delete the selected resources from here.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:24.49%;top:25.00%" data-n="5" aria-label="5. The list"><span>5</span><span class="mc-tip"><b>The list</b>The resources of the selected type, in the view you picked.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:24.49%;top:29.00%" data-n="6" aria-label="6. Resource details"><span>6</span><span class="mc-tip"><b>Resource details</b>Click a row to open its details: properties, estimated cost, change history, tags and how it connects to other resources.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:24.49%;top:93.67%" data-n="7" aria-label="7. Pages"><span>7</span><span class="mc-tip"><b>Pages</b>Move between pages of results.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:0.50%;top:5.19%" data-n="1" aria-label="1. Asset types"><span>1</span><span class="mc-tip"><b>Asset types</b>Pick a type to list it: scopes, servers, volumes, databases, networks, load balancers and more. Networks and Identities have sub-types at the top of the page.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:22.11%;top:16.73%" data-n="2" aria-label="2. Search"><span>2</span><span class="mc-tip"><b>Search</b>Type to filter the resources of the selected type.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:40.48%;top:16.73%" data-n="3" aria-label="3. Filters"><span>3</span><span class="mc-tip"><b>Filters</b>Narrow the list with the filters for this type, such as provider, state or role. The X clears them.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:90.67%;top:10.74%" data-n="4" aria-label="4. Actions"><span>4</span><span class="mc-tip"><b>Actions</b>Refresh the list. When you tick rows, delete the selected resources from here.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:20.41%;top:20.86%" data-n="5" aria-label="5. The list"><span>5</span><span class="mc-tip"><b>The list</b>The resources of the selected type, in the view you picked.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:20.41%;top:24.20%" data-n="6" aria-label="6. Resource details"><span>6</span><span class="mc-tip"><b>Resource details</b>Click a row to open its details: properties, estimated cost, change history, tags and how it connects to other resources.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:20.41%;top:94.75%" data-n="7" aria-label="7. Pages"><span>7</span><span class="mc-tip"><b>Pages</b>Move between pages of results.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

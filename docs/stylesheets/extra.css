@@ -286,3 +286,18 @@
 @media (max-width: 860px) { .md-typeset .mc-personas { grid-template-columns: 1fr; } }
 .md-typeset .mc-card[class*="ch-"] .mc-num { background: linear-gradient(135deg, var(--ch), var(--ch2)); box-shadow: 0 6px 14px color-mix(in srgb, var(--ch) 35%, transparent); }
 .md-typeset .mc-card[class*="ch-"]:hover { border-color: var(--ch); box-shadow: 0 12px 28px color-mix(in srgb, var(--ch) 18%, transparent); }
+
+/* Question boxes (Troubleshooting and FAQs): neutral border, brand icon, instead of Material's green. */
+.md-typeset .admonition.question, .md-typeset details.question {
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px; box-shadow: none;
+}
+.md-typeset .question > .admonition-title, .md-typeset .question > summary {
+  background-color: transparent; border: 0; font-weight: 600;
+}
+.md-typeset .question > .admonition-title::before, .md-typeset .question > summary::before {
+  background-color: var(--md-primary-fg-color);
+}
+.md-typeset details.question[open] > summary { border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset .question > summary::after { color: var(--md-default-fg-color--light); }
+[data-md-color-scheme="slate"] .md-typeset .question > .admonition-title::before,
+[data-md-color-scheme="slate"] .md-typeset .question > summary::before { background-color: var(--md-accent-fg-color); }

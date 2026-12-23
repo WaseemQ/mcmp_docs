@@ -18,14 +18,14 @@ description: "Group your resources into the applications they serve, per environ
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cmdb-apps.png" width="980" alt="The Business applications page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:1.43%;top:6.22%" data-n="1" aria-label="1. Applications"><span>1</span><span class="mc-tip"><b>Applications</b>Your defined applications, with their environments, cost and alerts. Below them, load balancers that no application has claimed yet: click one to define an application on it.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:19.39%;top:8.00%" data-n="2" aria-label="2. New application"><span>2</span><span class="mc-tip"><b>New application</b>Define an application that sits behind no load balancer, such as a back-end or management system.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:1.43%;top:11.67%" data-n="3" aria-label="3. Search"><span>3</span><span class="mc-tip"><b>Search</b>Find an application or a load balancer by name.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:28.37%;top:14.89%" data-n="4" aria-label="4. Environments"><span>4</span><span class="mc-tip"><b>Environments</b>Switch between the application&#x27;s environments, such as Production and DR. Each environment&#x27;s menu adds entry points, app servers, a data tier, messaging or a tag rule.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:28.37%;top:22.33%" data-n="5" aria-label="5. Key figures"><span>5</span><span class="mc-tip"><b>Key figures</b>Monthly cost (click for the breakdown by component), SLA this month (INFRA and APP against the target; click it for the SLA page) and recent changes for the selected environment.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:26.73%;top:6.22%" data-n="6" aria-label="6. The map"><span>6</span><span class="mc-tip"><b>The map</b>How the application fits together: from its load balancers to the servers, databases and networks behind them. Click any resource for its details.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:65.31%;top:6.22%" data-n="7" aria-label="7. Details"><span>7</span><span class="mc-tip"><b>Details</b>The application&#x27;s definition and resources, or the details of the resource you clicked.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:94.90%;top:8.00%" data-n="8" aria-label="8. Application actions"><span>8</span><span class="mc-tip"><b>Application actions</b>Edit the application, add an environment, or delete the definition. Deleting keeps the resources.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:1.50%;top:7.90%" data-n="1" aria-label="1. Applications"><span>1</span><span class="mc-tip"><b>Applications</b>Your defined applications, with their environments, cost and alerts. Below them, load balancers that no application has claimed yet: click one to define an application on it.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:16.17%;top:6.67%" data-n="2" aria-label="2. New application"><span>2</span><span class="mc-tip"><b>New application</b>Define an application that sits behind no load balancer, such as a back-end or management system.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:10.00%;top:11.40%" data-n="3" aria-label="3. Search"><span>3</span><span class="mc-tip"><b>Search</b>Find an application or a load balancer by name.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:23.64%;top:12.27%" data-n="4" aria-label="4. Environments"><span>4</span><span class="mc-tip"><b>Environments</b>Switch between the application&#x27;s environments, such as Production and DR. Each environment&#x27;s menu adds entry points, app servers, a data tier, messaging or a tag rule.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:27.00%;top:17.80%" data-n="5" aria-label="5. Key figures"><span>5</span><span class="mc-tip"><b>Key figures</b>Monthly cost (click for the breakdown by component), SLA this month (INFRA and APP against the target; click it for the SLA page) and recent changes for the selected environment.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:37.00%;top:50.00%" data-n="6" aria-label="6. The map"><span>6</span><span class="mc-tip"><b>The map</b>How the application fits together: from its load balancers to the servers, databases and networks behind them. Click any resource for its details.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:72.00%;top:9.80%" data-n="7" aria-label="7. Details"><span>7</span><span class="mc-tip"><b>Details</b>The application&#x27;s definition and resources, or the details of the resource you clicked.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:95.75%;top:6.67%" data-n="8" aria-label="8. Application actions"><span>8</span><span class="mc-tip"><b>Application actions</b>Edit the application, add an environment, or delete the definition. Deleting keeps the resources.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
@@ -46,11 +46,11 @@ description: "Group your resources into the applications they serve, per environ
 
 <div class="mc-walk" data-interval="4200">
 <div class="mc-walk-head"><span class="mc-walk-badge">▶ Watch</span><b>Define an application in four steps</b><button type="button" class="mc-walk-play" aria-label="Pause">Pause</button></div>
-<div class="mc-walk-stage" style="aspect-ratio:1376/800">
-<img class="no-zoom mc-walk-frame is-on" src="../../assets/shots/w-app-1.png" width="1376" height="800" alt="Step 1" loading="lazy">
-<img class="no-zoom mc-walk-frame" src="../../assets/shots/w-app-2.png" width="1376" height="800" alt="Step 2" loading="lazy">
-<img class="no-zoom mc-walk-frame" src="../../assets/shots/w-app-3.png" width="1376" height="800" alt="Step 3" loading="lazy">
-<img class="no-zoom mc-walk-frame" src="../../assets/shots/w-app-4.png" width="1376" height="800" alt="Step 4" loading="lazy">
+<div class="mc-walk-stage" style="aspect-ratio:1572/800">
+<img class="no-zoom mc-walk-frame is-on" src="../../assets/shots/w-app-1.png" width="1572" height="800" alt="Step 1" loading="lazy">
+<img class="no-zoom mc-walk-frame" src="../../assets/shots/w-app-2.png" width="1572" height="800" alt="Step 2" loading="lazy">
+<img class="no-zoom mc-walk-frame" src="../../assets/shots/w-app-3.png" width="1572" height="800" alt="Step 3" loading="lazy">
+<img class="no-zoom mc-walk-frame" src="../../assets/shots/w-app-4.png" width="1572" height="800" alt="Step 4" loading="lazy">
 </div>
 <ol class="mc-walk-steps">
 <li class="is-on"><button type="button" data-i="0"><span class="mc-walk-n">1</span><span class="mc-walk-t">Click an <b>undefined application</b>: a load balancer that no application has claimed yet.</span><span class="mc-walk-fill"></span></button></li>

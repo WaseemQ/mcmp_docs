@@ -18,9 +18,9 @@ description: "Decide what the change history records and how changes are scored.
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cmdb-settings.png" width="980" alt="The CMDB settings page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:7.04%;top:8.04%" data-n="1" aria-label="1. Change threshold"><span>1</span><span class="mc-tip"><b>Change threshold</b>Small movements in counts, sizes and cost are left out of the history below this percentage. Structural changes are always kept.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:7.04%;top:30.42%" data-n="2" aria-label="2. Spot instances"><span>2</span><span class="mc-tip"><b>Spot instances</b>Track spot instance churn and report it, track it but leave it out of reports, or ignore it.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:7.04%;top:56.83%" data-n="3" aria-label="3. Change risk scoring"><span>3</span><span class="mc-tip"><b>Change risk scoring</b>Adjust how changes are scored, for the whole organization, one environment or one application. Saving rescores existing changes.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:14.20%;top:6.68%" data-n="1" aria-label="1. Change threshold"><span>1</span><span class="mc-tip"><b>Change threshold</b>Small movements in counts, sizes and cost are left out of the history below this percentage. Structural changes are always kept.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:14.20%;top:25.34%" data-n="2" aria-label="2. Spot instances"><span>2</span><span class="mc-tip"><b>Spot instances</b>Track spot instance churn and report it, track it but leave it out of reports, or ignore it.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:14.20%;top:47.36%" data-n="3" aria-label="3. Change risk scoring"><span>3</span><span class="mc-tip"><b>Change risk scoring</b>Adjust how changes are scored, for the whole organization, one environment or one application. Saving rescores existing changes.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

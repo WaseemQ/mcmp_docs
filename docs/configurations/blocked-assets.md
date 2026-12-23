@@ -18,8 +18,8 @@ description: "An asset you delete permanently from the inventory is listed here,
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-cfg-blocked-assets.png" width="980" alt="The Blocked assets page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:2.45%;top:22.78%" data-n="1" aria-label="1. Discovery blocklist"><span>1</span><span class="mc-tip"><b>Discovery blocklist</b>Each blocked asset with its kind and provider ID. Remove one from the list to let discovery find it again.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:88.16%;top:8.89%" data-n="2" aria-label="2. Refresh"><span>2</span><span class="mc-tip"><b>Refresh</b>Reload the list.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.04%;top:18.94%" data-n="1" aria-label="1. Discovery blocklist"><span>1</span><span class="mc-tip"><b>Discovery blocklist</b>Each blocked asset with its kind and provider ID. Remove one from the list to let discovery find it again.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:90.16%;top:7.41%" data-n="2" aria-label="2. Refresh"><span>2</span><span class="mc-tip"><b>Refresh</b>Reload the list.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

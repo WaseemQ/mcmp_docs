@@ -18,11 +18,11 @@ description: "CPU, memory, network and disk across your servers, by environment.
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-ops-metrics.png" width="980" alt="The Metrics page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:8.71%" data-n="1" aria-label="1. Filters"><span>1</span><span class="mc-tip"><b>Filters</b>Pick an environment and an account.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:73.37%;top:9.33%" data-n="2" aria-label="2. Time range"><span>2</span><span class="mc-tip"><b>Time range</b>From the last 24 hours to a year.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:11.92%" data-n="3" aria-label="3. Charts"><span>3</span><span class="mc-tip"><b>Charts</b>Average CPU and memory, with a band up to the busiest server, and total network and disk. Hover for the values and how many servers reported.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:3.27%;top:32.71%" data-n="4" aria-label="4. Servers"><span>4</span><span class="mc-tip"><b>Servers</b>Each server&#x27;s average and peak use. Click a row for its own charts.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:64.59%;top:33.25%" data-n="5" aria-label="5. Search"><span>5</span><span class="mc-tip"><b>Search</b>Find a server or account in the table.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:7.02%" data-n="1" aria-label="1. Filters"><span>1</span><span class="mc-tip"><b>Filters</b>Pick an environment and an account.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:78.63%;top:7.60%" data-n="2" aria-label="2. Time range"><span>2</span><span class="mc-tip"><b>Time range</b>From the last 24 hours to a year.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:9.90%" data-n="3" aria-label="3. Charts"><span>3</span><span class="mc-tip"><b>Charts</b>Average CPU and memory, with a band up to the busiest server, and total network and disk. Hover for the values and how many servers reported.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:27.85%" data-n="4" aria-label="4. Servers"><span>4</span><span class="mc-tip"><b>Servers</b>Each server&#x27;s average and peak use. Click a row for its own charts.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:71.37%;top:28.32%" data-n="5" aria-label="5. Search"><span>5</span><span class="mc-tip"><b>Search</b>Find a server or account in the table.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>

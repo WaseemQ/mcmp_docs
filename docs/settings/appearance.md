@@ -18,7 +18,7 @@ description: "Pick a light or dark theme. It changes every page at once and is r
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-settings-appearance.png" width="980" alt="The Appearance page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:7.65%;top:31.78%" data-n="1" aria-label="1. Dark or light"><span>1</span><span class="mc-tip"><b>Dark or light</b>Pick a theme. It changes every page at once and is remembered on this device.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:16.38%;top:28.11%" data-n="1" aria-label="1. Dark or light"><span>1</span><span class="mc-tip"><b>Dark or light</b>Pick a theme. It changes every page at once and is remembered on this device.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
