@@ -30,6 +30,9 @@ description: The terms used in MultiCloud Console and this guide.
 | **INFRA** | Availability of the cloud resources under an application, as their providers report it. |
 | **APP** | Availability of an application as the platform's HTTP(S) and TCP checks see it. |
 | **Error budget** | The minutes an application may be down in a month and still meet its target. |
+| **Environment SLA** | The SLA of every resource of the organization in one environment, such as All Production resources. |
+| **Automatic check** | An APP check the platform added from a load balancer listener or DNS name in the CMDB, after it answered a test. Marked Auto. |
+| **Candidate** | A public endpoint the platform found for a scope but did not add: it did not answer, is over the limit, was dismissed or is not tested yet. |
 | **Tier** | A layer of an application for the SLA: entry, application, data or messaging. |
 | **Maintenance window** | A planned period whose down minutes do not count against the SLA. |
 | **Not measured** | A resource or application with no availability signal from its provider, or no APP checks. It is left out, not guessed. |

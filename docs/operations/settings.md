@@ -70,14 +70,16 @@ description: "When a capacity forecast counts as a risk, what raises an alert, a
 <div class="mc-split" markdown>
 <div markdown>
 <ol class="steps">
-<li>In the <b>SLA</b> card, pick <b>Apply to</b>: the whole organization, or one application environment.</li>
+<li>In the <b>SLA</b> card, pick <b>Apply to</b>: the whole organization, one of its environments (<b>All Production resources</b>…) or one business application environment.</li>
 <li>Under <b>Targets</b>, set the INFRA and APP targets and the share of the error budget that marks an application <b>At risk</b>.</li>
 <li>Under <b>What counts</b>, choose how maintenance and no-data minutes count, and which kinds of resource count in INFRA.</li>
+<li>Under <b>Organization environments</b> (organization and environments only), choose whether an environment adds up the minutes of every resource (the default) or counts by tier like a business application.</li>
 <li>Under <b>Tiers</b>, choose each tier's rule (every member up, at least N up, or a percentage), and whether a Kubernetes node pool counts each node or as one member.</li>
 <li>Under <b>APP checks</b>, set after how many failed attempts in a row a check counts as down, and whether APP is up while every check passes or while any one does.</li>
+<li>Under <b>Checks added automatically</b>, switch them on or off, and set how often they run, their timeout, the most added for one scope (20) and after how many hours an endpoint that did not answer is tested again (24).</li>
 <li>Click <span class="ui">Save SLA settings</span>. The current month is worked out again.</li>
 </ol>
-<p>Each value shows what it inherits and from where. Leave a value empty to inherit it; <span class="ui">Inherit everything</span> removes the application environment's own values. The month's time zone is set for the whole organization only.</p>
+<p>Each value shows what it inherits and from where. Leave a value empty to inherit it; <span class="ui">Inherit everything</span> removes the environment's or application environment's own values. The month's time zone is set for the whole organization only.</p>
 </div>
 <figure class="mc-shot" markdown>
 ![The SLA card. Empty values inherit from the organization or the platform default.](../assets/shots/ops-settings-sla.png){ width="560" loading="lazy" }
