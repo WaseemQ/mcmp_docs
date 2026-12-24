@@ -38,3 +38,10 @@ description: The terms used in MultiCloud Console and this guide.
 | **Not measured** | A resource or application with no availability signal from its provider, or no APP checks. It is left out, not guessed. |
 | **Alert** | A risky change or a resource left out of every business application, listed under Operations › Alerts. |
 | **Unlinked resource** | A resource in no business application. |
+| **Compliance rule** | What a kind of resource must meet, such as "disks have a backup policy", checked against every resource it applies to. |
+| **Finding** | A resource that fails a compliance rule. It stays open until a check sees it pass or someone waives it. |
+| **Waiver** | An accepted finding, with a reason and an optional end date. Waived findings are left out of the compliance score. |
+| **Not checked** | A compliance result that could not be read: the check is not defined for that provider yet, or the value was not read on the last scan. It is never counted as a pass. |
+| **Recheck** | Check rules again: for the whole organization against the latest inventory, or for one finding after a new scan of its cloud account. |
+| **Compliance score** | Passing resources ÷ (passing + failing), leaving out not checked and waived ones. |
+| **Check schedule** | How often compliance rules are checked: automatically every 1 hour to 1 week, or only by hand. |
