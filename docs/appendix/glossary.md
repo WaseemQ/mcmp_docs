@@ -22,6 +22,7 @@ description: The terms used in MultiCloud Console and this guide.
 | **Environment** | A stage of an application, such as Production, Development or DR. |
 | **Anomaly** | A resource or total whose estimated cost moved sharply. |
 | **Recommendation** | A way to save: an idle or oversized server, an unattached volume, an old backup and so on. |
+| **Recommendation rules** | The limits that decide when a resource is raised as a recommendation, set under Cost › Settings for the whole organization or one environment. |
 | **Price list** | The provider's public prices that estimates are worked out from. |
 | **Hub and spoke** | A network layout where shared hub networks connect to many spoke networks. |
 | **DR** | Disaster recovery: standby resources kept ready to take over. |

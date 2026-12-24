@@ -45,6 +45,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | Edit or delete someone else's notification | | | | ✓ | ✓ |
 | Change CMDB settings: threshold, spot instances, risk scoring | | | | ✓ | ✓ |
 | Change operations settings: capacity, alerts and SLA | | | | ✓ | ✓ |
+| Change cost recommendation rules, undo or reset them | | | | ✓ | ✓ |
 | Add, edit and pause SLA APP checks, restore dismissed endpoints | | | | ✓ | ✓ |
 | Change compliance rules, settings and the check schedule | | | | ✓ | ✓ |
 | Invite people, change their groups, disable or remove them | | | | ✓ | ✓ |
