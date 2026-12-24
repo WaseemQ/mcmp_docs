@@ -132,7 +132,7 @@ Administrators set how rules are checked from the menu beside it:
 
 <ol class="steps">
 <li>Click <span class="ui">New rule</span>, or the pencil of a rule.</li>
-<li><b>What it checks</b>: the kind of resource, and the providers (all by default, including ones added later).</li>
+<li><b>What it checks</b>: the kind of resource, and the providers (all by default).</li>
 <li><b>Which resources</b>: conditions that pick the resources, such as an environment, a business application, a cloud account, a tag or a name pattern. Leave it empty for every resource of that kind.</li>
 <li><b>What they must meet</b>: one or more conditions, all of them or any of them.</li>
 <li><b>Name, severity and fix</b>: the steps shown on every finding.</li>
