@@ -46,3 +46,9 @@ description: Answers to the questions new users ask most.
 
 ??? question "An unlinked resource is not alerted yet"
     It is alerted after the days set in **Operations › Settings › Alerts** (7 by default), and only if it costs at least the minimum set there. The **Unlinked now** tab on the Alerts page lists it already.
+
+??? question "A resource reads Not checked for a compliance rule"
+    The check the rule needs is not defined for that cloud provider yet, or its value could not be read on the last scan (for example a missing read permission). The **Coverage** tab under **Security › Compliance** shows which checks each provider supports. Not checked is never counted as a pass, and it is left out of the score.
+
+??? question "A finding still fails after I fixed it"
+    Open the finding and click **Recheck**: it scans the resource's cloud account again and then checks the rule. The top Recheck button only checks the inventory already collected. If a scan of that account is already running, the recheck waits for it. If the hourly recheck limit is reached, try again later or wait for the next scheduled check.

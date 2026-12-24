@@ -105,7 +105,8 @@ nav:
       - Profile: settings/profile.md
       - Appearance: settings/appearance.md
   - AI assistant: ai-assistant.md
-  - Security: security.md
+  - Security:
+      - Compliance: security/compliance.md
   - Appendix:
       - Roles and permissions: appendix/roles.md
       - Glossary: appendix/glossary.md

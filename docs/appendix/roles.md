@@ -33,17 +33,20 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | See the change history | | ✓ | ✓ | ✓ | ✓ |
 | See every notification in the organization | | ✓ | | ✓ | ✓ |
 | See alerts | | ✓ | ✓ | ✓ | ✓ |
+| See compliance findings, rules and coverage | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Edit resources, delete them from the inventory | | | ✓ | ✓ | ✓ |
 | Define business applications and their resources | | | ✓ | ✓ | ✓ |
 | Save network map positions, name external peers and network ranges | | | ✓ | ✓ | ✓ |
 | Acknowledge alerts | | | ✓ | ✓ | ✓ |
 | Add and edit SLA maintenance windows | | | ✓ | ✓ | ✓ |
+| Recheck and waive compliance findings | | | ✓ | ✓ | ✓ |
 | Create email notifications for people in the organization | | | ✓ | ✓ | ✓ |
 | Send notifications to outside email addresses | | | | ✓ | ✓ |
 | Edit or delete someone else's notification | | | | ✓ | ✓ |
 | Change CMDB settings: threshold, spot instances, risk scoring | | | | ✓ | ✓ |
 | Change operations settings: capacity, alerts and SLA | | | | ✓ | ✓ |
 | Add, edit and pause SLA APP checks, restore dismissed endpoints | | | | ✓ | ✓ |
+| Change compliance rules, settings and the check schedule | | | | ✓ | ✓ |
 | Invite people, change their groups, disable or remove them | | | | ✓ | ✓ |
 | Create and edit groups | | | | ✓ | ✓ |
 | Delete the whole change history | | | | ✓ | ✓ |

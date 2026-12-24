@@ -104,6 +104,16 @@ hide:
 </figure>
 </div>
 
+## See a resource's compliance
+
+<ol class="steps">
+<li>Open a disk, subnet, load balancer, server, bucket, database or security group and go to the <span class="ui">Security Compliance</span> tab.</li>
+<li>Read how many rules it fails, passes, cannot be checked for or has waived, and each rule's result with the value read and what the rule needs.</li>
+<li>Expand a failing rule for how to fix it, then <span class="ui">Open in Security › Compliance</span> to recheck or waive it.</li>
+</ol>
+
+See [Compliance](security/compliance.md).
+
 ## See what a server costs and why
 
 <div class="mc-split" markdown>
