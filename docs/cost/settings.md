@@ -71,6 +71,14 @@ The groups are General, Server measurements, Idle servers, Right-size servers, S
 !!! info "Which value a resource uses"
     A resource uses its environment's value. If the environment has none, it uses the organization's value. If the organization has none, it uses the default. A resource's environment comes from the business application environment it is in. Outside an application, it comes from its compartment or project name, then its own name. Production comes first when a resource is in more than one environment.
 
+## Change what counts as about the same in a comparison
+
+<ol class="steps">
+<li>Open <b>Cost › Settings</b> and go to <b>Cloud comparison</b>.</li>
+<li>Set <b>About the same within</b>, from 0 to 50%. The default is 5%.</li>
+<li>Click <span class="ui">Save</span>. Cost › Comparison and the Overview card use it straight away: a difference within it reads "About the same".</li>
+</ol>
+
 ## Take back a save
 
 <ol class="steps">

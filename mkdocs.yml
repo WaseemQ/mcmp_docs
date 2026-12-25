@@ -84,6 +84,7 @@ nav:
       - Cost overview: cost/overview.md
       - Anomalies: cost/anomalies.md
       - Recommendations: cost/recommendations.md
+      - Cloud comparison: cost/comparison.md
       - Cost settings: cost/settings.md
   - Operations:
       - Capacity planning: operations/capacity-planning.md
