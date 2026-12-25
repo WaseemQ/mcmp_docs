@@ -132,5 +132,14 @@ See [Compliance](security/compliance.md).
 </figure>
 </div>
 
+## See what a resource would cost on another provider
+
+<ol class="steps">
+<li>Open a resource that has a <span class="ui">Cost</span> tab and go to the <span class="ui">Comparison</span> tab.</li>
+<li>It shows today's cost at list price and, for each other provider, the same-specs, cheaper-family and right-sized options with their price and difference. Pick a region in a provider's card to see the price there.</li>
+</ol>
+
+See [Cloud comparison](cost/comparison.md).
+
 !!! note "Deleting from the inventory"
     Deleting a resource here only removes it from MultiCloud Console, never from your cloud. A resource you delete permanently is put on the discovery blocklist (Configurations › Blocked assets) so it is not found again.

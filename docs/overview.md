@@ -56,6 +56,23 @@ hide:
 <li>In <b>SLA this month</b>, click an environment or application to open its SLA page.</li>
 </ol>
 
+## See what another cloud provider would cost
+
+<div class="mc-split" markdown>
+<div markdown>
+<ol class="steps">
+<li>Under the cost recommendations, the <b>Cloud comparison</b> card says in one line what your resources would cost on another provider, at list price for similar specs.</li>
+<li>A <b>green</b> figure is what you could save by moving; a <b>red</b> one is how much more the other provider would cost.</li>
+<li>When more than one provider can be compared, pick one with the buttons beside the title.</li>
+<li>Click <span class="ui">See the comparison</span> for the detail. See [Cloud comparison](cost/comparison.md).</li>
+</ol>
+</div>
+<figure class="mc-shot" markdown>
+![The Cloud comparison card when staying is cheaper.](assets/shots/overview-comparison-more.png){ width="560" loading="lazy" }
+<figcaption>The Cloud comparison card when staying is cheaper.</figcaption>
+</figure>
+</div>
+
 ## See what missed its SLA
 
 <div class="mc-split" markdown>
