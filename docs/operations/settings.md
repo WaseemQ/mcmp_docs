@@ -18,11 +18,11 @@ description: "When a capacity forecast counts as a risk, what raises an alert, a
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-ops-settings.png" width="980" alt="The Operations settings page, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:22.17%;top:7.52%" data-n="1" aria-label="1. CPU limits"><span>1</span><span class="mc-tip"><b>CPU limits</b>The CPU percentages at which a server counts as over-utilized and as saturated.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:22.17%;top:11.60%" data-n="2" aria-label="2. Memory limits"><span>2</span><span class="mc-tip"><b>Memory limits</b>The same for memory.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:22.17%;top:15.69%" data-n="3" aria-label="3. Forecast"><span>3</span><span class="mc-tip"><b>Forecast</b>How far ahead to plan, how steep a trend counts as rising, and how much history a forecast needs.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:20.07%;top:23.79%" data-n="4" aria-label="4. Save"><span>4</span><span class="mc-tip"><b>Save</b>Save and recompute your forecasts. Owners and administrators only.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:32.99%;top:23.79%" data-n="5" aria-label="5. Reset"><span>5</span><span class="mc-tip"><b>Reset</b>Put the defaults back in the form.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:22.17%;top:7.42%" data-n="1" aria-label="1. CPU limits"><span>1</span><span class="mc-tip"><b>CPU limits</b>The CPU percentages at which a server counts as over-utilized and as saturated.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:22.17%;top:11.46%" data-n="2" aria-label="2. Memory limits"><span>2</span><span class="mc-tip"><b>Memory limits</b>The same for memory.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:22.17%;top:15.50%" data-n="3" aria-label="3. Forecast"><span>3</span><span class="mc-tip"><b>Forecast</b>How far ahead to plan, how steep a trend counts as rising, and how much history a forecast needs.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:20.07%;top:23.51%" data-n="4" aria-label="4. Save"><span>4</span><span class="mc-tip"><b>Save</b>Save and recompute your forecasts. Owners and administrators only.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:32.99%;top:23.51%" data-n="5" aria-label="5. Reset"><span>5</span><span class="mc-tip"><b>Reset</b>Put the defaults back in the form.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
@@ -70,7 +70,7 @@ description: "When a capacity forecast counts as a risk, what raises an alert, a
 <div class="mc-split" markdown>
 <div markdown>
 <ol class="steps">
-<li>In the <b>SLA</b> card, pick <b>Apply to</b>: the whole organization, one of its environments (<b>All Production resources</b>…) or one business application environment.</li>
+<li>In the <b>SLA</b> card, pick a <b>Business application</b> and an <b>Environment</b>. The line under them says what your choice applies to.</li>
 <li>Under <b>Targets</b>, set the INFRA and APP targets and the share of the error budget that marks an application <b>At risk</b>.</li>
 <li>Under <b>What counts</b>, choose how maintenance and no-data minutes count, and which kinds of resource count in INFRA.</li>
 <li>Under <b>Organization environments</b> (organization and environments only), choose whether an environment adds up the minutes of every resource (the default) or counts by tier like a business application.</li>
@@ -79,13 +79,26 @@ description: "When a capacity forecast counts as a risk, what raises an alert, a
 <li>Under <b>Checks added automatically</b>, switch them on or off, and set how often they run, their timeout, the most added for one scope (20) and after how many hours an endpoint that did not answer is tested again (24).</li>
 <li>Click <span class="ui">Save SLA settings</span>. The current month is worked out again.</li>
 </ol>
-<p>Each value shows what it inherits and from where. Leave a value empty to inherit it; <span class="ui">Inherit everything</span> removes the environment's or application environment's own values. The month's time zone is set for the whole organization only.</p>
+<p>Each value shows what it inherits and from where. Leave a value empty to inherit it; <span class="ui">Inherit everything</span> and then <span class="ui">Save SLA settings</span> removes the selection's own values. The month's time zone is set for the whole organization only.</p>
 </div>
 <figure class="mc-shot" markdown>
-![The SLA card. Empty values inherit from the organization or the platform default.](../assets/shots/ops-settings-sla.png){ width="560" loading="lazy" }
-<figcaption>The SLA card. Empty values inherit from the organization or the platform default.</figcaption>
+![The SLA card for one application in all its environments. Empty values are inherited.](../assets/shots/ops-settings-sla.png){ width="560" loading="lazy" }
+<figcaption>The SLA card for one application in all its environments. Empty values are inherited.</figcaption>
 </figure>
 </div>
+
+| Business application | Environment | The settings apply to |
+| --- | --- | --- |
+| All applications | All environments | The whole organization |
+| All applications | One environment | All the organization's resources in that environment |
+| One application | All environments | That application in every environment |
+| One application | One environment | That application in that environment |
+
+!!! info "Which value an SLA uses"
+    An application uses the value set for the environment. If there is none, it uses the application's value for all environments, then the organization's value, then the platform default. The SLA of all resources in an environment uses that environment's value, then the organization's, then the platform default. Tier rules are inherited tier by tier.
+
+!!! warning "Earlier months"
+    A new target, or a change to how maintenance and no-data minutes count, also applies to earlier months. Their recorded minutes stay the same, but a month can change from *Meets* to *Breached*, or back.
 
 !!! note "Who can change these"
     Owners and administrators save the alert and SLA settings; everyone else sees them read-only.
