@@ -11,6 +11,12 @@ description: Answers to the questions new users ask most.
 <p class="mc-lead">Answers to the questions new users ask most.</p>
 </div>
 
+??? question "I was signed out and see Session timed out"
+    You are signed out after 2 hours without activity, and 12 hours after signing in. Sign in again and you return to the same page. See [How long you stay signed in](../getting-started.md#how-long-you-stay-signed-in). If it happens while you are working and sooner than that, refresh the page once to get the latest version, then tell your administrator if it continues.
+
+??? question "A message says my sign-in could not be renewed"
+    The console could not reach the sign-in service, usually because of a short network problem. You are still signed in. Check your connection, wait a few seconds and try again.
+
 ??? question "I connected an account but see no resources"
     Discovery has to run first. Open **Configurations › Discovery** and run it for the account; the first run can take several minutes. If it fails, open the account under **Configurations › Cloud Accounts** and check that its credential tests successfully and that regions are selected.
 

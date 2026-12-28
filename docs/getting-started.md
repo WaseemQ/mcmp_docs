@@ -31,6 +31,22 @@ hide:
 </figure>
 </div>
 
+### How long you stay signed in
+
+You stay signed in while you work. You need your password again in two cases:
+
+| When | What happens |
+| --- | --- |
+| **No activity for 2 hours** | You are signed out if you do not use the mouse, keyboard or touch screen in the console for 2 hours. Save your work before a long break: anything not saved is lost. |
+| **12 hours after you signed in** | You are asked to sign in again, even if you are working. |
+
+After you sign in again, you return to the same page and organization.
+
+All tabs in the same browser share one sign-in. Using one tab keeps the others signed in, and signing out in one signs you out in all of them. Other browsers and devices are not affected.
+
+!!! tip "On a shared computer"
+    Sign out when you finish. Closing the tab does not sign you out.
+
 ## The screen
 
 Every page has the same three parts: the menu on the left, the header across the top, and the page itself.
@@ -55,7 +71,7 @@ Every page has the same three parts: the menu on the left, the header across the
 <li><b>Organization.</b> Everything you see belongs to the organization shown here. Click to switch to another, or to create a new one.</li>
 <li><b>Collapse.</b> Shrinks the menu to icons for more room. Click again to bring it back.</li>
 <li><b>Areas.</b> Overview, Inventory, CMDB, Cost, Operations, Security, Configurations and Settings. The area you are in is highlighted, and its pages show underneath it.</li>
-<li><b>You.</b> The account you are signed in with. The button beside it signs you out.</li>
+<li><b>You.</b> The account you are signed in with. The button beside it signs you out, in every tab of this browser.</li>
 </ol>
 </div>
 
