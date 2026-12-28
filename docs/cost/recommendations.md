@@ -51,6 +51,32 @@ description: "Ways to save: idle or oversized servers, unattached volumes, old b
 <li>Click <span class="ui">Export</span> and choose PDF or Excel.</li>
 </ol>
 
+## Find the resource in the cloud console
+
+An opened recommendation shows the ID the cloud provider uses for the resource: the OCID on Oracle Cloud, the resource name on Google Cloud.
+
+<ol class="steps">
+<li>Open a category, then a resource.</li>
+<li>Click <span class="ui">Copy</span> to copy the ID, or <span class="ui">Console</span> to open the resource in the provider's console. You need to be signed in there with access to that account.</li>
+</ol>
+
+Two categories also list the backups they are about, newest first. Each backup has its date, size, monthly cost and OCID, with its own copy button and <span class="ui">Console</span> link.
+
+| Category | Backups listed |
+| --- | --- |
+| **Backups of deleted volumes** | Every backup of the volume. The ones to keep as a final copy are marked **Keep**. The volume itself is gone, so it has an OCID but no link. |
+| **Old full backups** | The full backups older than the age limit in your recommendation rules. |
+
+To take the list to a ticket or a script, click <span class="ui">Copy OCIDs to delete</span>. It copies one OCID per line and leaves out the backups marked <b>Keep</b>. When none are marked, the button reads <span class="ui">Copy all OCIDs</span>.
+
+<figure class="mc-shot" markdown>
+![A recommendation for a deleted volume, with its OCID and its four backups; the newest is marked Keep.](../assets/shots/cost-rec-backups.png){ width="820" loading="lazy" }
+<figcaption>The backups of a deleted volume. The newest one is kept as a final copy.</figcaption>
+</figure>
+
+!!! warning "Deleting a backup cannot be undone"
+    Check with the owner first that the data does not have to be kept. The platform never deletes anything itself.
+
 ## Dismiss a recommendation
 
 Dismiss a recommendation you do not plan to follow. It leaves the list and the savings totals for everyone in the organization.
