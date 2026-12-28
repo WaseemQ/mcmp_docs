@@ -33,7 +33,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | See the change history | | ✓ | ✓ | ✓ | ✓ |
 | See every notification in the organization | | ✓ | | ✓ | ✓ |
 | See alerts | | ✓ | ✓ | ✓ | ✓ |
-| See compliance findings, rules and coverage | ✓ | ✓ | ✓ | ✓ | ✓ |
+| See compliance findings, templates, rules and coverage, and export the report | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Edit resources, delete them from the inventory | | | ✓ | ✓ | ✓ |
 | Define business applications and their resources | | | ✓ | ✓ | ✓ |
 | Save network map positions, name external peers and network ranges | | | ✓ | ✓ | ✓ |
@@ -49,7 +49,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | Change cost recommendation rules, undo or reset them | | | | ✓ | ✓ |
 | Dismiss cost recommendations permanently, and undo it | | | | ✓ | ✓ |
 | Add, edit and pause SLA APP checks, restore dismissed endpoints | | | | ✓ | ✓ |
-| Change compliance rules, settings and the check schedule | | | | ✓ | ✓ |
+| Choose the compliance template; change templates, rules, settings and the check schedule | | | | ✓ | ✓ |
 | Invite people, change their groups, disable or remove them | | | | ✓ | ✓ |
 | Create and edit groups | | | | ✓ | ✓ |
 | Delete the whole change history | | | | ✓ | ✓ |
