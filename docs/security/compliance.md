@@ -1,6 +1,6 @@
 ---
 title: "Compliance"
-description: "Rules checked against every cloud resource: disks without backups, subnets without flow logs, load balancers without a WAF, ports open to the internet and more."
+description: "Rules checked against every cloud resource, scored by a template: the platform's Default, NCA cloud controls, ISO 27001 or your own. With PDF and Excel reports."
 ---
 
 <div class="mc-banner ch-appendix" markdown>
@@ -10,21 +10,24 @@ description: "Rules checked against every cloud resource: disks without backups,
 
 # Compliance
 
-<p class="mc-lead">Rules checked against every cloud resource: disks without backups, subnets without flow logs, load balancers without a WAF, ports open to the internet and more.</p>
+<p class="mc-lead">Rules checked against every cloud resource: disks without backups, subnets without flow logs, load balancers without a WAF, ports open to the internet and more. A template decides which rules count, so the same resources can be scored against the Default rules, NCA, ISO 27001 or your own.</p>
 <span class="mc-path">Menu › Security › Compliance</span>
 </div>
 
 ## How it works
 
 <div class="mc-cards" markdown>
-<div class="mc-card"><span class="mc-num">1</span><b>Rules</b><p>Each rule says which resources it looks at and what they must meet, such as "attached disks have a backup policy". Built-in rules come ready; administrators change them or add their own.</p></div>
-<div class="mc-card"><span class="mc-num">2</span><b>Checks</b><p>Rules are checked against the latest inventory, on a schedule (every day by default), after each discovery scan and whenever someone presses Recheck.</p></div>
-<div class="mc-card"><span class="mc-num">3</span><b>Findings</b><p>A resource that fails a rule is a finding. It stays one until a later check sees it pass, or someone waives it with a reason.</p></div>
+<div class="mc-card"><span class="mc-num">1</span><b>Rules</b><p>Each rule says which resources it looks at and what they must meet, such as "attached disks have a backup policy". Built-in rules come ready; administrators add their own.</p></div>
+<div class="mc-card"><span class="mc-num">2</span><b>Templates</b><p>A template groups rules into controls and sets which are on, how strict they are and how the score is worked out. The organization uses one at a time.</p></div>
+<div class="mc-card"><span class="mc-num">3</span><b>Checks</b><p>Rules are checked against the latest inventory, on a schedule (every day by default), after each discovery scan and whenever someone presses Recheck.</p></div>
+<div class="mc-card"><span class="mc-num">4</span><b>Findings</b><p>A resource that fails a rule is a finding. It stays one until a later check sees it pass, or someone waives it with a reason.</p></div>
 </div>
 
 Rules never name a cloud provider. Each check a rule uses, such as *Backup policy assigned*, is defined for every provider that supports it, so the same rule covers OCI and Google Cloud, and a provider added later as soon as its checks are defined. Where a check is not defined for a provider, or its value could not be read on the last scan, the resource reads **Not checked**, never Pass.
 
-### The built-in rules
+### The Default template
+
+Every organization starts with it.
 
 | Rule | Applies to | Severity |
 | --- | --- | --- |
@@ -37,32 +40,140 @@ Rules never name a cloud provider. Each check a rule uses, such as *Backup polic
 | No unattached disks older than 30 days | Disks | Low |
 | Disks are encrypted with a customer key | Disks | Medium, off by default |
 
+The platform has 31 more rules, for sign-in, access keys, encryption, certificates, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
+
 ## The page at a glance
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-sec-compliance.png" width="980" alt="The Compliance page, with numbered hotspots" loading="lazy">
 <button type="button" class="mc-hotdot tip-l" style="left:63.13%;top:5.64%" data-n="1" aria-label="1. Checking"><span>1</span><span class="mc-tip"><b>Checking</b>When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:14.65%" data-n="2" aria-label="2. Tabs"><span>2</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Rules, and Coverage: which checks each provider supports.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:18.84%" data-n="3" aria-label="3. Score and tiles"><span>3</span><span class="mc-tip"><b>Score and tiles</b>The compliance score with its change over 7 days, failing Critical and High findings, Not checked and Waived.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:27%" data-n="4" aria-label="4. By category"><span>4</span><span class="mc-tip"><b>By category</b>The score of each category: backup, logging, protection, exposure, hygiene and encryption.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:34.92%;top:27%" data-n="5" aria-label="5. By rule"><span>5</span><span class="mc-tip"><b>By rule</b>Failing, passing and not checked resources per rule. Click a rule to list only its findings.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:50.5%" data-n="6" aria-label="6. Status and filters"><span>6</span><span class="mc-tip"><b>Status and filters</b>Failing, Not checked, Waived, Passing or All, then rule, category, severity, kind, provider, account and search.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:56.14%" data-n="7" aria-label="7. Findings"><span>7</span><span class="mc-tip"><b>Findings</b>Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:14.39%" data-n="2" aria-label="2. Template"><span>2</span><span class="mc-tip"><b>Template</b>The template shown. Look at another one without changing anything; administrators choose the one the organization uses.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:87.11%;top:14.39%" data-n="3" aria-label="3. Export"><span>3</span><span class="mc-tip"><b>Export</b>A PDF or Excel report of the template shown.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:17.98%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:22.17%" data-n="5" aria-label="5. Score and tiles"><span>5</span><span class="mc-tip"><b>Score and tiles</b>The template's score, how many controls are met, failing Critical and High findings, Not checked and Waived.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:29.56%" data-n="6" aria-label="6. By group"><span>6</span><span class="mc-tip"><b>By group</b>The score of each group of controls. Click a group to list only its findings.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:34.92%;top:29.56%" data-n="7" aria-label="7. By rule"><span>7</span><span class="mc-tip"><b>By rule</b>Failing, passing and not checked resources per rule. Click a rule to list only its findings.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:53.07%" data-n="8" aria-label="8. Status and filters"><span>8</span><span class="mc-tip"><b>Status and filters</b>Failing, Not checked, Waived, Passing or All, then rule, group, severity, kind, provider, account and search.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:58.71%" data-n="9" aria-label="9. Findings"><span>9</span><span class="mc-tip"><b>Findings</b>Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
 
 <ol class="legend mc-hotlegend">
 <li data-n="1"><b>Checking.</b> When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</li>
-<li data-n="2"><b>Tabs.</b> Findings to work on, the Rules, and Coverage: which checks each provider supports.</li>
-<li data-n="3"><b>Score and tiles.</b> The compliance score with its change over 7 days, failing Critical and High findings, Not checked and Waived.</li>
-<li data-n="4"><b>By category.</b> The score of each category: backup, logging, protection, exposure, hygiene and encryption.</li>
-<li data-n="5"><b>By rule.</b> Failing, passing and not checked resources per rule. Click a rule to list only its findings.</li>
-<li data-n="6"><b>Status and filters.</b> Failing, Not checked, Waived, Passing or All, then rule, category, severity, kind, provider, account and search. Filters stay in the page address, so a filtered view can be shared.</li>
-<li data-n="7"><b>Findings.</b> Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</li>
+<li data-n="2"><b>Template.</b> The template shown. Look at another one without changing anything; administrators choose the one the organization uses.</li>
+<li data-n="3"><b>Export.</b> A PDF or Excel report of the template shown.</li>
+<li data-n="4"><b>Tabs.</b> Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</li>
+<li data-n="5"><b>Score and tiles.</b> The template's score, how many controls are met, failing Critical and High findings, Not checked and Waived.</li>
+<li data-n="6"><b>By group.</b> The score of each group of controls. Click a group to list only its findings.</li>
+<li data-n="7"><b>By rule.</b> Failing, passing and not checked resources per rule. Click a rule to list only its findings.</li>
+<li data-n="8"><b>Status and filters.</b> Failing, Not checked, Waived, Passing or All, then rule, group, severity, kind, provider, account and search. Filters stay in the page address, so a filtered view can be shared.</li>
+<li data-n="9"><b>Findings.</b> Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</li>
 </ol>
 
-The **compliance score** is passing ÷ (passing + failing). Not checked and waived resources are left out, so the score is never raised by what could not be checked.
+A template scores in one of two ways:
+
+- **Every resource equally** (Default): passing ÷ (passing + failing), over all its rules.
+- **Every control equally** (NCA and ISO 27001): the average of the controls' pass rates, so 200 disks do not outweigh 5 users.
+
+Not checked and waived resources are left out either way, so the score is never raised by what could not be checked.
+
+## Choose a template
+
+| Template | What it holds |
+| --- | --- |
+| **Default** | The platform's own rules, by category. |
+| **NCA cloud controls** | 21 controls from the Saudi National Cybersecurity Authority's ECC-2:2024 and CCC-2:2024. |
+| **ISO 27001** | 17 controls from ISO/IEC 27001:2022, Annex A. |
+
+!!! warning "Likely readiness, not a certificate"
+    NCA and ISO 27001 hold only the controls the platform can measure from your cloud accounts. Policies, training, contracts and other controls that need a person to judge are not in them. The score shows how likely you are to be ready; it is not a certification or an audit.
+
+<div class="mc-split" markdown>
+<div markdown>
+
+**Look at a template.** Open the **Template** menu and click <span class="ui">View</span>. The whole page shows your resources as that template sees them, and a bar reminds you which template the organization uses. Nothing is saved.
+
+**Use a template.** Administrators click <span class="ui">Use</span>. You first see the score before and after, how many findings open and how many close. The change is for everyone in the organization, and you can switch back at any time. Waivers are kept. Findings whose rule is not in the new template close as **Not in the current template**, not as fixed.
+
+</div>
+<figure class="mc-shot" markdown>
+![The Template menu: Default in use, with NCA cloud controls, ISO 27001 and an own template to view or use.](../assets/shots/w-comp-picker.png){ width="420" loading="lazy" }
+<figcaption>The Template menu, with the score of each.</figcaption>
+</figure>
+</div>
+
+### Controls
+
+The **Controls** tab lists every control of the template with its reference, pass rate and status. Open one to see its rules, and click <span class="ui">Findings</span> to go to the resources behind them.
+
+| Status | Meaning |
+| --- | --- |
+| Met | Every resource checked passes. |
+| Partly met | Some resources pass and some fail. |
+| Not met | Nothing passes, or a critical rule fails. |
+| Not checked | Nothing fails, but some values could not be read. |
+| Waived | Every resource is waived. |
+| No resources | You have nothing the control applies to. |
+
+<figure class="mc-shot" markdown>
+![The Controls tab for NCA: 6 of 21 controls met, with one control opened to its rule.](../assets/shots/p-sec-compliance-controls.png){ width="760" loading="lazy" }
+<figcaption>The controls of NCA, looked at while the organization uses Default.</figcaption>
+</figure>
+
+## Build and edit templates
+
+Administrators manage templates on the **Templates** tab. Everyone else can view them.
+
+<figure class="mc-shot" markdown>
+![The Templates tab: Default, NCA cloud controls, ISO 27001 and Production baseline, each with its score and actions.](../assets/shots/p-sec-compliance-templates.png){ width="760" loading="lazy" }
+<figcaption>The Templates tab.</figcaption>
+</figure>
+
+<ol class="steps">
+<li>Click <span class="ui">New template</span> to start one, the copy button of a template to start from it, or <span class="ui">Edit</span> to change it.</li>
+<li>Give it a name and choose how the score counts: every resource equally, or every control equally.</li>
+<li>Click <span class="ui">Add rules</span> and pick rules from the library. Group them into controls, with a reference if you have one.</li>
+<li>Open a control to switch a rule on or off, or to change its severity, its limits or the resources it covers. The change is for this template only.</li>
+<li>Watch <b>Result now, before saving</b>: the score, the controls and the findings the template would give.</li>
+<li>Click <span class="ui">Save template</span>. If the organization uses it, its resources are checked again straight away.</li>
+</ol>
+
+<figure class="mc-shot" markdown>
+![The template editor, with the result it would give shown beside it.](../assets/shots/w-comp-editor.png){ width="760" loading="lazy" }
+<figcaption>The template editor, with its live result.</figcaption>
+</figure>
+
+The ready templates can be edited like any other. Your changes are for your organization only, and the template is marked **Edited**:
+
+- **Reset to original** drops your changes and brings the shipped version back.
+- **Delete** removes NCA or ISO 27001 from your list; **Add back** restores the original. Default and the template in use cannot be deleted.
+
+NCA and ISO are not updated automatically when a new edition is published. An administrator edits the template by hand.
+
+## Export a report
+
+<div class="mc-split" markdown>
+<div markdown>
+
+Click <span class="ui">Export</span> and choose PDF or Excel. The report covers the template on the page, whether the organization uses it or not. Filters are not applied. It holds:
+
+- **Summary**: the score, the controls met, partly met and not met, the template and when it was last checked.
+- **Controls** and **Checks**: each control's status, and each rule with its limit, severity and counts.
+- **Failing resources**: name, resource ID, account, environment, business application, the value read, how to fix it and since when it fails.
+- **Waivers**, with the reason, who made them and until when.
+- **Not checked**, with why.
+
+</div>
+<figure class="mc-shot" markdown>
+![The Export menu: Export as PDF or Export as Excel.](../assets/shots/w-comp-export.png){ width="420" loading="lazy" }
+<figcaption>The Export menu.</figcaption>
+</figure>
+</div>
+
+Excel has one sheet for each part with every row. The PDF lists the first 200 failing findings, worst first, and the first 100 waivers and resources that were not checked; it says so when there are more. Names written in Arabic or another non-Latin script show as question marks in the PDF; the Excel report has them as they are.
+
+A failing resource has no "since" date for a template the organization does not use, because no finding is open for it.
 
 ## Fix a finding and recheck it
 
@@ -113,31 +224,26 @@ Administrators set how rules are checked from the menu beside it:
 
 ## Rules
 
-<figure class="mc-shot mc-hot">
-<div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-sec-compliance-rules.png" width="980" alt="The Rules tab, with numbered hotspots" loading="lazy">
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:24.74%" data-n="1" aria-label="1. Rules"><span>1</span><span class="mc-tip"><b>Rules</b>Each rule with what it needs and where it applies, its category, severity, the providers it covers and how many resources fail it. Switch it on or off, edit or duplicate it.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:87.65%;top:25.86%" data-n="2" aria-label="2. New rule"><span>2</span><span class="mc-tip"><b>New rule</b>Build your own rule from the checks catalog.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:73.46%" data-n="3" aria-label="3. Settings"><span>3</span><span class="mc-tip"><b>Settings</b>Whether built-in rules start on, the longest waiver and how many finding rechecks an hour.</span></button>
-</div>
-<figcaption>Hover or tap a number to see what it does.</figcaption>
+The **Rules** tab is the library templates are built from: what each rule needs, the resources it applies to, its category, severity and providers, and the templates that use it. A rule counts only once a template holds it. Whether it is on, its severity and its limits are set in each template.
+
+<figure class="mc-shot" markdown>
+![The Rules tab: the library of rules, with the templates each is used in.](../assets/shots/p-sec-compliance-rules.png){ width="760" loading="lazy" }
+<figcaption>The Rules tab.</figcaption>
 </figure>
 
-<ol class="legend mc-hotlegend">
-<li data-n="1"><b>Rules.</b> Each rule with what it needs and where it applies, its category, severity, the providers it covers and how many resources fail it. Switch it on or off, edit or duplicate it.</li>
-<li data-n="2"><b>New rule.</b> Build your own rule from the checks catalog.</li>
-<li data-n="3"><b>Settings.</b> Whether built-in rules start on, the longest waiver and how many finding rechecks an hour. An empty field uses the platform default shown in it.</li>
-</ol>
+The settings below the list hold the longest waiver and how many finding rechecks an hour. An empty field uses the platform default shown in it.
 
-### Build or change a rule
+### Build a rule
 
 <ol class="steps">
-<li>Click <span class="ui">New rule</span>, or the pencil of a rule.</li>
+<li>Click <span class="ui">New rule</span>, or the copy button of a rule to start from it.</li>
 <li><b>What it checks</b>: the kind of resource, and the providers (all by default).</li>
 <li><b>Which resources</b>: conditions that pick the resources, such as an environment, a business application, a cloud account, a tag or a name pattern. Leave it empty for every resource of that kind.</li>
 <li><b>What they must meet</b>: one or more conditions, all of them or any of them.</li>
 <li><b>Name, severity and fix</b>: the steps shown on every finding.</li>
 <li><b>What it would find now</b> previews the rule against the current inventory as you type: how many resources it covers, fail, pass or cannot be checked.</li>
-<li>Click <span class="ui">Save rule</span>. The rule is checked straight away.</li>
+<li><b>Add to template</b>: the template that gets the rule.</li>
+<li>Click <span class="ui">Save rule</span>. If the organization uses that template, the rule is checked straight away.</li>
 </ol>
 
 <figure class="mc-shot" markdown>
@@ -145,7 +251,7 @@ Administrators set how rules are checked from the menu beside it:
 <figcaption>The rule builder's live preview.</figcaption>
 </figure>
 
-A built-in rule keeps only your changes for your organization, so it still gets platform updates for the rest. Click <span class="ui">Reset to built-in</span> to drop them. Duplicating a built-in rule makes an independent rule of your own.
+Built-in rules stay as they are in the library. To change one for your organization, edit it in the template, or copy it to make a rule of your own. Your own rules can be edited or deleted here.
 
 ## Coverage
 
@@ -168,4 +274,4 @@ The **Coverage** tab lists every check, the kind of resource it applies to and i
 Every disk, subnet, load balancer, server, bucket, database and security group has a **Security Compliance** tab in its details panel (Inventory or wherever it opens): each rule's result for it, the value read, what the rule needs and how to fix it. **Open in Security › Compliance** takes you to its findings to recheck or waive them.
 
 !!! note "Who can do what"
-    Everyone in the organization sees findings, rules and coverage. Operators and above recheck and waive findings. Administrators and owners change rules, settings and the check schedule.
+    Everyone in the organization sees findings, every template and its result, rules and coverage, and can export the report. Operators and above recheck and waive findings. Administrators and owners choose the template, build and edit templates and rules, and change settings and the check schedule.
