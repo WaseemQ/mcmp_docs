@@ -134,3 +134,6 @@ The report covers the whole organization: the savings of the current year and pe
 
 !!! note "Hidden by your recommendation rules"
     Administrators can change when a resource is raised, for the whole organization or one environment, under Cost › Settings › Recommendation rules. When the rules leave recommendations out, a line under the totals says how many, and what they would save each month with the default rules. It counts the whole organization, whatever business application is picked. Click <span class="ui">Review the rules</span> to open the settings.
+
+!!! note "One server or volume at a time"
+    When you come from a resource in the [Inventory](../inventory.md), the page lists only its recommendations and, for a server, those of its disks. The totals and the export follow. Click <span class="ui">Show all</span> to go back to the whole organization.
