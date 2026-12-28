@@ -143,7 +143,7 @@ A server can have several recommendations at once: one for the server itself, su
 <li>Pick <b>Servers</b> or <b>Volumes</b>, in the table view. A green label under a name, such as <b>Save $122/mo · 3</b>, shows the estimated monthly saving and, when there is more than one recommendation, how many.</li>
 <li>To see only those resources, open the <span class="ui">Savings</span> filter and choose <b>With recommendations</b>. The biggest saving comes first.</li>
 <li>Click the label. The details open on the <span class="ui">Recommendations</span> tab.</li>
-<li>On a server, <b>This server</b> lists its own recommendations and <b>Its disks</b> those of its attached disks. Click one for the reasons and the recommended action.</li>
+<li>On a server, <b>This server</b> lists its own recommendations and <b>Its disks</b> those of its attached disks. Click one for the reasons, the recommended action, and the resource's ID with <span class="ui">Copy</span> and <span class="ui">Console</span>. <b>Old full backups</b> also lists the backups.</li>
 <li>Click <span class="ui">Dismiss</span> to hide one you do not plan to follow. It is there only if your role allows it.</li>
 <li><span class="ui">Open in Cost recommendations</span> shows the same recommendations on the Cost › Recommendations page.</li>
 </ol>
