@@ -23,6 +23,8 @@ description: The terms used in MultiCloud Console and this guide.
 | **Anomaly** | A resource or total whose estimated cost moved sharply. |
 | **Recommendation** | A way to save: an idle or oversized server, an unattached volume, an old backup and so on. |
 | **Recommendation rules** | The limits that decide when a resource is raised as a recommendation, set under Cost › Settings for the whole organization or one environment. |
+| **Dismissed recommendation** | A recommendation someone chose to hide, until the next daily full discovery or permanently. |
+| **Actual savings** | What applied recommendations have saved since 1 January, worked out by comparing each resource before and after the change. |
 | **Price list** | The provider's public prices that estimates are worked out from. |
 | **Hub and spoke** | A network layout where shared hub networks connect to many spoke networks. |
 | **DR** | Disaster recovery: standby resources kept ready to take over. |

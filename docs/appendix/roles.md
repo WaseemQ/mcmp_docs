@@ -38,6 +38,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | Define business applications and their resources | | | ✓ | ✓ | ✓ |
 | Save network map positions, name external peers and network ranges | | | ✓ | ✓ | ✓ |
 | Acknowledge alerts | | | ✓ | ✓ | ✓ |
+| Dismiss cost recommendations until the next daily full discovery, and undo it | | | ✓ | ✓ | ✓ |
 | Add and edit SLA maintenance windows | | | ✓ | ✓ | ✓ |
 | Recheck and waive compliance findings | | | ✓ | ✓ | ✓ |
 | Create email notifications for people in the organization | | | ✓ | ✓ | ✓ |
@@ -46,6 +47,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | Change CMDB settings: threshold, spot instances, risk scoring | | | | ✓ | ✓ |
 | Change operations settings: capacity, alerts and SLA | | | | ✓ | ✓ |
 | Change cost recommendation rules, undo or reset them | | | | ✓ | ✓ |
+| Dismiss cost recommendations permanently, and undo it | | | | ✓ | ✓ |
 | Add, edit and pause SLA APP checks, restore dismissed endpoints | | | | ✓ | ✓ |
 | Change compliance rules, settings and the check schedule | | | | ✓ | ✓ |
 | Invite people, change their groups, disable or remove them | | | | ✓ | ✓ |
