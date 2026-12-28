@@ -21,8 +21,10 @@ description: The terms used in MultiCloud Console and this guide.
 | **Business application** | A group of resources that together serve one application, defined per environment. |
 | **Environment** | A stage of an application, such as Production, Development or DR. |
 | **Anomaly** | A resource or total whose estimated cost moved sharply. |
-| **Recommendation** | A way to save: an idle or oversized server, an unattached volume, an old backup and so on. |
+| **Recommendation** | A way to save: an idle or oversized server, an unattached volume, an old backup, a log kept too long and so on. |
 | **Recommendation rules** | The limits that decide when a resource is raised as a recommendation, set under Cost › Settings for the whole organization or one environment. |
+| **Log retention** | How many days a log keeps its data online before the provider deletes it. |
+| **SIEM** | A security monitoring system that collects logs from many sources and keeps them for investigation. |
 | **Dismissed recommendation** | A recommendation someone chose to hide, until the next daily full discovery or permanently. |
 | **Actual savings** | What applied recommendations have saved since 1 January, worked out by comparing each resource before and after the change. |
 | **Price list** | The provider's public prices that estimates are worked out from. |
