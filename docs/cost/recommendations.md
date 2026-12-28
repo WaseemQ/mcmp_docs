@@ -1,6 +1,6 @@
 ---
 title: "Cost recommendations"
-description: "Ways to save: idle or oversized servers, unattached volumes, old backups and more, with the estimated saving for each."
+description: "Ways to save: idle or oversized servers, unattached volumes, old backups, logs kept too long and more, with the estimated saving for each."
 ---
 
 <div class="mc-banner ch-cost" markdown>
@@ -10,7 +10,7 @@ description: "Ways to save: idle or oversized servers, unattached volumes, old b
 
 # Cost recommendations
 
-<p class="mc-lead">Ways to save: idle or oversized servers, unattached volumes, old backups and more, with the estimated saving for each.</p>
+<p class="mc-lead">Ways to save: idle or oversized servers, unattached volumes, old backups, logs kept too long and more, with the estimated saving for each.</p>
 <span class="mc-path">Menu › Cost › Recommendations</span>
 </div>
 
@@ -60,6 +60,8 @@ An opened recommendation shows the ID the cloud provider uses for the resource: 
 <li>Click <span class="ui">Copy</span> to copy the ID, or <span class="ui">Console</span> to open the resource in the provider's console. You need to be signed in there with access to that account.</li>
 </ol>
 
+Logs have an OCID to copy but no <span class="ui">Console</span> link. Log Analytics has no ID of its own.
+
 Two categories also list the backups they are about, newest first. Each backup has its date, size, monthly cost and OCID, with its own copy button and <span class="ui">Console</span> link.
 
 | Category | Backups listed |
@@ -76,6 +78,37 @@ To take the list to a ticket or a script, click <span class="ui">Copy OCIDs to d
 
 !!! warning "Deleting a backup cannot be undone"
     Check with the owner first that the data does not have to be kept. The platform never deletes anything itself.
+
+## Keep fewer days of logs online
+
+Oracle Cloud charges for logs by how much they hold, so a log kept for months costs several times more than one kept for 30 days. Two categories cover logs. Both are for Oracle Cloud only.
+
+| Category | What it means |
+| --- | --- |
+| **Logs kept too long** | A log in OCI Logging that keeps more days than your rules allow, 30 by default. Move the older logs to cheaper storage and keep fewer days online. |
+| **Log Analytics to review** | OCI Log Analytics is sold in units of 300 GB. On a single unit, keeping less data does not lower the bill, so the question is whether it is still needed. The platform cannot see who uses it. |
+
+To follow a **Logs kept too long** recommendation:
+
+<ol class="steps">
+<li>Open <b>Logs kept too long</b>, then a log. It shows how many days it keeps, how much it holds and what it costs.</li>
+<li>Check how long your audit and compliance rules say this log must be kept, and whether your SIEM (security monitoring system) already receives it.</li>
+<li>If it does not, copy the log to Object Storage in the Archive tier, or to your SIEM. In Oracle Cloud, a Connector Hub connector can do this. A new connector may not copy the logs already stored, so check that the older days are there too.</li>
+<li>Once the older logs are safe, lower the log's retention in OCI Logging to the suggested number of days.</li>
+</ol>
+
+<figure class="mc-shot" markdown>
+![A recommendation to lower a log's retention from 90 to 30 days, with the reasons, the recommended action and the log's OCID.](../assets/shots/cost-rec-logs.png){ width="820" loading="lazy" }
+<figcaption>A log that keeps 90 days. The cost of the archive copy is already taken off the saving.</figcaption>
+</figure>
+
+!!! warning "Copy first, then lower the retention"
+    Logs older than the new retention are deleted and cannot be brought back. The platform never changes a log or its retention itself.
+
+!!! note "Reading archived logs"
+    Logs in the Archive tier must be restored before they can be read. If you search old logs often, standard Object Storage is easier to use but costs about ten times more than the Archive tier.
+
+The number of days, the archive copy and the smallest saving per log can be changed under [Cost › Settings](settings.md#choose-how-long-logs-should-be-kept).
 
 ## Dismiss a recommendation
 
@@ -134,8 +167,8 @@ The <b>History</b> tab lists the recommendations that were applied. After each d
 
 | Tag | What it means |
 | --- | --- |
-| **Applied as recommended** | The change that was recommended was made: for example the server was resized to the suggested size, or the volume was deleted. |
-| **Partially applied** | Only part of it was done: for example the server was made smaller, but not as small as suggested, or some of the old backups were deleted. |
+| **Applied as recommended** | The change that was recommended was made: for example the server was resized to the suggested size, the volume was deleted, or the log's retention was lowered to the suggested days. |
+| **Partially applied** | Only part of it was done: for example the server was made smaller, but not as small as suggested, some of the old backups were deleted, or a log's retention was lowered but not to the suggested days. |
 | **Reverted** | The resource went back to how it was. It stopped saving; what it saved until then still counts. |
 | **Ended** | Nothing more to save, for example because the deleted backups would have expired by now. |
 | **DR** | A disaster-recovery resource. |
@@ -161,5 +194,5 @@ The report covers the whole organization: the savings of the current year and pe
 !!! note "Hidden by your recommendation rules"
     Administrators can change when a resource is raised, for the whole organization or one environment, under Cost › Settings › Recommendation rules. When the rules leave recommendations out, a line under the totals says how many, and what they would save each month with the default rules. It counts the whole organization, whatever business application is picked. Click <span class="ui">Review the rules</span> to open the settings.
 
-!!! note "One server or volume at a time"
-    When you come from a resource in the [Inventory](../inventory.md), the page lists only its recommendations and, for a server, those of its disks. The totals and the export follow. Click <span class="ui">Show all</span> to go back to the whole organization.
+!!! note "One resource at a time"
+    When you come from a server, volume or log in the [Inventory](../inventory.md), the page lists only its recommendations and, for a server, those of its disks. The totals and the export follow. Click <span class="ui">Show all</span> to go back to the whole organization.

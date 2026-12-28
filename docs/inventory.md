@@ -162,6 +162,9 @@ A server can have several recommendations at once: one for the server itself, su
 
 See [Cost recommendations](cost/recommendations.md).
 
+!!! note "Logs"
+    Oracle Cloud logs are listed under **Other**. Those with a recommendation get the same green label and <span class="ui">Recommendations</span> tab. That list has no <span class="ui">Savings</span> filter.
+
 !!! note "Backups of deleted volumes"
     When a volume is gone but its backups remain, there is no row left to label. Those savings are listed only under Cost › Recommendations.
 
