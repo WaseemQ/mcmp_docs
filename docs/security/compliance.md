@@ -133,7 +133,7 @@ Administrators manage templates on the **Templates** tab. Everyone else can view
 <ol class="steps">
 <li>Click <span class="ui">New template</span> to start one, the copy button of a template to start from it, or <span class="ui">Edit</span> to change it.</li>
 <li>Give it a name and choose how the score counts: every resource equally, or every control equally.</li>
-<li>Click <span class="ui">Add rules</span> and pick rules from the library. Group them into controls, with a reference if you have one.</li>
+<li>Click <span class="ui">Add rules</span> and tick rules from the library. Group them into controls, with a reference if you have one. See <a href="#add-rules-to-a-template">Add rules to a template</a>.</li>
 <li>Open a control to switch a rule on or off, or to change its severity, its limits or the resources it covers. The change is for this template only.</li>
 <li>Watch <b>Result now, before saving</b>: the score, the controls and the findings the template would give.</li>
 <li>Click <span class="ui">Save template</span>. If the organization uses it, its resources are checked again straight away.</li>
@@ -150,6 +150,31 @@ The ready templates can be edited like any other. Your changes are for your orga
 - **Delete** removes NCA or ISO 27001 from your list; **Add back** restores the original. Default and the template in use cannot be deleted.
 
 NCA and ISO are not updated automatically when a new edition is published. An administrator edits the template by hand.
+
+### Add rules to a template
+
+<div class="mc-split" markdown>
+<div markdown>
+
+There are two ways to open the window:
+
+- <span class="ui">Add rules</span> above the controls: each rule you pick becomes a control of its own, in the group of its category.
+- <span class="ui">Add rules to this control</span> inside an open control: the rules you pick go into that control.
+
+Tick the rules you want and click <span class="ui">Add</span>. Search by rule, resource or category, or narrow the list with <span class="ui">Category</span>. The list has up to three parts:
+
+- **Suggested**: rules in the same category as the control. Shown only when you add to a control and there are some left to add.
+- **Other rules** (or **Rules**, when nothing is suggested): the rest of the library, including your own rules. Any rule can go into any control.
+- **Already in this template**: these cannot be ticked. **Already in** names the control that holds the rule.
+
+</div>
+<figure class="mc-shot" markdown>
+![The Add rules window for a backup control: four suggested backup rules first, then the other rules, each with its category and severity.](../assets/shots/w-comp-add-rules.png){ width="420" loading="lazy" }
+<figcaption>Adding rules to a backup control.</figcaption>
+</figure>
+</div>
+
+A rule can be in a template once. To move it to another control, remove it from the first one, then add it to the other. An added rule is on and starts with the severity and limits it has in the library. Nothing counts until you save the template.
 
 ## Export a report
 
