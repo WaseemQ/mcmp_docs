@@ -80,7 +80,7 @@ The groups are General, Server measurements, Idle servers, Right-size servers, S
 <li>Change the values you need:
 <ul>
 <li><b>Keep logs online for</b>: 30, 60, 90, 120 or 150 days. Logs kept longer are raised. The default is 30.</li>
-<li><b>Count the cost of an archive copy</b>: takes the price of an Archive Storage copy off the saving. Turn it off when your SIEM already keeps the logs.</li>
+<li><b>Count the cost of an archive copy</b>: takes the price of an Archive Storage copy off the saving. A log that Object Storage already keeps long enough does not count a second copy. Turn it off when your SIEM already keeps the logs.</li>
 <li><b>Minimum saving per log</b>: logs that save less than this a month are not raised. The default is $5.</li>
 </ul></li>
 <li>Click <span class="ui">Save rules</span>.</li>
