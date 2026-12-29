@@ -39,10 +39,9 @@ Every organization starts with it.
 | Certificates are valid, with at least 30 days left | Certificates | High |
 | Certificates use RSA 4096 or stronger | RSA certificates | High |
 | Subnets have flow logs | Subnets | Medium |
-| No unattached disks older than 30 days | Disks | Low |
 | Disks are encrypted with a customer key | Disks | Medium, off by default |
 
-The platform has 30 more rules, for sign-in, access keys, encryption, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
+The platform has 31 more rules, for sign-in, access keys, encryption, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
 
 !!! note "Certificate key size"
     An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by NCA or ISO 27001; both ready templates include the rule too. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**.
@@ -52,6 +51,11 @@ The platform has 30 more rules, for sign-in, access keys, encryption, log retent
     To fix a finding, request the certificate again with a **new 4096-bit key**. Renewing with the same key keeps its size. On a load balancer, add the new certificate, choose it on every listener that uses the old one, then delete the old one.
 
     If your organization edited a template before a certificate rule was added, add it with [Add rules](#add-rules-to-a-template).
+
+!!! note "Unattached disks"
+    A disk attached to no server is mainly a cost matter, so it is not part of Default: find these disks under [Cost › Recommendations](../cost/recommendations.md), with what each one costs.
+
+    ISO 27001 does include the rule **No unattached disks older than 30 days**, under A.8.10, because a forgotten disk can still hold data that should have been deleted. To check it in another template, add it with [Add rules](#add-rules-to-a-template).
 
 ## The page at a glance
 
@@ -64,8 +68,8 @@ The platform has 30 more rules, for sign-in, access keys, encryption, log retent
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:22.17%" data-n="5" aria-label="5. Score and tiles"><span>5</span><span class="mc-tip"><b>Score and tiles</b>The template's score, how many controls are met, failing Critical and High findings, Not checked and Waived.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:29.56%" data-n="6" aria-label="6. By group"><span>6</span><span class="mc-tip"><b>By group</b>The score of each group of controls. Click a group to list only its findings.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:34.92%;top:29.56%" data-n="7" aria-label="7. By rule"><span>7</span><span class="mc-tip"><b>By rule</b>Failing, passing and not checked resources per rule. Click a rule to list only its findings.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:53.07%" data-n="8" aria-label="8. Status and filters"><span>8</span><span class="mc-tip"><b>Status and filters</b>Failing, Not checked, Waived, Passing or All, then rule, group, severity, kind, provider, account and search.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:58.71%" data-n="9" aria-label="9. Findings"><span>9</span><span class="mc-tip"><b>Findings</b>Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:55.46%" data-n="8" aria-label="8. Status and filters"><span>8</span><span class="mc-tip"><b>Status and filters</b>Failing, Not checked, Waived, Passing or All, then rule, group, severity, kind, provider, account and search.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:61.1%" data-n="9" aria-label="9. Findings"><span>9</span><span class="mc-tip"><b>Findings</b>Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
@@ -95,7 +99,7 @@ Not checked and waived resources are left out either way, so the score is never 
 | --- | --- |
 | **Default** | The platform's own rules, by category. |
 | **NCA cloud controls** | 21 controls from the Saudi National Cybersecurity Authority's ECC-2:2024 and CCC-2:2024. |
-| **ISO 27001** | 17 controls from ISO/IEC 27001:2022, Annex A. |
+| **ISO 27001** | 18 controls from ISO/IEC 27001:2022, Annex A. |
 
 !!! warning "Likely readiness, not a certificate"
     NCA and ISO 27001 hold only the controls the platform can measure from your cloud accounts. Policies, training, contracts and other controls that need a person to judge are not in them. The score shows how likely you are to be ready; it is not a certification or an audit.
