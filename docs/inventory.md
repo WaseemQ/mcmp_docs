@@ -96,7 +96,7 @@ hide:
 <li>Pick another month at the top right.</li>
 <li><b>Organization</b> names the environment whose SLA it counts in, and <b>Business applications</b> the applications and tiers, each with its INFRA outages. Click one for its SLA page.</li>
 </ol>
-<p>A resource whose provider publishes no availability signal reads <b>Not measured</b>. See [SLA](operations/sla.md).</p>
+<p>A resource whose provider publishes no availability signal reads <b>Not measured</b>. See <a href="../operations/sla/">SLA</a>.</p>
 </div>
 <figure class="mc-shot" markdown>
 ![The SLA tab: the month's availability, day by day.](assets/shots/drawer-sla.png){ width="560" loading="lazy" }
@@ -106,13 +106,22 @@ hide:
 
 ## See a resource's compliance
 
+<div class="mc-split" markdown>
+<div markdown>
 <ol class="steps">
 <li>Open a disk, subnet, load balancer, server, bucket, database or security group and go to the <span class="ui">Security Compliance</span> tab.</li>
 <li>Read how many rules it fails, passes, cannot be checked for or has waived, and each rule's result with the value read and what the rule needs.</li>
 <li>Expand a failing rule for how to fix it, then <span class="ui">Open in Security › Compliance</span> to recheck or waive it.</li>
+<li><b>Related resources</b> shows the results of what this resource relies on: for a server, its disks, security groups, subnet and the load balancers in front of it. Failing ones come first; click <span class="ui">Show … passing</span> for the rest.</li>
+<li>Click a related resource to open it on its own <span class="ui">Security Compliance</span> tab.</li>
 </ol>
-
-See [Compliance](security/compliance.md).
+<p>A related resource marked <b>may also serve other resources</b>, such as a security group, can be shared: a change to it can affect more than this one. See <a href="../security/compliance/">Compliance</a>.</p>
+</div>
+<figure class="mc-shot" markdown>
+![The Security Compliance tab of a server, with the failing rules of its related resources.](assets/shots/drawer-compliance.png){ width="560" loading="lazy" }
+<figcaption>A server's Security Compliance tab, with its related resources.</figcaption>
+</figure>
+</div>
 
 ## See what a server costs and why
 
