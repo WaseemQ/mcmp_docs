@@ -97,7 +97,7 @@ description: "What your resources would cost on another cloud provider, matched 
 
 <div class="mc-split" markdown>
 <div markdown>
-<p>The <b>Cloud comparison</b> card on the Overview, under the cost recommendations, gives the answer for the whole organization in one line:</p>
+<p>The <b>Cloud comparison</b> card on the Overview, beside the cost recommendations, gives the answer for the whole organization in one line:</p>
 <ul>
 <li>in <b>green</b> what you could save by moving to another provider,</li>
 <li>in <b>red</b> how much more the other provider would cost, when your resources already cost less where they are.</li>
