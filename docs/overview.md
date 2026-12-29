@@ -22,9 +22,9 @@ hide:
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../assets/shots/p-overview.png" width="980" alt="The Overview page, with numbered hotspots" loading="lazy">
 <button type="button" class="mc-hotdot tip-r" style="left:25.39%;top:5.86%" data-n="1" aria-label="1. Connect a cloud account"><span>1</span><span class="mc-tip"><b>Connect a cloud account</b>Add an AWS, Azure, Google Cloud or Oracle account. Discovery then fills the inventory, cost and change history.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:7.98%" data-n="2" aria-label="2. Accounts per cloud"><span>2</span><span class="mc-tip"><b>Accounts per cloud</b>How many accounts are connected for each cloud provider.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:11.10%" data-n="3" aria-label="3. Cloud pillars"><span>3</span><span class="mc-tip"><b>Cloud pillars</b>How far your clouds meet each of five pillars: Operational Excellence, Security and Compliance, Reliability, Performance and Cost Optimization. Click one to see what lowers it.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:24.46%" data-n="4" aria-label="4. Savings available"><span>4</span><span class="mc-tip"><b>Savings available</b>The estimated monthly savings found across your resources. Open it to see the recommendations.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:27.90%" data-n="5" aria-label="5. Key figures"><span>5</span><span class="mc-tip"><b>Key figures</b>Estimated monthly cost, how many resources you have, and how many changed in the last day and week. Click a tile to open the page behind it.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:11.10%" data-n="3" aria-label="3. Key figures"><span>3</span><span class="mc-tip"><b>Key figures</b>Estimated monthly cost, how many resources you have, and how many changed in the last day and week. Click a tile to open the page behind it.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:16.55%" data-n="4" aria-label="4. Cloud pillars"><span>4</span><span class="mc-tip"><b>Cloud pillars</b>How far your clouds meet each of five pillars: Operational Excellence, Security and Compliance, Reliability, Performance and Cost Optimization. Click one to see what lowers it.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:29.91%" data-n="5" aria-label="5. Savings available"><span>5</span><span class="mc-tip"><b>Savings available</b>The estimated monthly savings found across your resources. Open it to see the recommendations.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:33.36%" data-n="6" aria-label="6. Change risk"><span>6</span><span class="mc-tip"><b>Change risk</b>Changes from the last 7 days by risk level, and the riskiest ones. Click a level to open those changes in CMDB, Changes.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:49.05%" data-n="7" aria-label="7. Capacity risk"><span>7</span><span class="mc-tip"><b>Capacity risk</b>Servers heading for their CPU or memory limit, with the days left. Click a server to open its capacity forecast.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.72%;top:61.21%" data-n="8" aria-label="8. SLA this month"><span>8</span><span class="mc-tip"><b>SLA this month</b>What meets its availability target, is at risk or breached this month, for applications and environments.</span></button>
@@ -38,9 +38,9 @@ hide:
 <ol class="legend mc-hotlegend">
 <li data-n="1"><b>Connect a cloud account.</b> Add an AWS, Azure, Google Cloud or Oracle account. Discovery then fills the inventory, cost and change history.</li>
 <li data-n="2"><b>Accounts per cloud.</b> How many accounts are connected for each cloud provider.</li>
-<li data-n="3"><b>Cloud pillars.</b> How far your clouds meet each of five pillars: Operational Excellence, Security and Compliance, Reliability, Performance and Cost Optimization. Click one to see what lowers it.</li>
-<li data-n="4"><b>Savings available.</b> The estimated monthly savings found across your resources. Open it to see the recommendations.</li>
-<li data-n="5"><b>Key figures.</b> Estimated monthly cost, how many resources you have, and how many changed in the last day and week. Click a tile to open the page behind it.</li>
+<li data-n="3"><b>Key figures.</b> Estimated monthly cost, how many resources you have, and how many changed in the last day and week. Click a tile to open the page behind it.</li>
+<li data-n="4"><b>Cloud pillars.</b> How far your clouds meet each of five pillars: Operational Excellence, Security and Compliance, Reliability, Performance and Cost Optimization. Click one to see what lowers it.</li>
+<li data-n="5"><b>Savings available.</b> The estimated monthly savings found across your resources. Open it to see the recommendations.</li>
 <li data-n="6"><b>Change risk.</b> Changes from the last 7 days by risk level, and the riskiest ones. Click a level to open those changes in CMDB, Changes.</li>
 <li data-n="7"><b>Capacity risk.</b> Servers heading for their CPU or memory limit, with the days left. Click a server to open its capacity forecast.</li>
 <li data-n="8"><b>SLA this month.</b> What meets its availability target, is at risk or breached this month, for applications and environments.</li>
@@ -65,7 +65,7 @@ hide:
 <div class="mc-split" markdown>
 <div markdown>
 <ol class="steps">
-<li>Look at <b>Cloud pillars</b>, under the accounts. Each bar shows how far a pillar is met, from 0 to 100%.</li>
+<li>Look at <b>Cloud pillars</b>, under the key figures. Each bar shows how far a pillar is met, from 0 to 100%.</li>
 <li>The line under a bar names what lowers it most, for example <b>File systems with a snapshot policy, 2 of 5</b>.</li>
 <li>Click a pillar to see all its checks. Click it again to close it.</li>
 <li>Click a check to open its page, for example <b>Environments meeting their SLA target</b> for Operations › SLA.</li>
