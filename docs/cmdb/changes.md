@@ -56,7 +56,7 @@ description: "Everything discovery saw change in your clouds: created, updated a
 <li>Open <b>CMDB › Changes</b>.</li>
 <li>In <span class="ui">Risk</span>, tick <b>Critical</b> and <b>High</b>.</li>
 <li>Click a row to expand it.</li>
-<li>Read <b>Why this score</b> for the points behind the level, then the suggested action, the fields before and after, and who made the change.</li>
+<li>Read <b>Why this score</b> for the points behind the level, then the suggested action, the fields before and after, and who made the change. A created resource shows its values; a deleted one shows its last values.</li>
 </ol>
 
 <figure class="mc-shot" markdown>
