@@ -36,12 +36,13 @@ Every organization starts with it.
 | Disks have a backup policy | Disks attached to a server | High |
 | Public load balancers are protected by a WAF | Public load balancers | High |
 | Databases have automatic backups | Databases | High |
+| Certificates are valid, with at least 30 days left | Certificates | High |
 | Certificates use RSA 4096 or stronger | RSA certificates | High |
 | Subnets have flow logs | Subnets | Medium |
 | No unattached disks older than 30 days | Disks | Low |
 | Disks are encrypted with a customer key | Disks | Medium, off by default |
 
-The platform has 31 more rules, for sign-in, access keys, encryption, certificates, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
+The platform has 30 more rules, for sign-in, access keys, encryption, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
 
 !!! note "Certificate key size"
     An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by NCA or ISO 27001; both ready templates include the rule too. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**.
@@ -50,7 +51,7 @@ The platform has 31 more rules, for sign-in, access keys, encryption, certificat
 
     To fix a finding, request the certificate again with a **new 4096-bit key**. Renewing with the same key keeps its size. On a load balancer, add the new certificate, choose it on every listener that uses the old one, then delete the old one.
 
-    If your organization edited a template before this rule was added, add it with [Add rules](#add-rules-to-a-template).
+    If your organization edited a template before a certificate rule was added, add it with [Add rules](#add-rules-to-a-template).
 
 ## The page at a glance
 
