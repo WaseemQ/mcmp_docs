@@ -86,14 +86,14 @@ Oracle Cloud charges for logs by how much they hold, so a log kept for months co
 | Category | What it means |
 | --- | --- |
 | **Logs kept too long** | A log in OCI Logging that keeps more days than your rules allow, 30 by default. Move the older logs to cheaper storage and keep fewer days online. |
-| **Log Analytics to review** | OCI Log Analytics is sold in units of 300 GB. On a single unit, keeping less data does not lower the bill, so the question is whether it is still needed. The platform cannot see who uses it. |
+| **Log Analytics to review** | OCI Log Analytics is sold in units of 300 GB. On a single unit, keeping less data does not lower the bill, so the question is whether it is still needed. The recommendation names the connectors that send logs to it. The platform cannot see who uses it, or other sources such as agents. |
 
 To follow a **Logs kept too long** recommendation:
 
 <ol class="steps">
-<li>Open <b>Logs kept too long</b>, then a log. It shows how many days it keeps, how much it holds and what it costs.</li>
-<li>Check how long your audit and compliance rules say this log must be kept, and whether your SIEM (security monitoring system) already receives it.</li>
-<li>If it does not, copy the log to Object Storage in the Archive tier, or to your SIEM. In Oracle Cloud, a Connector Hub connector can do this. A new connector may not copy the logs already stored, so check that the older days are there too.</li>
+<li>Open <b>Logs kept too long</b>, then a log. It shows how many days it keeps, how much it holds, what it costs and where it is already sent.</li>
+<li>Check how long your audit and compliance rules say this log must be kept.</li>
+<li>Follow the recommended action, which depends on where the log is already sent (see the table below). If no copy exists, copy the log to Object Storage in the Archive tier, or to your SIEM (security monitoring system). In Oracle Cloud, a Connector Hub connector can do this. A new connector may not copy the logs already stored, so check that the older days are there too.</li>
 <li>Once the older logs are safe, lower the log's retention in OCI Logging to the suggested number of days.</li>
 </ol>
 
@@ -101,6 +101,15 @@ To follow a **Logs kept too long** recommendation:
 ![A recommendation to lower a log's retention from 90 to 30 days, with the reasons, the recommended action and the log's OCID.](../assets/shots/cost-rec-logs.png){ width="820" loading="lazy" }
 <figcaption>A log that keeps 90 days. The cost of the archive copy is already taken off the saving.</figcaption>
 </figure>
+
+The platform reads the Connector Hub connectors in Oracle Cloud to see where each log is already sent:
+
+| The log is sent to | What to do | Cost of an archive copy |
+| --- | --- | --- |
+| **A stream**, often read by a SIEM | Confirm that your SIEM stores these logs, and for how long. The platform cannot see this. | Taken off the saving |
+| **Object Storage** | Check that the older logs are there and are kept long enough. | Not taken off, unless the copies are deleted sooner than the log itself |
+| **Log Analytics or another destination** | Make sure a copy goes to Object Storage or your SIEM. | Taken off the saving |
+| **Nowhere, only in part, or not known** | Copy the log first. | Taken off the saving |
 
 !!! warning "Copy first, then lower the retention"
     Logs older than the new retention are deleted and cannot be brought back. The platform never changes a log or its retention itself.
