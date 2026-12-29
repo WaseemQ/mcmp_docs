@@ -65,7 +65,7 @@ An unlinked-resource alert clears by itself when the resource is added to an app
 <ol class="steps">
 <li>Click <span class="ui">Email me alerts</span>. The notification form opens with <b>Alerts</b> selected.</li>
 <li>Choose <b>Instant</b> (as alerts are raised), <b>Daily digest</b> or <b>Weekly digest</b>, and which alert types to send.</li>
-<li>Add recipients and save. See [Notifications](../settings/notifications.md) for the rest of the form.</li>
+<li>Add recipients and save. See <a href="../../settings/notifications/">Notifications</a> for the rest of the form.</li>
 </ol>
 
 !!! note "Who can do what"

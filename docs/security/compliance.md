@@ -222,6 +222,22 @@ A failing resource has no "since" date for a template the organization does not 
 <figcaption>A finding: the rule, why it fails, how to fix it and its history.</figcaption>
 </figure>
 
+### See the resource without losing the finding
+
+<ol class="steps">
+<li>In the finding, click <span class="ui">Open resource</span>. The resource's details open on top, with all their tabs.</li>
+<li>To go back, close the details with <b>X</b> or <kbd>Esc</kbd>, or click the edge of the finding that still shows on the left. The finding is still open where you left it.</li>
+</ol>
+
+<figure class="mc-shot" markdown>
+![A security group's details open on top of its finding, whose edge shows on the left.](../assets/shots/w-comp-resource.png){ width="760" loading="lazy" }
+<figcaption>The resource opens on top; the finding stays open behind it.</figcaption>
+</figure>
+
+Findings about an access key, a cloud account or a business application have no <span class="ui">Open resource</span> button.
+
+### How rechecks are limited
+
 A finding's Recheck starts a real scan, so an organization can run a limited number an hour (6 by default). If a scan of that account is already running, the recheck waits for it. Rechecks that get no answer within 2 hours expire; the next check picks up the fix anyway.
 
 ## Waive a finding
@@ -305,6 +321,8 @@ The **Coverage** tab lists every check, the kind of resource it applies to and i
 ## A resource's compliance
 
 Every disk, subnet, load balancer, server, bucket, database and security group has a **Security Compliance** tab in its details panel (Inventory or wherever it opens): each rule's result for it, the value read, what the rule needs and how to fix it. **Open in Security › Compliance** takes you to its findings to recheck or waive them.
+
+Under them, **Related resources** shows the results of what the resource relies on, such as a server's disks, security groups, subnet and load balancers. See [See a resource's compliance](../inventory.md#see-a-resources-compliance).
 
 !!! note "Who can do what"
     Everyone in the organization sees findings, every template and its result, rules and coverage, and can export the report. Operators and above recheck and waive findings. Administrators and owners choose the template, build and edit templates and rules, and change settings and the check schedule.

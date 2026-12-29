@@ -57,7 +57,7 @@ description: "When a capacity forecast counts as a risk, what raises an alert, a
 <li>Switch <b>Resources not linked to an application</b> on or off. Set <b>Alert after</b> (days a resource may stay unlinked, 7 by default), the <b>Minimum monthly cost</b> worth an alert, and the <b>Resource kinds</b> that count.</li>
 <li>Click <span class="ui">Save alert settings</span>.</li>
 </ol>
-<p>Alerts already raised stay when a level is removed. The alerts themselves are on the [Alerts](alerts.md) page.</p>
+<p>Alerts already raised stay when a level is removed. The alerts themselves are on the <a href="../alerts/">Alerts</a> page.</p>
 </div>
 <figure class="mc-shot" markdown>
 ![The Alerts card: risky change levels and unlinked resources.](../assets/shots/ops-settings-alerts.png){ width="560" loading="lazy" }

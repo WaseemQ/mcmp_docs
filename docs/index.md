@@ -28,7 +28,7 @@ hide:
 
 <div class="mc-cards">
 <a class="mc-card ch-getting-started" href="getting-started/"><span class="mc-num">1</span><b>Getting started</b><span>Sign in, the screen, organizations, roles and your first 15 minutes.</span></a>
-<a class="mc-card ch-overview" href="overview/"><span class="mc-num">2</span><b>Overview</b><span>Key figures, the riskiest changes and servers running out of room.</span></a>
+<a class="mc-card ch-overview" href="overview/"><span class="mc-num">2</span><b>Overview</b><span>Five cloud pillars, key figures, the riskiest changes and servers running out of room.</span></a>
 <a class="mc-card ch-inventory" href="inventory/"><span class="mc-num">3</span><b>Inventory</b><span>Every resource, by type, with its details, cost, changes and connections.</span></a>
 <a class="mc-card ch-cmdb" href="cmdb/changes/"><span class="mc-num">4</span><b>CMDB</b><span>What changed and how risky it was, business applications and the network map.</span></a>
 <a class="mc-card ch-cost" href="cost/overview/"><span class="mc-num">5</span><b>Cost</b><span>Estimated spend, sharp moves and ways to save.</span></a>
