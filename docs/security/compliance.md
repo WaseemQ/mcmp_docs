@@ -63,13 +63,13 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-sec-compliance.png" width="980" alt="The Compliance page, with numbered hotspots" loading="lazy">
 <button type="button" class="mc-hotdot tip-l" style="left:62.28%;top:5.64%" data-n="1" aria-label="1. Checking"><span>1</span><span class="mc-tip"><b>Checking</b>When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:14.39%" data-n="2" aria-label="2. Template"><span>2</span><span class="mc-tip"><b>Template</b>The template shown. Look at another one without changing anything; administrators choose the one the organization uses.</span></button>
-<button type="button" class="mc-hotdot tip-l" style="left:86.26%;top:14.82%" data-n="3" aria-label="3. Export"><span>3</span><span class="mc-tip"><b>Export</b>A PDF or Excel report of the template shown.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:18.84%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:23.02%" data-n="5" aria-label="5. Score, failing and controls"><span>5</span><span class="mc-tip"><b>Score, failing and controls</b>The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:35.67%" data-n="6" aria-label="6. By group"><span>6</span><span class="mc-tip"><b>By group</b>The score of each group of controls. Click a group to list only its findings.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:34.63%;top:35.67%" data-n="7" aria-label="7. By rule"><span>7</span><span class="mc-tip"><b>By rule</b>Failing, passing and not checked resources per rule. Click a rule to list only its findings.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:59.18%" data-n="8" aria-label="8. Status and filters"><span>8</span><span class="mc-tip"><b>Status and filters</b>Failing, Not checked, Waived, Passing or All, then rule, group, severity, kind, provider, account and search.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:64.82%" data-n="9" aria-label="9. Findings"><span>9</span><span class="mc-tip"><b>Findings</b>Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</span></button>
+<button type="button" class="mc-hotdot tip-l" style="left:86.26%;top:14.39%" data-n="3" aria-label="3. Export"><span>3</span><span class="mc-tip"><b>Export</b>A PDF or Excel report of the template shown.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:17.98%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:22.17%" data-n="5" aria-label="5. Score, failing and controls"><span>5</span><span class="mc-tip"><b>Score, failing and controls</b>The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:34.82%" data-n="6" aria-label="6. By group"><span>6</span><span class="mc-tip"><b>By group</b>The score of each group of controls. Click a group to list only its findings.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:34.63%;top:34.82%" data-n="7" aria-label="7. By rule"><span>7</span><span class="mc-tip"><b>By rule</b>Failing, passing and not checked resources per rule. Click a rule to list only its findings.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:58.32%" data-n="8" aria-label="8. Status and filters"><span>8</span><span class="mc-tip"><b>Status and filters</b>Failing, Not checked, Waived, Passing or All, then rule, group, severity, kind, provider, account and search.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:63.96%" data-n="9" aria-label="9. Findings"><span>9</span><span class="mc-tip"><b>Findings</b>Each resource and rule with the value read and since when. Click one for the evidence, how to fix it and its history. Tick several to recheck or waive them together.</span></button>
 </div>
 <figcaption>Hover or tap a number to see what it does.</figcaption>
 </figure>
@@ -107,13 +107,13 @@ Not checked and waived resources are left out either way, so the score is never 
 <div class="mc-split" markdown>
 <div markdown>
 
-**Look at a template.** Open the **Template** menu and click a template; the tick marks the one shown. The whole page shows your resources as that template sees them, and a bar reminds you which template the organization uses. Nothing is saved.
+**Look at a template.** Open the **Template** menu and click <span class="ui">View</span>. The whole page shows your resources as that template sees them, and a bar reminds you which template the organization uses. Nothing is saved.
 
 **Use a template.** Administrators click <span class="ui">Use</span>. You first see the score before and after, how many findings open and how many close. The change is for everyone in the organization, and you can switch back at any time. Waivers are kept. Findings whose rule is not in the new template close as **Not in the current template**, not as fixed.
 
 </div>
 <figure class="mc-shot" markdown>
-![The Template menu: Default in use, with NCA cloud controls, ISO 27001 and an own template; each row has its score.](../assets/shots/w-comp-picker.png){ width="420" loading="lazy" }
+![The Template menu: Default in use, with NCA cloud controls, ISO 27001 and an own template to view or use.](../assets/shots/w-comp-picker.png){ width="420" loading="lazy" }
 <figcaption>The Template menu, with the score of each.</figcaption>
 </figure>
 </div>
