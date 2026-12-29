@@ -98,8 +98,8 @@ To follow a **Logs kept too long** recommendation:
 </ol>
 
 <figure class="mc-shot" markdown>
-![A recommendation to lower a log's retention from 90 to 30 days, with the reasons, the recommended action and the log's OCID.](../assets/shots/cost-rec-logs.png){ width="820" loading="lazy" }
-<figcaption>A log that keeps 90 days. The cost of the archive copy is already taken off the saving.</figcaption>
+![A recommendation to lower a log's retention from 90 to 30 days, with the reasons, where the log is already sent, the recommended action and the log's OCID.](../assets/shots/cost-rec-logs.png){ width="820" loading="lazy" }
+<figcaption>A log that keeps 90 days and is already sent to a stream. The cost of the archive copy is already taken off the saving.</figcaption>
 </figure>
 
 The platform reads the Connector Hub connectors in Oracle Cloud to see where each log is already sent:
