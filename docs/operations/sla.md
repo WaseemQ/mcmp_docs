@@ -159,7 +159,7 @@ The platform looks for your public endpoints in the CMDB every 15 minutes: the l
 | --- | --- |
 | Edit an automatic check | It becomes yours: the platform no longer pauses or changes it. |
 | Delete an automatic check | Its endpoint is marked dismissed and not added again, until you restore it. |
-| Remove the load balancer listener or DNS name | Its check is paused (<b>paused: source removed</b>) and resumes if it comes back. |
+| Remove the load balancer listener or DNS name | Its check is paused (<b>Paused</b>, source removed) and resumes if it comes back. |
 | Add a check by hand | The platform leaves it alone and does not add the same endpoint again. |
 
 Automatic checks can be switched off, and their interval, timeout, limit per scope and retry time changed, in [Operations settings](settings.md#set-sla-targets-and-rules).
