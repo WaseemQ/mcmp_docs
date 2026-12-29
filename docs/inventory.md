@@ -123,7 +123,7 @@ See [Compliance](security/compliance.md).
 <li>The top shows the estimated monthly cost, how it moved, and how it compares with servers of the same kind.</li>
 <li><b>Cost breakdown</b> splits it into compute, memory and attached disks, with the quantity and rate of each.</li>
 <li><b>Pricing model</b> compares what the server would cost on another model, such as preemptible.</li>
-<li>If there are ways to save, one line gives the total and opens the <span class="ui">Recommendations</span> tab.</li>
+<li>If there are ways to save, the <span class="ui">Cost</span> tab shows how many. Click <span class="ui">Recommendations</span> at the top of the tab to see them, and <span class="ui">Cost</span> to come back.</li>
 </ol>
 <p>From the <span class="ui">CMDB Graph</span> tab, <span class="ui">View in Business Applications</span> opens the application the server belongs to.</p>
 </div>
@@ -142,7 +142,7 @@ A server can have several recommendations at once: one for the server itself, su
 <ol class="steps">
 <li>Pick <b>Servers</b> or <b>Volumes</b>, in the table view. A green label under a name, such as <b>Save $122/mo · 3</b>, shows the estimated monthly saving and, when there is more than one recommendation, how many.</li>
 <li>To see only those resources, open the <span class="ui">Savings</span> filter and choose <b>With recommendations</b>. The biggest saving comes first.</li>
-<li>Click the label. The details open on the <span class="ui">Recommendations</span> tab.</li>
+<li>Click the label. The resource opens on its <span class="ui">Cost</span> tab, with <span class="ui">Recommendations</span> already selected.</li>
 <li>On a server, <b>This server</b> lists its own recommendations and <b>Its disks</b> those of its attached disks. Click one for the reasons, the recommended action, and the resource's ID with <span class="ui">Copy</span> and <span class="ui">Console</span>. <b>Old full backups</b> also lists the backups.</li>
 <li>Click <span class="ui">Dismiss</span> to hide one you do not plan to follow. It is there only if your role allows it.</li>
 <li><span class="ui">Open in Cost recommendations</span> shows the same recommendations on the Cost › Recommendations page.</li>
@@ -150,8 +150,8 @@ A server can have several recommendations at once: one for the server itself, su
 <p>The amounts are the same as on the Recommendations page. A disk's recommendation shows on the disk and on its server, but it is one saving, so do not add the two together.</p>
 </div>
 <figure class="mc-shot" markdown>
-![The Recommendations tab of a server: one recommendation for the server and two for its disks.](assets/shots/drawer-recommendations.png){ width="560" loading="lazy" }
-<figcaption>The Recommendations tab of a server, with its disks below.</figcaption>
+![The recommendations in a server's Cost tab: one for the server and two for its disks.](assets/shots/drawer-recommendations.png){ width="560" loading="lazy" }
+<figcaption>The recommendations in a server's Cost tab, with its disks below.</figcaption>
 </figure>
 </div>
 
@@ -163,7 +163,7 @@ A server can have several recommendations at once: one for the server itself, su
 See [Cost recommendations](cost/recommendations.md).
 
 !!! note "Logs"
-    Logs have their own list: under **Observability**, pick **Logging**. Oracle Cloud logs with a recommendation get the same green label and <span class="ui">Recommendations</span> tab. That list has no <span class="ui">Savings</span> filter.
+    Logs have their own list: under **Observability**, pick **Logging**. Oracle Cloud logs with a recommendation get the same green label, and their recommendations are in the <span class="ui">Cost</span> tab too. That list has no <span class="ui">Savings</span> filter.
 
 !!! note "Backups of deleted volumes"
     When a volume is gone but its backups remain, there is no row left to label. Those savings are listed only under Cost › Recommendations.
