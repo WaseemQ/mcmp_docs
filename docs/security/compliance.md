@@ -44,9 +44,11 @@ Every organization starts with it.
 The platform has 31 more rules, for sign-in, access keys, encryption, certificates, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
 
 !!! note "Certificate key size"
-    An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by NCA or ISO 27001; both ready templates include the rule too. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**. Certificates uploaded straight to an Oracle load balancer, instead of the Certificates service, are not in the inventory, so they are not checked.
+    An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by NCA or ISO 27001; both ready templates include the rule too. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**.
 
-    To fix a finding, request the certificate again with a **new 4096-bit key**. Renewing with the same key keeps its size.
+    Certificates uploaded straight to an Oracle load balancer are checked too, once per load balancer, even when no listener uses them. The certificate's details in the inventory name the load balancer and its listeners. Certificates installed inside servers or Kubernetes are not read.
+
+    To fix a finding, request the certificate again with a **new 4096-bit key**. Renewing with the same key keeps its size. On a load balancer, add the new certificate, choose it on every listener that uses the old one, then delete the old one.
 
     If your organization edited a template before this rule was added, add it with [Add rules](#add-rules-to-a-template).
 
