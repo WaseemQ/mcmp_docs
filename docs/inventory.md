@@ -149,7 +149,7 @@ A server can have several recommendations at once: one for the server itself, su
 <div class="mc-split" markdown>
 <div markdown>
 <ol class="steps">
-<li>Pick <b>Servers</b> or <b>Volumes</b>, in the table view. A green label under a name, such as <b>Save $122/mo · 3</b>, shows the estimated monthly saving and, when there is more than one recommendation, how many.</li>
+<li>Pick <b>Servers</b> or <b>Volumes</b>, in the table view. A green label under a name, such as <b>Save $122/mo · 3</b>, shows the estimated monthly saving and, when there is more than one recommendation, how many. In a narrow column the number may be hidden: point at the label to see it.</li>
 <li>To see only those resources, open the <span class="ui">Savings</span> filter and choose <b>With recommendations</b>. The biggest saving comes first.</li>
 <li>Click the label. The resource opens on its <span class="ui">Cost</span> tab, with <span class="ui">Recommendations</span> already selected.</li>
 <li>On a server, <b>This server</b> lists its own recommendations and <b>Its disks</b> those of its attached disks. Click one for the reasons, the recommended action, and the resource's ID with <span class="ui">Copy</span> and <span class="ui">Console</span>. <b>Old full backups</b> also lists the backups.</li>
