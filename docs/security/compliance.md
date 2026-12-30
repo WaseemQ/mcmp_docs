@@ -36,17 +36,22 @@ Every organization starts with it.
 | Disks have a backup policy | Disks attached to a server | High |
 | Public load balancers are protected by a WAF | Public load balancers | High |
 | Databases have automatic backups | Databases | High |
-| Certificates are valid, with at least 30 days left | Certificates | High |
-| Certificates use RSA 4096 or stronger | RSA certificates | High |
+| Certificates are valid, with at least 30 days left | Certificates in use | High |
+| Certificates use RSA 4096 or stronger | RSA certificates in use | High |
 | Subnets have flow logs | Subnets | Medium |
 | Disks are encrypted with a customer key | Disks | Medium, off by default |
 
 The platform has 31 more rules, for sign-in, access keys, encryption, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
 
+!!! note "Certificates in use"
+    Both certificate rules check only certificates that are **in use**: a load balancer serves them, or your provider links them to another service such as an API gateway. An old copy that nothing uses is not counted. When the platform cannot tell, it checks the certificate anyway.
+
+    To see what uses a certificate, open [Inventory](../inventory.md) and choose **Security**, then **Certificates**. The **Used by** column names the load balancer, or says **Not used**. An unused certificate can usually be deleted, but first make sure no server or application uses a copy of it.
+
 !!! note "Certificate key size"
     An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by NCA or ISO 27001; both ready templates include the rule too. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**.
 
-    Certificates uploaded straight to an Oracle load balancer are checked too, once per load balancer, even when no listener uses them. The certificate's details in the inventory name the load balancer and its listeners. Certificates installed inside servers or Kubernetes are not read.
+    Certificates uploaded straight to an Oracle load balancer are checked too, once per load balancer. The certificate's details in the inventory name the load balancer and its listeners. Certificates installed inside servers or Kubernetes are not read.
 
     To fix a finding, request the certificate again with a **new 4096-bit key**. Renewing with the same key keeps its size. On a load balancer, add the new certificate, choose it on every listener that uses the old one, then delete the old one.
 
