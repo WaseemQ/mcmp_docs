@@ -63,6 +63,9 @@ description: "Emails of CMDB changes and of your compliance on a schedule, and o
 </div>
 
 
+!!! tip "Change how an email looks"
+    Every notification has an **Email template**, which decides its parts and texts. Administrators can [make their own](notification-templates.md).
+
 ## Get a daily email of high and critical changes
 
 <div class="mc-split" markdown>
@@ -72,6 +75,7 @@ description: "Emails of CMDB changes and of your compliance on a schedule, and o
 <li>Name it and add the recipients: people, groups or email addresses.</li>
 <li>Choose <b>Daily</b> and the time to send.</li>
 <li>Under which changes, set <b>Minimum risk</b> to <b>High+</b>.</li>
+<li>Under <b>Email template</b>, keep the default or choose another one.</li>
 <li>Preview it, or send yourself a test, then save.</li>
 </ol>
 <p>Narrow which changes are included by what they affect (security, availability, performance, capacity, cost), by business application, account or type.</p><p>Pause a notification at any time without losing it. Paused periods are not sent later.</p>
@@ -91,6 +95,7 @@ description: "Emails of CMDB changes and of your compliance on a schedule, and o
 <li>Name it and add the recipients.</li>
 <li>Under <b>Delivery</b>, choose <b>Instant</b>, <b>Daily digest</b> or <b>Weekly digest</b>.</li>
 <li>Under <b>Alert types</b>, tick what to send: <b>Risky changes</b>, <b>Compliance</b> or <b>Unlinked resources</b>. Compliance is not ticked at first.</li>
+<li>Under <b>Email template</b>, keep the default or choose another one.</li>
 <li>Preview it, or send yourself a test, then save.</li>
 </ol>
 <p>The line under each type says what raises it. Administrators change that in <a href="../../operations/settings/#choose-what-raises-an-alert">Operations settings</a>.</p>
