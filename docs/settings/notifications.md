@@ -115,18 +115,21 @@ One email with the compliance score, what was fixed and what started to fail, co
 <li>Click <span class="ui">New email notification</span> and choose <b>Compliance summary</b>.</li>
 <li>Name it and add the recipients.</li>
 <li>Choose <b>Weekly</b> and the day, or <b>Monthly</b>, then the time to send.</li>
+<li>Under <b>Email template</b>, keep the default or choose another one.</li>
 <li><b>Attach all failing findings as CSV</b> adds the full list. It is on at first; turn it off for the email alone.</li>
 <li>Preview it, or send yourself a test, then click <span class="ui">Create notification</span>.</li>
 </ol>
-<p>The email uses the template your organization has in use. You do not need to switch on compliance alerts to get it.</p>
+<p>The numbers are those of the compliance template your organization has in use. The email template decides how the email looks: administrators can <a href="../notification-templates/">make their own</a>. You do not need to switch on compliance alerts to get it.</p>
 </div>
 <figure class="mc-shot" markdown>
-![The new email notification form with Compliance summary chosen: name, recipients, weekly on Monday at 08:00, and the CSV option.](../assets/shots/notification-compliance.png){ width="580" loading="lazy" }
+![The new email notification form with Compliance summary chosen: name, recipients, weekly on Monday at 08:00, the email template and the CSV option.](../assets/shots/notification-compliance.png){ width="580" loading="lazy" }
 <figcaption>The form with Compliance summary chosen.</figcaption>
 </figure>
 </div>
 
 ### Read the email
+
+This is the ready template. An email made with a [template of your own](notification-templates.md) can have other parts.
 
 <div class="mc-split" markdown>
 <div markdown>

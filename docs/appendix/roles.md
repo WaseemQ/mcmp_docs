@@ -44,6 +44,8 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | Create email notifications for people in the organization | | | ✓ | ✓ | ✓ |
 | Send notifications to outside email addresses | | | | ✓ | ✓ |
 | Edit or delete someone else's notification | | | | ✓ | ✓ |
+| See and preview notification templates | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Make, change and delete notification templates, choose the default | | | | ✓ | ✓ |
 | Change CMDB settings: threshold, spot instances, risk scoring | | | | ✓ | ✓ |
 | Change operations settings: capacity, alerts and SLA | | | | ✓ | ✓ |
 | Change cost recommendation rules, undo or reset them | | | | ✓ | ✓ |

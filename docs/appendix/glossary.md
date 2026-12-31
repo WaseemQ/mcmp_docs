@@ -50,6 +50,7 @@ description: The terms used in MultiCloud Console and this guide.
 | **Recheck** | Check rules again: for the whole organization against the latest inventory, or for one finding after a new scan of its cloud account. |
 | **Compliance template** | A set of controls and rules, with how strict they are and how the score counts: Default, ECC, NCA cloud controls, ISO 27001 or your own. The organization uses one at a time. |
 | **Template version** | The edition of a standard that a template follows, such as ECC-2:2024. The version before the current one stays available and is marked Superseded. |
+| **Notification template** | The parts and texts of an email the platform sends. Not the same as a compliance template, which decides the rules and the score. |
 | **Control** | One requirement of a compliance template, met or not by one or more rules. |
 | **Compliance score** | How well resources meet the template: passing resources ÷ (passing + failing), or the average of its controls. Not checked and waived ones are left out. |
 | **Compliance points** | What a fix added to the compliance score when it was found, in percentage points. Waivers have their own points, counted apart from fixes. |
