@@ -388,6 +388,10 @@ On the History tab, <span class="ui">Export</span> gives a PDF or Excel report o
 
 Administrators can switch on alerts for every control, or only for some groups and controls, in [Operations settings](../operations/settings.md#get-alerts-for-compliance). Only new failures raise one. The alerts are listed under [Operations › Alerts](../operations/alerts.md#read-a-compliance-alert) and can be [sent by email](../settings/notifications.md#get-alerts-by-email).
 
+## Get a weekly or monthly summary by email
+
+A **Compliance summary** email shows the score, what was fixed and what started to fail, compared with the week or month before. It can carry every failing finding as a CSV file. Create one under [Settings › Notifications](../settings/notifications.md#get-a-weekly-compliance-summary).
+
 ## Waive a finding
 
 Some findings are accepted on purpose, such as a disk rebuilt every night that needs no backup.

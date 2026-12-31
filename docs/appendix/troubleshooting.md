@@ -56,6 +56,9 @@ description: Answers to the questions new users ask most.
 ??? question "A compliance finding raised no alert"
     Compliance alerts are off until an administrator switches them on in **Operations › Settings › Alerts**, and only failures found after that raise one. Check there that the control is watched and that the rule is not below the **Lowest severity**. If the alert is on the Alerts page but no email came, tick **Compliance** in the notification under **Settings › Notifications**.
 
+??? question "The compliance email shows no change, or says Nothing to send"
+    A change needs a check before the period, made with the same template. The first week or month has none, and neither has the one in which the organization changed its template; the email says which. *Nothing to send* in a preview or test means that compliance was never checked for this organization: click **Recheck** under **Security › Compliance**, then try again.
+
 ??? question "A resource reads Not checked for a compliance rule"
     The check the rule needs is not defined for that cloud provider yet, or its value could not be read on the last scan (for example a missing read permission). The **Coverage** tab under **Security › Compliance** shows which checks each provider supports. Not checked is never counted as a pass, and it is left out of the score.
 
