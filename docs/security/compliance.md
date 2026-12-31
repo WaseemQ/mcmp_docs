@@ -33,7 +33,7 @@ Every organization starts with it.
 | --- | --- | --- |
 | No SSH or RDP open to the internet | Security groups and firewall rules | Critical |
 | Buckets are not public | Buckets | Critical |
-| Disks have a backup policy | Disks attached to a server | High |
+| Disks have a backup policy | Disks attached to a server, except the system disks of Kubernetes nodes | High |
 | Public load balancers are protected by a WAF | Public load balancers | High |
 | Databases have automatic backups | Databases | High |
 | Certificates are valid, with at least 30 days left | Certificates in use | High |
@@ -63,6 +63,13 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
     To fix a finding, request the certificate again with a **new 4096-bit key**. Renewing with the same key keeps its size. On a load balancer, add the new certificate, choose it on every listener that uses the old one, then delete the old one.
 
     If your organization edited Default or built its own template before a certificate rule was added, add it with [Add rules](#add-rules-to-a-template).
+
+!!! note "Kubernetes disks and backups"
+    The backup rules leave out the **system disk of a Kubernetes node**, in every template. A node that breaks is replaced with a new one, not restored, so its system disk needs no backup. Other rules still cover these disks.
+
+    The **data volumes** your applications use in Kubernetes are still checked, because they hold data. If one is backed up another way, waive the finding and give the reason.
+
+    A server counts as a node when a node pool of a discovered cluster contains it, whatever its name.
 
 !!! note "Unattached disks"
     A disk attached to no server is mainly a cost matter, so it is not part of Default: find these disks under [Cost › Recommendations](../cost/recommendations.md), with what each one costs.

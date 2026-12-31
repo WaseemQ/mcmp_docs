@@ -85,7 +85,7 @@ What each pillar counts:
 |---|---|
 | **Operational Excellence** | Cloud accounts read in the last 2 days, running servers that send metrics, servers, databases and load balancers that belong to a business application, and subnets with flow logs. |
 | **Security and Compliance** | The compliance score of the template your organization uses, the same as on [Security › Compliance](security/compliance.md). |
-| **Reliability** | Attached disks with a backup policy, databases with automatic backups, file systems with a snapshot policy, production applications with a recovery environment, and environments that meet their [SLA](operations/sla.md) target. |
+| **Reliability** | Attached disks with a backup policy (system disks of Kubernetes nodes are left out), databases with automatic backups, file systems with a snapshot policy, production applications with a recovery environment, and environments that meet their [SLA](operations/sla.md) target. |
 | **Performance** | Servers below their CPU limit, servers below their memory limit, and servers not at, or forecast to reach, a limit. The limits are those of [Capacity planning](operations/capacity-planning.md). |
 | **Cost Optimization** | The share of your estimated monthly cost with no saving recommended. If $597 of $8,286 a month can be saved, the bar shows 93%. |
 
