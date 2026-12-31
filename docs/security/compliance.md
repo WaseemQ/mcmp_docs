@@ -48,6 +48,13 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 
     To see what uses a certificate, open [Inventory](../inventory.md) and choose **Security**, then **Certificates**. The **Used by** column names the load balancer, or says **Not used**. An unused certificate can usually be deleted, but first make sure no server or application uses a copy of it.
 
+!!! note "Certificate expiry"
+    A finding names the date: **Expired 61 days ago (Oct 31, 2026)** or **Expires in 13 days (Jan 14, 2027)**. Days are full days, counted from the moment you open the page or export a report.
+
+    The certificates list in the inventory, and each certificate's details, mark it **Expired**, or **Expires soon** with fewer than 30 days left. This is separate from its status, which comes from your provider: a certificate can still read *Active* after it has expired. Unused certificates get these marks too, although the rule does not check them.
+
+    A certificate starts to fail at the next check after it drops below 30 days.
+
 !!! note "Certificate key size"
     An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by ECC, NCA or ISO 27001, so among the ready templates only Default has the rule. To check it with a standard, [copy the standard's template](#copy-a-standard-to-change-it) and add the rule to the copy. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**.
 
