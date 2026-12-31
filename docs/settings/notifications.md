@@ -1,6 +1,6 @@
 ---
 title: "Notifications"
-description: "Scheduled emails of CMDB changes, with each change's risk, what it affects and a suggested action."
+description: "Emails of CMDB changes on a schedule, and of alerts as they are raised or as a digest."
 ---
 
 <div class="mc-banner ch-settings" markdown>
@@ -10,7 +10,7 @@ description: "Scheduled emails of CMDB changes, with each change's risk, what it
 
 # Notifications
 
-<p class="mc-lead">Scheduled emails of CMDB changes, with each change's risk, what it affects and a suggested action.</p>
+<p class="mc-lead">Emails of CMDB changes on a schedule, and of alerts as they are raised or as a digest.</p>
 <span class="mc-path">Menu › Settings › Notifications</span>
 </div>
 
@@ -81,6 +81,29 @@ description: "Scheduled emails of CMDB changes, with each change's risk, what it
 <figcaption>The new email notification form.</figcaption>
 </figure>
 </div>
+
+## Get alerts by email
+
+<div class="mc-split" markdown>
+<div markdown>
+<ol class="steps">
+<li>Click <span class="ui">New email notification</span> and choose <b>Alerts</b>.</li>
+<li>Name it and add the recipients.</li>
+<li>Under <b>Delivery</b>, choose <b>Instant</b>, <b>Daily digest</b> or <b>Weekly digest</b>.</li>
+<li>Under <b>Alert types</b>, tick what to send: <b>Risky changes</b>, <b>Compliance</b> or <b>Unlinked resources</b>. Compliance is not ticked at first.</li>
+<li>Preview it, or send yourself a test, then save.</li>
+</ol>
+<p>The line under each type says what raises it. Administrators change that in <a href="../../operations/settings/#choose-what-raises-an-alert">Operations settings</a>.</p>
+<p>An instant email sends each alert once. A compliance control is sent again only when something else starts to fail in it, and the email then lists only what is new.</p>
+</div>
+<figure class="mc-shot" markdown>
+![The alert types of a notification: risky changes, compliance and unlinked resources.](../assets/shots/notification-alert-types.png){ width="580" loading="lazy" }
+<figcaption>The alert types of a notification.</figcaption>
+</figure>
+</div>
+
+!!! note "Notifications you already have"
+    An alerts notification made before compliance alerts existed does not send them. Edit it and tick **Compliance**.
 
 ## Check, test or pause a notification
 
