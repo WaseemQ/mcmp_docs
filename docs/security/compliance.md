@@ -1,6 +1,6 @@
 ---
 title: "Compliance"
-description: "Rules checked against every cloud resource, scored by a template: the platform's Default, NCA cloud controls, ISO 27001 or your own. With PDF and Excel reports."
+description: "Rules checked against every cloud resource, scored by a template: the platform's Default, ECC, NCA cloud controls, ISO 27001 or your own. With PDF and Excel reports."
 ---
 
 <div class="mc-banner ch-appendix" markdown>
@@ -10,7 +10,7 @@ description: "Rules checked against every cloud resource, scored by a template: 
 
 # Compliance
 
-<p class="mc-lead">Rules checked against every cloud resource: disks without backups, subnets without flow logs, load balancers without a WAF, ports open to the internet and more. A template decides which rules count, so the same resources can be scored against the Default rules, NCA, ISO 27001 or your own.</p>
+<p class="mc-lead">Rules checked against every cloud resource: disks without backups, subnets without flow logs, load balancers without a WAF, ports open to the internet and more. A template decides which rules count, so the same resources can be scored against the Default rules, ECC, NCA, ISO 27001 or your own.</p>
 <span class="mc-path">Menu › Security › Compliance</span>
 </div>
 
@@ -41,7 +41,7 @@ Every organization starts with it.
 | Subnets have flow logs | Subnets | Medium |
 | Disks are encrypted with a customer key | Disks | Medium, off by default |
 
-The platform has 31 more rules, for sign-in, access keys, encryption, log retention, vulnerability scanning, recovery and more. NCA and ISO 27001 use most of them, and any of them can be added to a template.
+The platform has 31 more rules, for sign-in, access keys, encryption, log retention, vulnerability scanning, recovery and more. ECC, NCA and ISO 27001 use most of them, and you can add any of them to Default or to a template of your own.
 
 !!! note "Certificates in use"
     Both certificate rules check only certificates that are **in use**: a load balancer serves them, or your provider links them to another service such as an API gateway. An old copy that nothing uses is not counted. When the platform cannot tell, it checks the certificate anyway.
@@ -49,25 +49,25 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
     To see what uses a certificate, open [Inventory](../inventory.md) and choose **Security**, then **Certificates**. The **Used by** column names the load balancer, or says **Not used**. An unused certificate can usually be deleted, but first make sure no server or application uses a copy of it.
 
 !!! note "Certificate key size"
-    An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by NCA or ISO 27001; both ready templates include the rule too. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**.
+    An RSA certificate needs a key of at least 4096 bits. This limit is the platform's own, not a number stated by ECC, NCA or ISO 27001, so among the ready templates only Default has the rule. To check it with a standard, [copy the standard's template](#copy-a-standard-to-change-it) and add the rule to the copy. Elliptic-curve certificates are not covered, and a certificate whose key size could not be read shows **Not checked**.
 
     Certificates uploaded straight to an Oracle load balancer are checked too, once per load balancer. The certificate's details in the inventory name the load balancer and its listeners. Certificates installed inside servers or Kubernetes are not read.
 
     To fix a finding, request the certificate again with a **new 4096-bit key**. Renewing with the same key keeps its size. On a load balancer, add the new certificate, choose it on every listener that uses the old one, then delete the old one.
 
-    If your organization edited a template before a certificate rule was added, add it with [Add rules](#add-rules-to-a-template).
+    If your organization edited Default or built its own template before a certificate rule was added, add it with [Add rules](#add-rules-to-a-template).
 
 !!! note "Unattached disks"
     A disk attached to no server is mainly a cost matter, so it is not part of Default: find these disks under [Cost › Recommendations](../cost/recommendations.md), with what each one costs.
 
-    ISO 27001 does include the rule **No unattached disks older than 30 days**, under A.8.10, because a forgotten disk can still hold data that should have been deleted. To check it in another template, add it with [Add rules](#add-rules-to-a-template).
+    ISO/IEC 27001:2022 does include the rule **No unattached disks older than 30 days**, under A.8.10, because a forgotten disk can still hold data that should have been deleted. To check it in Default or a template of your own, add it with [Add rules](#add-rules-to-a-template).
 
 ## The page at a glance
 
 <figure class="mc-shot mc-hot">
 <div class="mc-hotwrap" style="max-width:980px"><img class="no-zoom" src="../../assets/shots/p-sec-compliance.png" width="980" alt="The Compliance page, with numbered hotspots" loading="lazy">
 <button type="button" class="mc-hotdot tip-l" style="left:62.28%;top:5.64%" data-n="1" aria-label="1. Checking"><span>1</span><span class="mc-tip"><b>Checking</b>When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:14.39%" data-n="2" aria-label="2. Template"><span>2</span><span class="mc-tip"><b>Template</b>The template shown. Look at another one without changing anything; administrators choose the one the organization uses.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:14.39%" data-n="2" aria-label="2. Template"><span>2</span><span class="mc-tip"><b>Template</b>The template shown, with its version beside it when it follows a standard. Look at another one without changing anything; administrators choose the one the organization uses.</span></button>
 <button type="button" class="mc-hotdot tip-l" style="left:86.26%;top:14.39%" data-n="3" aria-label="3. Export"><span>3</span><span class="mc-tip"><b>Export</b>A PDF or Excel report of the template shown.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:17.98%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:22.17%" data-n="5" aria-label="5. Score, failing and controls"><span>5</span><span class="mc-tip"><b>Score, failing and controls</b>The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</span></button>
@@ -81,7 +81,7 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 
 <ol class="legend mc-hotlegend">
 <li data-n="1"><b>Checking.</b> When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</li>
-<li data-n="2"><b>Template.</b> The template shown. Look at another one without changing anything; administrators choose the one the organization uses.</li>
+<li data-n="2"><b>Template.</b> The template shown, with its version beside it when it follows a standard. Look at another one without changing anything; administrators choose the one the organization uses.</li>
 <li data-n="3"><b>Export.</b> A PDF or Excel report of the template shown.</li>
 <li data-n="4"><b>Tabs.</b> Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</li>
 <li data-n="5"><b>Score, failing and controls.</b> The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</li>
@@ -94,20 +94,24 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 A template scores in one of two ways:
 
 - **Every resource equally** (Default): passing ÷ (passing + failing), over all its rules.
-- **Every control equally** (NCA and ISO 27001): the average of the controls' pass rates, so 200 disks do not outweigh 5 users.
+- **Every control equally** (ECC, NCA and ISO 27001): the average of the controls' pass rates, so 200 disks do not outweigh 5 users.
 
 Not checked and waived resources are left out either way, so the score is never raised by what could not be checked.
 
 ## Choose a template
 
-| Template | What it holds |
-| --- | --- |
-| **Default** | The platform's own rules, by category. |
-| **NCA cloud controls** | 21 controls from the Saudi National Cybersecurity Authority's ECC-2:2024 and CCC-2:2024. |
-| **ISO 27001** | 18 controls from ISO/IEC 27001:2022, Annex A. |
+| Template | What it holds | Can it be changed? |
+| --- | --- | --- |
+| **Default** | The platform's own rules, by category. | Yes, for your organization |
+| **ECC** | The Essential Cybersecurity Controls of the Saudi National Cybersecurity Authority (NCA). | No, but you can copy it |
+| **NCA cloud controls** | ECC together with the authority's Cloud Cybersecurity Controls (CCC) for cloud customers. | No, but you can copy it |
+| **ISO 27001** | The controls of ISO/IEC 27001, Annex A. | No, but you can copy it |
+| **Your own** | Whatever you build. | Yes |
+
+Choose **ECC** to see that standard alone, or **NCA cloud controls** to see ECC and CCC in one score.
 
 !!! warning "Likely readiness, not a certificate"
-    NCA and ISO 27001 hold only the controls the platform can measure from your cloud accounts. Policies, training, contracts and other controls that need a person to judge are not in them. The score shows how likely you are to be ready; it is not a certification or an audit.
+    ECC, NCA and ISO 27001 hold only the controls the platform can measure from your cloud accounts. Policies, training, contracts and other controls that need a person to judge are not in them. The score shows how likely you are to be ready; it is not a certification or an audit.
 
 <div class="mc-split" markdown>
 <div markdown>
@@ -118,10 +122,46 @@ Not checked and waived resources are left out either way, so the score is never 
 
 </div>
 <figure class="mc-shot" markdown>
-![The Template menu: Default in use, with NCA cloud controls, ISO 27001 and an own template to view or use.](../assets/shots/w-comp-picker.png){ width="420" loading="lazy" }
+![The Template menu: Default in use, then ECC, NCA cloud controls and ISO 27001, each with a version list, and an own template.](../assets/shots/w-comp-picker.png){ width="420" loading="lazy" }
 <figcaption>The Template menu, with the score of each.</figcaption>
 </figure>
 </div>
+
+### Choose a version
+
+Standards are published in editions. ECC, NCA and ISO 27001 each offer the current version and the one before it, so you can see how ready you are for either.
+
+| Template | Version | Controls |
+| --- | --- | --- |
+| ECC | **ECC-2:2024** (current) | 19 |
+| | ECC-1:2018 | 20 |
+| NCA cloud controls | **2024** (ECC-2:2024 + CCC-2:2024) (current) | 21 |
+| | 2020 (ECC-1:2018 + CCC-1:2020) | 22 |
+| ISO 27001 | **ISO/IEC 27001:2022** (current) | 18 |
+| | ISO/IEC 27001:2013 | 15 |
+
+<div class="mc-split" markdown>
+<div markdown>
+
+**Look at a version.** Pick it in the **Version** list beside the template's name, in the **Template** menu or on the template's card. The list shows the score of each version. Looking changes nothing for the organization.
+
+**Use a version.** Administrators pick the version, then click <span class="ui">Use</span>. As with any template, you first see the score before and after.
+
+An older version is marked **Superseded** and names the one that replaced it. You can still use it, for example while an audit is based on it.
+
+When a new edition is added to the platform, it appears in the list as the current version. Your organization stays on the version it uses until an administrator changes it.
+
+</div>
+<figure class="mc-shot" markdown>
+![The ECC card with version ECC-1:2018 chosen: marked Superseded, replaced by ECC-2:2024, with Use, View and Copy.](../assets/shots/w-comp-version.png){ width="420" loading="lazy" }
+<figcaption>An older version of ECC, on its card.</figcaption>
+</figure>
+</div>
+
+What differs between the versions, among the controls the platform can measure:
+
+- **ECC and NCA**: the older versions also check that servers, databases and buckets are hosted inside the Kingdom (ECC 4-2-3-3). The 2024 edition removed that control.
+- **ISO 27001**: the 2022 version adds secure configuration (A.8.9), deleting data no longer needed (A.8.10) and monitoring (A.8.16). The control numbers differ too.
 
 ### Controls
 
@@ -137,7 +177,7 @@ The **Controls** tab lists every control of the template with its reference, pas
 | No resources | You have nothing the control applies to. |
 
 <figure class="mc-shot" markdown>
-![The Controls tab for NCA: 6 of 21 controls met, with one control opened to its rule.](../assets/shots/p-sec-compliance-controls.png){ width="760" loading="lazy" }
+![The Controls tab for NCA, version 2024: 7 of 21 controls met, with one control opened to its rule.](../assets/shots/p-sec-compliance-controls.png){ width="760" loading="lazy" }
 <figcaption>The controls of NCA, looked at while the organization uses Default.</figcaption>
 </figure>
 
@@ -146,12 +186,12 @@ The **Controls** tab lists every control of the template with its reference, pas
 Administrators manage templates on the **Templates** tab. Everyone else can view them.
 
 <figure class="mc-shot" markdown>
-![The Templates tab: Default, NCA cloud controls, ISO 27001 and Production baseline, each with its score and actions.](../assets/shots/p-sec-compliance-templates.png){ width="760" loading="lazy" }
+![The Templates tab: Default, ECC, NCA cloud controls, ISO 27001 and Production baseline, each with its score and actions. The three standards are marked Locked and have a version list.](../assets/shots/p-sec-compliance-templates.png){ width="760" loading="lazy" }
 <figcaption>The Templates tab.</figcaption>
 </figure>
 
 <ol class="steps">
-<li>Click <span class="ui">New template</span> to start one, the copy button of a template to start from it, or <span class="ui">Edit</span> to change it.</li>
+<li>Click <span class="ui">New template</span> to start one, the copy button of a template to start from it, or <span class="ui">Edit</span> to change Default or one of your own.</li>
 <li>Give it a name and choose how the score counts: every resource equally, or every control equally.</li>
 <li>Click <span class="ui">Add rules</span> and tick rules from the library. Group them into controls, with a reference if you have one. See <a href="#add-rules-to-a-template">Add rules to a template</a>.</li>
 <li>Open a control to switch a rule on or off, or to change its severity, its limits or the resources it covers. The change is for this template only.</li>
@@ -164,12 +204,22 @@ Administrators manage templates on the **Templates** tab. Everyone else can view
 <figcaption>The template editor, with its live result.</figcaption>
 </figure>
 
-The ready templates can be edited like any other. Your changes are for your organization only, and the template is marked **Edited**:
+Changes to **Default** are for your organization only, and it is marked **Edited**. **Reset to original** drops your changes and brings the shipped version back. Default cannot be deleted.
 
-- **Reset to original** drops your changes and brings the shipped version back.
-- **Delete** removes NCA or ISO 27001 from your list; **Add back** restores the original. Default and the template in use cannot be deleted.
+Your own templates can be edited and deleted, except that the one in use cannot be deleted.
 
-NCA and ISO are not updated automatically when a new edition is published. An administrator edits the template by hand.
+### Copy a standard to change it
+
+ECC, NCA and ISO 27001 are marked **Locked**: nobody can edit or delete them, so their score always means the same thing. To add rules, switch some off or change a limit, work on a copy:
+
+<ol class="steps">
+<li>On the <b>Templates</b> tab, choose the version on the standard's card and click <span class="ui">Copy</span>.</li>
+<li>Rename the copy if you like. It starts with the standard's name and year, such as <i>ECC 2024 (copy)</i>.</li>
+<li>Change it and click <span class="ui">Save template</span>. It is now one of your own templates.</li>
+<li>Click <span class="ui">Use</span> on its card if the organization should be scored by it.</li>
+</ol>
+
+A copy does not follow the standard: when a new version is added, the copy stays as it is.
 
 ### Add rules to a template
 
@@ -203,7 +253,7 @@ A rule can be in a template once. To move it to another control, remove it from 
 
 Click <span class="ui">Export</span> and choose PDF or Excel. The report covers the template on the page, whether the organization uses it or not. Filters are not applied. It holds:
 
-- **Summary**: the score, the controls met, partly met and not met, the template and when it was last checked.
+- **Summary**: the score, the controls met, partly met and not met, the template with its version, and when it was last checked.
 - **Controls** and **Checks**: each control's status, and each rule with its limit, severity and counts.
 - **Failing resources**: name, resource ID, account, environment, business application, the value read, how to fix it and since when it fails.
 - **Waivers**, with the reason, who made them and until when.
@@ -303,7 +353,7 @@ The settings below the list hold the longest waiver and how many finding recheck
 <li><b>What they must meet</b>: one or more conditions, all of them or any of them.</li>
 <li><b>Name, severity and fix</b>: the steps shown on every finding.</li>
 <li><b>What it would find now</b> previews the rule against the current inventory as you type: how many resources it covers, fail, pass or cannot be checked.</li>
-<li><b>Add to template</b>: the template that gets the rule.</li>
+<li><b>Add to template</b>: the template that gets the rule. Only Default and your own templates are listed. If the organization uses a standard, <a href="#copy-a-standard-to-change-it">copy it</a> first.</li>
 <li>Click <span class="ui">Save rule</span>. If the organization uses that template, the rule is checked straight away.</li>
 </ol>
 
@@ -312,7 +362,7 @@ The settings below the list hold the longest waiver and how many finding recheck
 <figcaption>The rule builder's live preview.</figcaption>
 </figure>
 
-Built-in rules stay as they are in the library. To change one for your organization, edit it in the template, or copy it to make a rule of your own. Your own rules can be edited or deleted here.
+Built-in rules stay as they are in the library. To change one for your organization, edit it in Default or in a template of your own, or copy it to make a rule of your own. Your own rules can be edited or deleted here.
 
 ## Coverage
 
