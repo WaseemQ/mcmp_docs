@@ -53,6 +53,9 @@ description: Answers to the questions new users ask most.
 ??? question "An unlinked resource is not alerted yet"
     It is alerted after the days set in **Operations › Settings › Alerts** (7 by default), and only if it costs at least the minimum set there. The **Unlinked now** tab on the Alerts page lists it already.
 
+??? question "A compliance finding raised no alert"
+    Compliance alerts are off until an administrator switches them on in **Operations › Settings › Alerts**, and only failures found after that raise one. Check there that the control is watched and that the rule is not below the **Lowest severity**. If the alert is on the Alerts page but no email came, tick **Compliance** in the notification under **Settings › Notifications**.
+
 ??? question "A resource reads Not checked for a compliance rule"
     The check the rule needs is not defined for that cloud provider yet, or its value could not be read on the last scan (for example a missing read permission). The **Coverage** tab under **Security › Compliance** shows which checks each provider supports. Not checked is never counted as a pass, and it is left out of the score.
 

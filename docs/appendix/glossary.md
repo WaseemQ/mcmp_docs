@@ -41,7 +41,7 @@ description: The terms used in MultiCloud Console and this guide.
 | **Tier** | A layer of an application for the SLA: entry, application, data or messaging. |
 | **Maintenance window** | A planned period whose down minutes do not count against the SLA. |
 | **Not measured** | A resource or application with no availability signal from its provider, or no APP checks. It is left out, not guessed. |
-| **Alert** | A risky change or a resource left out of every business application, listed under Operations › Alerts. |
+| **Alert** | A risky change, a compliance control with new failures, or a resource left out of every business application, listed under Operations › Alerts. |
 | **Unlinked resource** | A resource in no business application. |
 | **Compliance rule** | What a kind of resource must meet, such as "disks have a backup policy", checked against every resource it applies to. |
 | **Finding** | A resource that fails a compliance rule. It stays open until a check sees it pass or someone waives it. |

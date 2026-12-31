@@ -384,6 +384,10 @@ On the History tab, <span class="ui">Export</span> gives a PDF or Excel report o
 
     The tab always shows the template your organization uses. If you pick another template there, its findings open instead.
 
+## Get an alert when something starts to fail
+
+Administrators can switch on alerts for every control, or only for some groups and controls, in [Operations settings](../operations/settings.md#get-alerts-for-compliance). Only new failures raise one. The alerts are listed under [Operations › Alerts](../operations/alerts.md#read-a-compliance-alert) and can be [sent by email](../settings/notifications.md#get-alerts-by-email).
+
 ## Waive a finding
 
 Some findings are accepted on purpose, such as a disk rebuilt every night that needs no backup.
