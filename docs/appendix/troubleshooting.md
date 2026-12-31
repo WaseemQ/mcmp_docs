@@ -57,7 +57,7 @@ description: Answers to the questions new users ask most.
     The check the rule needs is not defined for that cloud provider yet, or its value could not be read on the last scan (for example a missing read permission). The **Coverage** tab under **Security › Compliance** shows which checks each provider supports. Not checked is never counted as a pass, and it is left out of the score.
 
 ??? question "I fixed a finding, but it is not on the History tab"
-    The fix is listed after the first check that sees it. Open the finding and click **Recheck**, or wait for the next discovery scan. Fixes made before the history started are not added. A finding that closed for another reason is not a fix: it was waived, its rule or limit was changed, or the organization changed its template. A deleted resource is listed as **Removed**.
+    The fix is listed after the first check that sees it. Open the finding and click **Recheck**, or wait for the next discovery scan. Fixes made before the history started are not added. A finding that closed for another reason is not a fix: it was waived (listed as **Waived**), its rule or limit was changed, or the organization changed its template. A deleted resource is listed as **Removed**. If the resource is better but still breaks the rule, it is listed as **Improved**, without points.
 
 ??? question "A finding still fails after I fixed it"
     Open the finding and click **Recheck**: it scans the resource's cloud account again and then checks the rule. The top Recheck button only checks the inventory already collected. If a scan of that account is already running, the recheck waits for it. If the hourly recheck limit is reached, try again later or wait for the next scheduled check.

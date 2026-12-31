@@ -76,7 +76,7 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 <button type="button" class="mc-hotdot tip-l" style="left:62.28%;top:5.37%" data-n="1" aria-label="1. Checking"><span>1</span><span class="mc-tip"><b>Checking</b>When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:13.69%" data-n="2" aria-label="2. Template"><span>2</span><span class="mc-tip"><b>Template</b>The template shown, with its version beside it when it follows a standard. Look at another one without changing anything; administrators choose the one the organization uses.</span></button>
 <button type="button" class="mc-hotdot tip-l" style="left:86.26%;top:13.69%" data-n="3" aria-label="3. Export"><span>3</span><span class="mc-tip"><b>Export</b>A PDF or Excel report of the template shown.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:17.1%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the History of the score and of what was fixed, the Templates, the library of Rules, and Coverage: which checks each provider supports.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:17.1%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the Templates, the library of Rules, Coverage: which checks each provider supports, and the History of the score and of what was fixed.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:21.09%" data-n="5" aria-label="5. Score, failing and controls"><span>5</span><span class="mc-tip"><b>Score, failing and controls</b>The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:33.12%" data-n="6" aria-label="6. By group"><span>6</span><span class="mc-tip"><b>By group</b>The score of each group of controls. Click a group to list only its findings.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:34.63%;top:33.12%" data-n="7" aria-label="7. By rule"><span>7</span><span class="mc-tip"><b>By rule</b>Failing, passing and not checked resources per rule. Click a rule to list only its findings.</span></button>
@@ -90,7 +90,7 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 <li data-n="1"><b>Checking.</b> When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</li>
 <li data-n="2"><b>Template.</b> The template shown, with its version beside it when it follows a standard. Look at another one without changing anything; administrators choose the one the organization uses.</li>
 <li data-n="3"><b>Export.</b> A PDF or Excel report of the template shown.</li>
-<li data-n="4"><b>Tabs.</b> Findings to work on, the Controls of the template, the History of the score and of what was fixed, the Templates, the library of Rules, and Coverage: which checks each provider supports.</li>
+<li data-n="4"><b>Tabs.</b> Findings to work on, the Controls of the template, the Templates, the library of Rules, Coverage: which checks each provider supports, and the History of the score and of what was fixed.</li>
 <li data-n="5"><b>Score, failing and controls.</b> The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</li>
 <li data-n="6"><b>By group.</b> The score of each group of controls. Click a group to list only its findings.</li>
 <li data-n="7"><b>By rule.</b> Failing, passing and not checked resources per rule. Click a rule to list only its findings.</li>
@@ -311,7 +311,7 @@ A finding's Recheck starts a real scan, so an organization can run a limited num
 
 ## See what was fixed, and what it did to the score
 
-The **History** tab shows how the score of your organization's template moved, and which findings were fixed. Choose **30 days**, **90 days** or **This year** at the top right.
+The **History** tab, the last one, shows how the score of your organization's template moved, and which findings were fixed, improved or waived. Choose **30 days**, **90 days** or **This year** at the top right.
 
 <figure class="mc-shot" markdown>
 ![The History tab: score 61.5%, 9.3 points up in 30 days, 7 findings fixed, the score over time, what moved it and the fixes by rule.](../assets/shots/p-sec-compliance-history.png){ width="760" loading="lazy" }
@@ -324,35 +324,53 @@ The **History** tab shows how the score of your organization's template moved, a
 - **What moved the score**: the lines add up from the first score of the period to the score now.
     - **Fixes**: points gained.
     - **Started failing**: points lost to resources that passed before.
-    - **Other changes**: new or removed resources, waivers, changed rules and values that could not be read.
+    - **Waivers**: points from findings that were waived, less those of waivers that ended.
+    - **Other changes**: new or removed resources, changed rules and values that could not be read.
 - **Fixes by rule**: where the points came from, most first.
 
-### Check one fix
+### Check one entry
 
-Under the summary, the list holds each finding that was fixed or removed. Filter it by result, search by resource or rule, and click a row for the value **before** and **after**, since when it failed and which check found the fix.
+Under the summary, the list holds each finding that was fixed, improved, waived or removed. Filter it by result, search by resource or rule, and click a row for the details: the value **before** and **after**, since when it failed and which check found it. A waiver shows who made it, the reason and until when.
 
 <figure class="mc-shot" markdown>
-![The list of fixes with a certificate opened: expired 4 days ago before, expires in 210 days after.](../assets/shots/w-comp-history.png){ width="760" loading="lazy" }
-<figcaption>A replaced certificate, with the value before and after.</figcaption>
+![The list with two entries opened: a certificate that expired 4 days ago before and expires in 210 days after, and a waived disk with who waived it, the reason and the end date.](../assets/shots/w-comp-history.png){ width="760" loading="lazy" }
+<figcaption>A replaced certificate, with the value before and after, and a waived disk, with the reason.</figcaption>
 </figure>
 
 | Result | Meaning |
 | --- | --- |
-| Fixed | The resource failed the rule and now passes the same rule, with the same limits. |
+| Fixed | The resource failed the rule and now passes the same rule, with the same limits. "Was waived" means it was fixed while a waiver was running. |
+| Improved | It still fails the rule, but less than before. No points. |
+| Waived | Someone accepted the finding, so it no longer counts in the score. It is not a fix. |
+| Waiver ended | The end date passed or someone revoked the waiver, and the finding is open again. The points of the waiver are taken back. |
 | Failed again | It was fixed, then failed again. Its points are not counted. |
 | Removed | The resource was deleted while it was failing. It is listed, but is not a fix and has no points. |
 
 A waiver, a changed rule or limit, and a change of template are never counted as fixes.
 
+### When part of a finding is fixed
+
+Each resource counts on its own. If 10 disks have no backup policy and you give one to 4 of them, the list shows 4 fixes with their points.
+
+When one resource gets better but still fails, it is listed as **Improved**:
+
+- A security group was open to the internet on ports 22 and 3389, and now only on 22.
+- Logs were kept for 30 days and are now kept for 60, while the rule needs 90.
+- One of two conditions of the rule is now met.
+
+An improvement has no points, because the resource still breaks the rule. Time that passes is not a change, such as a certificate that gets closer to its end date. If the resource goes back to how it was, the entry is removed.
+
 ### How points work
 
 A point is one percentage point of the score. A fix's points are what it added to the score when it was found, and they do not change later. They depend on the template and on how many resources are checked, so the same fix is worth more in a small organization than in a large one.
+
+Waiving a finding raises the score too, because the finding is left out of it. Those points are on the **Waivers** line and never under **Fixes**, so you can see how much of a better score comes from real work. A finding fixed while it is waived is worth less than usual: the waiver had already taken it out of the score.
 
 Points of two templates cannot be compared. If the organization changed its template during the period, the score change and the points count from that day, and the page says so. Earlier fixes stay in the list with the template they were counted in.
 
 ### Report the history
 
-On the History tab, <span class="ui">Export</span> gives a PDF or Excel report of the period: the summary, what moved the score, the fixes by rule, and each fixed or removed finding with its values before and after. Excel lists more rows than the PDF, which has the newest 300, and adds the resource ID, environment and business application.
+On the History tab, <span class="ui">Export</span> gives a PDF or Excel report of the period: the summary, what moved the score, the fixes by rule, and each entry of the list with its values before and after. Waivers come with who made them, the reason and the end date. Excel lists more rows than the PDF, which has the newest 300, and adds the resource ID, environment and business application.
 
 !!! note "When the history starts"
     The history is recorded from the day this feature reached your organization, and nothing earlier is added. Until there is something to show, the tab says **No fixes recorded yet**, with the date recording started.
@@ -369,7 +387,7 @@ Some findings are accepted on purpose, such as a disk rebuilt every night that n
 <li>The finding moves to <b>Waived</b> and is left out of the score. When the end date passes, it fails again if nothing changed.</li>
 </ol>
 
-To undo a waiver, open the finding and click <span class="ui">Revoke waiver</span>. Waivers keep who made them, when and why.
+To undo a waiver, open the finding and click <span class="ui">Revoke waiver</span>. Waivers keep who made them, when and why. Each waiver, and its end, is also listed on the <a href="#see-what-was-fixed-and-what-it-did-to-the-score">History tab</a> with what it did to the score.
 
 ## Check now, or change the schedule
 
