@@ -1,6 +1,6 @@
 ---
 title: "Compliance"
-description: "Rules checked against every cloud resource, scored by a template: the platform's Default, ECC, NCA cloud controls, ISO 27001 or your own. With PDF and Excel reports."
+description: "Rules checked against every cloud resource, scored by a template: the platform's Default, ECC, NCA cloud controls, ISO 27001 or your own. With a history of what was fixed, and PDF and Excel reports."
 ---
 
 <div class="mc-banner ch-appendix" markdown>
@@ -76,7 +76,7 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 <button type="button" class="mc-hotdot tip-l" style="left:62.28%;top:5.37%" data-n="1" aria-label="1. Checking"><span>1</span><span class="mc-tip"><b>Checking</b>When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:13.69%" data-n="2" aria-label="2. Template"><span>2</span><span class="mc-tip"><b>Template</b>The template shown, with its version beside it when it follows a standard. Look at another one without changing anything; administrators choose the one the organization uses.</span></button>
 <button type="button" class="mc-hotdot tip-l" style="left:86.26%;top:13.69%" data-n="3" aria-label="3. Export"><span>3</span><span class="mc-tip"><b>Export</b>A PDF or Excel report of the template shown.</span></button>
-<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:17.1%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</span></button>
+<button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:17.1%" data-n="4" aria-label="4. Tabs"><span>4</span><span class="mc-tip"><b>Tabs</b>Findings to work on, the Controls of the template, the History of the score and of what was fixed, the Templates, the library of Rules, and Coverage: which checks each provider supports.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:21.09%" data-n="5" aria-label="5. Score, failing and controls"><span>5</span><span class="mc-tip"><b>Score, failing and controls</b>The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:2.71%;top:33.12%" data-n="6" aria-label="6. By group"><span>6</span><span class="mc-tip"><b>By group</b>The score of each group of controls. Click a group to list only its findings.</span></button>
 <button type="button" class="mc-hotdot tip-r" style="left:34.63%;top:33.12%" data-n="7" aria-label="7. By rule"><span>7</span><span class="mc-tip"><b>By rule</b>Failing, passing and not checked resources per rule. Click a rule to list only its findings.</span></button>
@@ -90,7 +90,7 @@ The platform has 31 more rules, for sign-in, access keys, encryption, log retent
 <li data-n="1"><b>Checking.</b> When rules were last checked, the schedule (administrators change it here) and Recheck to check every rule again now.</li>
 <li data-n="2"><b>Template.</b> The template shown, with its version beside it when it follows a standard. Look at another one without changing anything; administrators choose the one the organization uses.</li>
 <li data-n="3"><b>Export.</b> A PDF or Excel report of the template shown.</li>
-<li data-n="4"><b>Tabs.</b> Findings to work on, the Controls of the template, the Templates, the library of Rules, and Coverage: which checks each provider supports.</li>
+<li data-n="4"><b>Tabs.</b> Findings to work on, the Controls of the template, the History of the score and of what was fixed, the Templates, the library of Rules, and Coverage: which checks each provider supports.</li>
 <li data-n="5"><b>Score, failing and controls.</b> The template's score, with what was not checked or is waived; the failing findings by severity; and how many controls are met. Click a severity to list only its findings, and again to list them all. Click the Controls card to open the Controls tab.</li>
 <li data-n="6"><b>By group.</b> The score of each group of controls. Click a group to list only its findings.</li>
 <li data-n="7"><b>By rule.</b> Failing, passing and not checked resources per rule. Click a rule to list only its findings.</li>
@@ -103,7 +103,7 @@ A template scores in one of two ways:
 - **Every resource equally** (Default): passing ÷ (passing + failing), over all its rules.
 - **Every control equally** (ECC, NCA and ISO 27001): the average of the controls' pass rates, so 200 disks do not outweigh 5 users.
 
-Not checked and waived resources are left out either way, so the score is never raised by what could not be checked.
+Not checked and waived resources are left out either way, so the score is never raised by what could not be checked. A control where some values could not be read counts by the resources that were checked.
 
 ## Choose a template
 
@@ -179,7 +179,7 @@ The **Controls** tab lists every control of the template with its reference, pas
 | Met | Every resource checked passes. |
 | Partly met | Some resources pass and some fail. |
 | Not met | Nothing passes, or a critical rule fails. |
-| Not checked | Nothing fails, but some values could not be read. |
+| Not checked | Nothing fails, but some values could not be read. The score counts what was checked. |
 | Waived | Every resource is waived. |
 | No resources | You have nothing the control applies to. |
 
@@ -283,7 +283,7 @@ A failing resource has no "since" date for a template the organization does not 
 <li>Open <b>Security › Compliance</b>. The list shows failing findings, most severe first.</li>
 <li>Click a finding. The panel shows the rule as it was checked, <b>why it fails</b> (the value read and what the rule needs), <b>how to fix</b> it and its history.</li>
 <li>Fix the resource in your cloud console, as the steps say.</li>
-<li>Click <span class="ui">Recheck</span>. The resource's cloud account is scanned again for that kind of resource, then the rule is checked. When the fix is seen, the finding closes as <b>Fixed</b> in its history.</li>
+<li>Click <span class="ui">Recheck</span>. The resource's cloud account is scanned again for that kind of resource, then the rule is checked. When the fix is seen, the finding closes as <b>Fixed</b> and appears on the <a href="#see-what-was-fixed-and-what-it-did-to-the-score">History tab</a>, with the points it added to the score.</li>
 </ol>
 
 <figure class="mc-shot" markdown>
@@ -308,6 +308,56 @@ Findings about an access key, a cloud account or a business application have no 
 ### How rechecks are limited
 
 A finding's Recheck starts a real scan, so an organization can run a limited number an hour (6 by default). If a scan of that account is already running, the recheck waits for it. Rechecks that get no answer within 2 hours expire; the next check picks up the fix anyway.
+
+## See what was fixed, and what it did to the score
+
+The **History** tab shows how the score of your organization's template moved, and which findings were fixed. Choose **30 days**, **90 days** or **This year** at the top right.
+
+<figure class="mc-shot" markdown>
+![The History tab: score 61.5%, 9.3 points up in 30 days, 7 findings fixed, the score over time, what moved it and the fixes by rule.](../assets/shots/p-sec-compliance-history.png){ width="760" loading="lazy" }
+<figcaption>The History tab.</figcaption>
+</figure>
+
+- **Compliance score**: the score now, and its change over the period.
+- **Findings fixed**: how many, how severe, and how long they were open on average.
+- **Score over time**: the last check of each day. A green dot marks a day with fixes.
+- **What moved the score**: the lines add up from the first score of the period to the score now.
+    - **Fixes**: points gained.
+    - **Started failing**: points lost to resources that passed before.
+    - **Other changes**: new or removed resources, waivers, changed rules and values that could not be read.
+- **Fixes by rule**: where the points came from, most first.
+
+### Check one fix
+
+Under the summary, the list holds each finding that was fixed or removed. Filter it by result, search by resource or rule, and click a row for the value **before** and **after**, since when it failed and which check found the fix.
+
+<figure class="mc-shot" markdown>
+![The list of fixes with a certificate opened: expired 4 days ago before, expires in 210 days after.](../assets/shots/w-comp-history.png){ width="760" loading="lazy" }
+<figcaption>A replaced certificate, with the value before and after.</figcaption>
+</figure>
+
+| Result | Meaning |
+| --- | --- |
+| Fixed | The resource failed the rule and now passes the same rule, with the same limits. |
+| Failed again | It was fixed, then failed again. Its points are not counted. |
+| Removed | The resource was deleted while it was failing. It is listed, but is not a fix and has no points. |
+
+A waiver, a changed rule or limit, and a change of template are never counted as fixes.
+
+### How points work
+
+A point is one percentage point of the score. A fix's points are what it added to the score when it was found, and they do not change later. They depend on the template and on how many resources are checked, so the same fix is worth more in a small organization than in a large one.
+
+Points of two templates cannot be compared. If the organization changed its template during the period, the score change and the points count from that day, and the page says so. Earlier fixes stay in the list with the template they were counted in.
+
+### Report the history
+
+On the History tab, <span class="ui">Export</span> gives a PDF or Excel report of the period: the summary, what moved the score, the fixes by rule, and each fixed or removed finding with its values before and after. Excel lists more rows than the PDF, which has the newest 300, and adds the resource ID, environment and business application.
+
+!!! note "When the history starts"
+    The history is recorded from the day this feature reached your organization, and nothing earlier is added. Until there is something to show, the tab says **No fixes recorded yet**, with the date recording started.
+
+    The tab always shows the template your organization uses. If you pick another template there, its findings open instead.
 
 ## Waive a finding
 
@@ -394,4 +444,4 @@ Every disk, subnet, load balancer, server, bucket, database and security group h
 Under them, **Related resources** shows the results of what the resource relies on, such as a server's disks, security groups, subnet and load balancers. See [See a resource's compliance](../inventory.md#see-a-resources-compliance).
 
 !!! note "Who can do what"
-    Everyone in the organization sees findings, every template and its result, rules and coverage, and can export the report. Operators and above recheck and waive findings. Administrators and owners choose the template, build and edit templates and rules, and change settings and the check schedule.
+    Everyone in the organization sees findings, the history, every template and its result, rules and coverage, and can export the reports. Operators and above recheck and waive findings. Administrators and owners choose the template, build and edit templates and rules, and change settings and the check schedule.

@@ -52,6 +52,7 @@ description: The terms used in MultiCloud Console and this guide.
 | **Template version** | The edition of a standard that a template follows, such as ECC-2:2024. The version before the current one stays available and is marked Superseded. |
 | **Control** | One requirement of a compliance template, met or not by one or more rules. |
 | **Compliance score** | How well resources meet the template: passing resources ÷ (passing + failing), or the average of its controls. Not checked and waived ones are left out. |
+| **Compliance points** | What a fix added to the compliance score when it was found, in percentage points. |
 | **Readiness** | The score of a template for a standard such as ECC, NCA or ISO 27001. It shows likely readiness for the controls the platform can measure; it is not a certification. |
 | **Cloud pillar** | One of five areas a cloud is judged on: Operational Excellence, Security and Compliance, Reliability, Performance and Cost Optimization. The Overview shows how far each is met. |
 | **Check schedule** | How often compliance rules are checked: automatically every 1 hour to 1 week, or only by hand. |
