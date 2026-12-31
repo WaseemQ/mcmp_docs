@@ -48,9 +48,10 @@ description: The terms used in MultiCloud Console and this guide.
 | **Waiver** | An accepted finding, with a reason and an optional end date. Waived findings are left out of the compliance score. |
 | **Not checked** | A compliance result that could not be read: the check is not defined for that provider yet, or the value was not read on the last scan. It is never counted as a pass. |
 | **Recheck** | Check rules again: for the whole organization against the latest inventory, or for one finding after a new scan of its cloud account. |
-| **Compliance template** | A set of controls and rules, with how strict they are and how the score counts: Default, NCA cloud controls, ISO 27001 or your own. The organization uses one at a time. |
+| **Compliance template** | A set of controls and rules, with how strict they are and how the score counts: Default, ECC, NCA cloud controls, ISO 27001 or your own. The organization uses one at a time. |
+| **Template version** | The edition of a standard that a template follows, such as ECC-2:2024. The version before the current one stays available and is marked Superseded. |
 | **Control** | One requirement of a compliance template, met or not by one or more rules. |
 | **Compliance score** | How well resources meet the template: passing resources ÷ (passing + failing), or the average of its controls. Not checked and waived ones are left out. |
-| **Readiness** | The score of a template for a standard such as NCA or ISO 27001. It shows likely readiness for the controls the platform can measure; it is not a certification. |
+| **Readiness** | The score of a template for a standard such as ECC, NCA or ISO 27001. It shows likely readiness for the controls the platform can measure; it is not a certification. |
 | **Cloud pillar** | One of five areas a cloud is judged on: Operational Excellence, Security and Compliance, Reliability, Performance and Cost Optimization. The Overview shows how far each is met. |
 | **Check schedule** | How often compliance rules are checked: automatically every 1 hour to 1 week, or only by hand. |
