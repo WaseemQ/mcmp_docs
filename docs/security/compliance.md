@@ -390,7 +390,7 @@ Administrators can switch on alerts for every control, or only for some groups a
 
 ## Get a weekly or monthly summary by email
 
-A **Compliance summary** email shows the score, what was fixed and what started to fail, compared with the week or month before. It can carry every failing finding as a CSV file. Create one under [Settings › Notifications](../settings/notifications.md#get-a-weekly-compliance-summary).
+A **Compliance summary** email shows the score, what was fixed and what started to fail, compared with the week or month before. It can carry every failing finding as a CSV file. Create one under [Settings › Notifications](../settings/notifications.md#get-a-weekly-compliance-summary). Administrators can change its parts and texts with a [notification template](../settings/notification-templates.md).
 
 ## Waive a finding
 

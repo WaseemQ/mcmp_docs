@@ -103,6 +103,7 @@ nav:
       - Deleted assets: configurations/deleted-assets.md
   - Settings:
       - Notifications: settings/notifications.md
+      - Notification templates: settings/notification-templates.md
       - Profile: settings/profile.md
       - Appearance: settings/appearance.md
   - AI assistant: ai-assistant.md
