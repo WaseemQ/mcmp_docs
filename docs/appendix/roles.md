@@ -33,7 +33,7 @@ Roles are ranked, and each role can do what the roles below it can. One exceptio
 | See the change history | | ✓ | ✓ | ✓ | ✓ |
 | See every notification in the organization | | ✓ | | ✓ | ✓ |
 | See alerts | | ✓ | ✓ | ✓ | ✓ |
-| See compliance findings, templates, rules and coverage, and export the report | ✓ | ✓ | ✓ | ✓ | ✓ |
+| See compliance findings, history, templates, rules and coverage, and export the reports | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Edit resources, delete them from the inventory | | | ✓ | ✓ | ✓ |
 | Define business applications and their resources | | | ✓ | ✓ | ✓ |
 | Save network map positions, name external peers and network ranges | | | ✓ | ✓ | ✓ |
